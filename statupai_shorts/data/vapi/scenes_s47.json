@@ -1,0 +1,48 @@
+{
+ "prefix": "sf67v/s47",
+ "music": "playful electronic, plucked marimba-like synth, bouncy light beat, curious and clever, science short, instrumental, short-form background music",
+ "scenes": [
+  {
+   "frames": 113,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. The labels never change. Only the stopwatch hands move: the hand of the left stopwatch turns very slowly, the hand of the right stopwatch turns quickly once and stops, and the green check mark gently pulses brighter. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"YOUR TIME\". Below it two large stopwatch icons side by side. Under the left stopwatch the label \"MANUAL\" in white. Under the right stopwatch the label \"3 MIN\" in bright green, and below it a bright green check mark. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s47_k1.png",
+   "seed_offset": 471
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only small lights move: small bright cyan dots of light travel down the short arrows between the boxes from the top box to the bottom box, one after another in a steady flow, and stop at the last box. The small icons inside the boxes shimmer softly. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"AUTOMATED\". Below it a vertical flowchart of 4 rounded boxes connected by short downward arrows, each box with an icon and a short label: \"CLEAN DATA\" with a funnel icon, \"STATS\" with a small bell curve icon, \"CHARTS\" with a small bar chart icon, \"REPORT\" with a document icon with lines. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s47_k2.png",
+   "seed_offset": 472
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: small glowing cyan dots of light travel along the arrows from the CLASSICAL ML box to the QUANTUM box and back again, then flow down the arrows into the HYBRID MODEL box. Sound: soft electronic hum and gentle digital ticks, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"QUANTUM-CLASSICAL HYBRID\". Below it, on the left a rounded box labeled \"CLASSICAL ML\" containing a small neural network icon of circles and lines, on the right a rounded box labeled \"QUANTUM\" containing a small quantum circuit icon of horizontal wires with gate squares. Two curved arrows connect the boxes in a loop, one going right and one coming back left. From both boxes arrows go down into one box in the center labeled \"HYBRID MODEL\". All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s47_k3.png",
+   "seed_offset": 473
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: bright pulses of light move from left to right along the four quantum circuit wires and flash as they pass through each gate box, the wire labels q0, q1, q2, q3 never change. Then in the bar chart, seven of the eight bars smoothly shrink down to almost nothing while one bar grows tall and turns bright green, standing out clearly. Sound: soft digital pulses as the gates flash, a rising chime as the green bar grows, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"QUBIT POWER\". Below the title, a quantum circuit diagram: four horizontal wires labeled \"q0\", \"q1\", \"q2\", \"q3\" on the left, with square gate boxes marked \"H\" on each wire and vertical lines with dots connecting pairs of wires. Below the circuit, a bar chart with the label \"SCORE\" above it, showing eight thin vertical bars of exactly equal medium height, all pale cyan, without any numbers. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s47_k4.png",
+   "seed_offset": 474
+  },
+  {
+   "frames": 121,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: a soft ripple circle of light expands from the tip of the mouse cursor, small dots of light flow from the data file to the chart panel, and the bars in the small chart smoothly grow taller. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"FOCUS ON RESEARCH\". Below it a simple software window wireframe: on the left an upload tray icon with a small data file icon, in the middle a large rounded button labeled \"RUN\" with a mouse cursor arrow resting on it, and on the right a small panel with a bar chart of four short bars. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s47_k5.png",
+   "seed_offset": 475
+  },
+  {
+   "frames": 73,
+   "video": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly. Sound: a calm deep resonant tone, no voice, no speech.",
+   "image": "",
+   "image_file": "sf67_end2.png",
+   "seed_offset": 476
+  }
+ ]
+}

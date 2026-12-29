@@ -1,0 +1,3402 @@
+{
+ "104": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "futuristic synthwave light, shimmering arpeggios, punchy soft drums, energetic and clever, AI automation commercial, instrumental, short-form background music"
+  },
+  "_meta": {
+   "title": "배경음악 스타일 (ACE-Step)"
+  }
+ },
+ "108": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 24
+  },
+  "_meta": {
+   "title": "초당 프레임 (fps, 24 고정 권장)"
+  }
+ },
+ "109": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 20261207
+  },
+  "_meta": {
+   "title": "시드"
+  }
+ },
+ "110": {
+  "class_type": "PrimitiveBoolean",
+  "inputs": {
+   "value": false
+  },
+  "_meta": {
+   "title": "영상 글 자동 보강"
+  }
+ },
+ "111": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": -12
+  },
+  "_meta": {
+   "title": "배경음악 크기 (dB)"
+  }
+ },
+ "112": {
+  "class_type": "ResolutionSelector",
+  "inputs": {
+   "aspect_ratio": "9:16 (Portrait Widescreen)",
+   "megapixels": 0.9,
+   "multiple": 64
+  },
+  "_meta": {
+   "title": "화면 비율·크기 (9:16 세로)"
+  }
+ },
+ "203": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a / 2",
+   "values.a": [
+    "112",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "계산: 1단계 너비 (절반)"
+  }
+ },
+ "204": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a / 2",
+   "values.a": [
+    "112",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "계산: 1단계 높이 (절반)"
+  }
+ },
+ "205": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "108",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "계산: fps (실수)"
+  }
+ },
+ "211": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "round(a * 9 / 32) * 2",
+   "values.a": [
+    "112",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "계산: 최종 너비 (정확한 9:16)"
+  }
+ },
+ "301": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "LTX-2.5 영상 모델"
+  }
+ },
+ "302": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+  },
+  "_meta": {
+   "title": "LTX-2.5 영상 VAE"
+  }
+ },
+ "303": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+  },
+  "_meta": {
+   "title": "LTX-2.5 소리 VAE"
+  }
+ },
+ "304": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+   "type": "ltxv",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "LTX-2.5 글 인코더"
+  }
+ },
+ "305": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "gemma4_e2b_it_int8_convrot.safetensors",
+   "type": "ltxv",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "영상 글 보강 모델"
+  }
+ },
+ "306": {
+  "class_type": "LatentUpscaleModelLoader",
+  "inputs": {
+   "model_name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+  },
+  "_meta": {
+   "title": "LTX-2.5 2배 업스케일러"
+  }
+ },
+ "307": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler_ancestral"
+  },
+  "_meta": {
+   "title": "샘플러"
+  }
+ },
+ "309": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+  },
+  "_meta": {
+   "title": "1단계 시그마"
+  }
+ },
+ "310": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "0.85, 0.7250, 0.4219, 0.0"
+  },
+  "_meta": {
+   "title": "2단계 시그마"
+  }
+ },
+ "311": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "blurry text, misspelled words, watermark, cartoon, childish, ugly",
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "부정 글"
+  }
+ },
+ "312": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 42
+  },
+  "_meta": {
+   "title": "2단계 노이즈 (고정 42)"
+  }
+ },
+ "1052": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only small lights move: small bright cyan dots of light travel down the short arrows between the boxes from the top box to the bottom box, one after another in a steady flow, and stop at the last box. The small icons inside the boxes shimmer softly. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech."
+  },
+  "_meta": {
+   "title": "장면1: 움직임 글 (LTX)"
+  }
+ },
+ "1053": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 113
+  },
+  "_meta": {
+   "title": "장면1: 프레임 수 (8n+1)"
+  }
+ },
+ "1054": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "1053",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 프레임 수 (정수)"
+  }
+ },
+ "1055": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a + 111",
+   "values.a": [
+    "109",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 시드"
+  }
+ },
+ "1059": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s11_k1.png"
+  },
+  "_meta": {
+   "title": "장면1: 고른 장면 그림 불러오기"
+  }
+ },
+ "1101": {
+  "class_type": "ResizeImageMaskNode",
+  "inputs": {
+   "input": [
+    "1059",
+    0
+   ],
+   "resize_type": "scale longer dimension",
+   "resize_type.longer_size": 1536,
+   "scale_method": "lanczos"
+  },
+  "_meta": {
+   "title": "장면1: 시작 그림 크기 맞춤"
+  }
+ },
+ "1102": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "1101",
+    0
+   ],
+   "img_compression": 18
+  },
+  "_meta": {
+   "title": "장면1: 시작 그림 전처리"
+  }
+ },
+ "1103": {
+  "class_type": "TextGenerateLTX2Prompt",
+  "inputs": {
+   "clip": [
+    "305",
+    0
+   ],
+   "prompt": [
+    "1052",
+    0
+   ],
+   "max_length": 600,
+   "image": [
+    "1102",
+    0
+   ],
+   "sampling_mode": "on",
+   "sampling_mode.temperature": 0.7,
+   "sampling_mode.top_k": 64,
+   "sampling_mode.top_p": 0.95,
+   "sampling_mode.min_p": 0.05,
+   "sampling_mode.repetition_penalty": 1.15,
+   "sampling_mode.seed": 0,
+   "sampling_mode.presence_penalty": 0.0,
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "장면1: 영상 글 자동 보강"
+  }
+ },
+ "1104": {
+  "class_type": "ComfySwitchNode",
+  "inputs": {
+   "switch": [
+    "110",
+    0
+   ],
+   "on_false": [
+    "1052",
+    0
+   ],
+   "on_true": [
+    "1103",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 보강/원래 글"
+  }
+ },
+ "1106": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": [
+    "1104",
+    0
+   ],
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 영상 글 인코딩"
+  }
+ },
+ "1107": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "1106",
+    0
+   ],
+   "negative": [
+    "311",
+    0
+   ],
+   "frame_rate": [
+    "205",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: fps 조건"
+  }
+ },
+ "1108": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": [
+    "203",
+    1
+   ],
+   "height": [
+    "204",
+    1
+   ],
+   "length": [
+    "1054",
+    1
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "장면1: 빈 영상"
+  }
+ },
+ "1109": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "1102",
+    0
+   ],
+   "latent": [
+    "1108",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면1: 1단계 첫 프레임"
+  }
+ },
+ "1110": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": [
+    "1054",
+    1
+   ],
+   "frame_rate": [
+    "108",
+    0
+   ],
+   "batch_size": 1,
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 빈 소리"
+  }
+ },
+ "1111": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "1109",
+    0
+   ],
+   "audio_latent": [
+    "1110",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 영상+소리 (1단계)"
+  }
+ },
+ "1112": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": [
+    "1055",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 1단계 노이즈"
+  }
+ },
+ "1113": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "301",
+    0
+   ],
+   "positive": [
+    "1107",
+    0
+   ],
+   "negative": [
+    "1107",
+    1
+   ],
+   "video_cfg": 1.0,
+   "audio_cfg": 1.0
+  },
+  "_meta": {
+   "title": "장면1: 가이더"
+  }
+ },
+ "1114": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "1112",
+    0
+   ],
+   "guider": [
+    "1113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "309",
+    0
+   ],
+   "latent_image": [
+    "1111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 1단계 생성"
+  }
+ },
+ "1115": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "1114",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 나누기 (1단계)"
+  }
+ },
+ "1116": {
+  "class_type": "LTXVLatentUpsampler",
+  "inputs": {
+   "samples": [
+    "1115",
+    0
+   ],
+   "upscale_model": [
+    "306",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 2배 업스케일"
+  }
+ },
+ "1117": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "1102",
+    0
+   ],
+   "latent": [
+    "1116",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면1: 2단계 첫 프레임"
+  }
+ },
+ "1118": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "1117",
+    0
+   ],
+   "audio_latent": [
+    "1115",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 영상+소리 (2단계)"
+  }
+ },
+ "1119": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "312",
+    0
+   ],
+   "guider": [
+    "1113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "310",
+    0
+   ],
+   "latent_image": [
+    "1118",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 2단계 다듬기"
+  }
+ },
+ "1120": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "1119",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 나누기 (2단계)"
+  }
+ },
+ "1121": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "1120",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  },
+  "_meta": {
+   "title": "장면1: 프레임 풀기"
+  }
+ },
+ "1122": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "1120",
+    1
+   ],
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 소리 풀기"
+  }
+ },
+ "2052": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: small glowing cyan dots of light travel along the arrows from the CLASSICAL ML box to the QUANTUM box and back again, then flow down the arrows into the BEST MODEL box. Sound: soft electronic hum and gentle digital ticks, no voice, no speech."
+  },
+  "_meta": {
+   "title": "장면2: 움직임 글 (LTX)"
+  }
+ },
+ "2053": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 97
+  },
+  "_meta": {
+   "title": "장면2: 프레임 수 (8n+1)"
+  }
+ },
+ "2054": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "2053",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 프레임 수 (정수)"
+  }
+ },
+ "2055": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a + 112",
+   "values.a": [
+    "109",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 시드"
+  }
+ },
+ "2059": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s11_k2.png"
+  },
+  "_meta": {
+   "title": "장면2: 고른 장면 그림 불러오기"
+  }
+ },
+ "2101": {
+  "class_type": "ResizeImageMaskNode",
+  "inputs": {
+   "input": [
+    "2059",
+    0
+   ],
+   "resize_type": "scale longer dimension",
+   "resize_type.longer_size": 1536,
+   "scale_method": "lanczos"
+  },
+  "_meta": {
+   "title": "장면2: 시작 그림 크기 맞춤"
+  }
+ },
+ "2102": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "2101",
+    0
+   ],
+   "img_compression": 18
+  },
+  "_meta": {
+   "title": "장면2: 시작 그림 전처리"
+  }
+ },
+ "2103": {
+  "class_type": "TextGenerateLTX2Prompt",
+  "inputs": {
+   "clip": [
+    "305",
+    0
+   ],
+   "prompt": [
+    "2052",
+    0
+   ],
+   "max_length": 600,
+   "image": [
+    "2102",
+    0
+   ],
+   "sampling_mode": "on",
+   "sampling_mode.temperature": 0.7,
+   "sampling_mode.top_k": 64,
+   "sampling_mode.top_p": 0.95,
+   "sampling_mode.min_p": 0.05,
+   "sampling_mode.repetition_penalty": 1.15,
+   "sampling_mode.seed": 0,
+   "sampling_mode.presence_penalty": 0.0,
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "장면2: 영상 글 자동 보강"
+  }
+ },
+ "2104": {
+  "class_type": "ComfySwitchNode",
+  "inputs": {
+   "switch": [
+    "110",
+    0
+   ],
+   "on_false": [
+    "2052",
+    0
+   ],
+   "on_true": [
+    "2103",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 보강/원래 글"
+  }
+ },
+ "2106": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": [
+    "2104",
+    0
+   ],
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 영상 글 인코딩"
+  }
+ },
+ "2107": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "2106",
+    0
+   ],
+   "negative": [
+    "311",
+    0
+   ],
+   "frame_rate": [
+    "205",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: fps 조건"
+  }
+ },
+ "2108": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": [
+    "203",
+    1
+   ],
+   "height": [
+    "204",
+    1
+   ],
+   "length": [
+    "2054",
+    1
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "장면2: 빈 영상"
+  }
+ },
+ "2109": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "2102",
+    0
+   ],
+   "latent": [
+    "2108",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면2: 1단계 첫 프레임"
+  }
+ },
+ "2110": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": [
+    "2054",
+    1
+   ],
+   "frame_rate": [
+    "108",
+    0
+   ],
+   "batch_size": 1,
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 빈 소리"
+  }
+ },
+ "2111": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "2109",
+    0
+   ],
+   "audio_latent": [
+    "2110",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 영상+소리 (1단계)"
+  }
+ },
+ "2112": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": [
+    "2055",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 1단계 노이즈"
+  }
+ },
+ "2113": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "301",
+    0
+   ],
+   "positive": [
+    "2107",
+    0
+   ],
+   "negative": [
+    "2107",
+    1
+   ],
+   "video_cfg": 1.0,
+   "audio_cfg": 1.0
+  },
+  "_meta": {
+   "title": "장면2: 가이더"
+  }
+ },
+ "2114": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "2112",
+    0
+   ],
+   "guider": [
+    "2113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "309",
+    0
+   ],
+   "latent_image": [
+    "2111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 1단계 생성"
+  }
+ },
+ "2115": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "2114",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 나누기 (1단계)"
+  }
+ },
+ "2116": {
+  "class_type": "LTXVLatentUpsampler",
+  "inputs": {
+   "samples": [
+    "2115",
+    0
+   ],
+   "upscale_model": [
+    "306",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 2배 업스케일"
+  }
+ },
+ "2117": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "2102",
+    0
+   ],
+   "latent": [
+    "2116",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면2: 2단계 첫 프레임"
+  }
+ },
+ "2118": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "2117",
+    0
+   ],
+   "audio_latent": [
+    "2115",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 영상+소리 (2단계)"
+  }
+ },
+ "2119": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "312",
+    0
+   ],
+   "guider": [
+    "2113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "310",
+    0
+   ],
+   "latent_image": [
+    "2118",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 2단계 다듬기"
+  }
+ },
+ "2120": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "2119",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 나누기 (2단계)"
+  }
+ },
+ "2121": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "2120",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  },
+  "_meta": {
+   "title": "장면2: 프레임 풀기"
+  }
+ },
+ "2122": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "2120",
+    1
+   ],
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 소리 풀기"
+  }
+ },
+ "3052": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: glowing dots of light circulate around the loop between the CLASSICAL NN box and the QNN box, and a bright green glowing point travels along the ERROR curve from the high left end down to the low right end, where the curve lights up green. Sound: soft rhythmic electronic pulses, a gentle confirming chime at the end, no voice, no speech."
+  },
+  "_meta": {
+   "title": "장면3: 움직임 글 (LTX)"
+  }
+ },
+ "3053": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 97
+  },
+  "_meta": {
+   "title": "장면3: 프레임 수 (8n+1)"
+  }
+ },
+ "3054": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "3053",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 프레임 수 (정수)"
+  }
+ },
+ "3055": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a + 113",
+   "values.a": [
+    "109",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 시드"
+  }
+ },
+ "3059": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s11_k3.png"
+  },
+  "_meta": {
+   "title": "장면3: 고른 장면 그림 불러오기"
+  }
+ },
+ "3101": {
+  "class_type": "ResizeImageMaskNode",
+  "inputs": {
+   "input": [
+    "3059",
+    0
+   ],
+   "resize_type": "scale longer dimension",
+   "resize_type.longer_size": 1536,
+   "scale_method": "lanczos"
+  },
+  "_meta": {
+   "title": "장면3: 시작 그림 크기 맞춤"
+  }
+ },
+ "3102": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "3101",
+    0
+   ],
+   "img_compression": 18
+  },
+  "_meta": {
+   "title": "장면3: 시작 그림 전처리"
+  }
+ },
+ "3103": {
+  "class_type": "TextGenerateLTX2Prompt",
+  "inputs": {
+   "clip": [
+    "305",
+    0
+   ],
+   "prompt": [
+    "3052",
+    0
+   ],
+   "max_length": 600,
+   "image": [
+    "3102",
+    0
+   ],
+   "sampling_mode": "on",
+   "sampling_mode.temperature": 0.7,
+   "sampling_mode.top_k": 64,
+   "sampling_mode.top_p": 0.95,
+   "sampling_mode.min_p": 0.05,
+   "sampling_mode.repetition_penalty": 1.15,
+   "sampling_mode.seed": 0,
+   "sampling_mode.presence_penalty": 0.0,
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "장면3: 영상 글 자동 보강"
+  }
+ },
+ "3104": {
+  "class_type": "ComfySwitchNode",
+  "inputs": {
+   "switch": [
+    "110",
+    0
+   ],
+   "on_false": [
+    "3052",
+    0
+   ],
+   "on_true": [
+    "3103",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 보강/원래 글"
+  }
+ },
+ "3106": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": [
+    "3104",
+    0
+   ],
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 영상 글 인코딩"
+  }
+ },
+ "3107": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "3106",
+    0
+   ],
+   "negative": [
+    "311",
+    0
+   ],
+   "frame_rate": [
+    "205",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: fps 조건"
+  }
+ },
+ "3108": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": [
+    "203",
+    1
+   ],
+   "height": [
+    "204",
+    1
+   ],
+   "length": [
+    "3054",
+    1
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "장면3: 빈 영상"
+  }
+ },
+ "3109": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "3102",
+    0
+   ],
+   "latent": [
+    "3108",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면3: 1단계 첫 프레임"
+  }
+ },
+ "3110": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": [
+    "3054",
+    1
+   ],
+   "frame_rate": [
+    "108",
+    0
+   ],
+   "batch_size": 1,
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 빈 소리"
+  }
+ },
+ "3111": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "3109",
+    0
+   ],
+   "audio_latent": [
+    "3110",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 영상+소리 (1단계)"
+  }
+ },
+ "3112": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": [
+    "3055",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 1단계 노이즈"
+  }
+ },
+ "3113": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "301",
+    0
+   ],
+   "positive": [
+    "3107",
+    0
+   ],
+   "negative": [
+    "3107",
+    1
+   ],
+   "video_cfg": 1.0,
+   "audio_cfg": 1.0
+  },
+  "_meta": {
+   "title": "장면3: 가이더"
+  }
+ },
+ "3114": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "3112",
+    0
+   ],
+   "guider": [
+    "3113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "309",
+    0
+   ],
+   "latent_image": [
+    "3111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 1단계 생성"
+  }
+ },
+ "3115": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "3114",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 나누기 (1단계)"
+  }
+ },
+ "3116": {
+  "class_type": "LTXVLatentUpsampler",
+  "inputs": {
+   "samples": [
+    "3115",
+    0
+   ],
+   "upscale_model": [
+    "306",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 2배 업스케일"
+  }
+ },
+ "3117": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "3102",
+    0
+   ],
+   "latent": [
+    "3116",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면3: 2단계 첫 프레임"
+  }
+ },
+ "3118": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "3117",
+    0
+   ],
+   "audio_latent": [
+    "3115",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 영상+소리 (2단계)"
+  }
+ },
+ "3119": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "312",
+    0
+   ],
+   "guider": [
+    "3113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "310",
+    0
+   ],
+   "latent_image": [
+    "3118",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 2단계 다듬기"
+  }
+ },
+ "3120": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "3119",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 나누기 (2단계)"
+  }
+ },
+ "3121": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "3120",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  },
+  "_meta": {
+   "title": "장면3: 프레임 풀기"
+  }
+ },
+ "3122": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "3120",
+    1
+   ],
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 소리 풀기"
+  }
+ },
+ "4052": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. The label never changes. Only the needle moves: it slowly turns from the middle of the arc into the bright green part on the right and stops there, and the green part of the arc glows softly. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech."
+  },
+  "_meta": {
+   "title": "장면4: 움직임 글 (LTX)"
+  }
+ },
+ "4053": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 97
+  },
+  "_meta": {
+   "title": "장면4: 프레임 수 (8n+1)"
+  }
+ },
+ "4054": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "4053",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 프레임 수 (정수)"
+  }
+ },
+ "4055": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a + 114",
+   "values.a": [
+    "109",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 시드"
+  }
+ },
+ "4059": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s11_k4.png"
+  },
+  "_meta": {
+   "title": "장면4: 고른 장면 그림 불러오기"
+  }
+ },
+ "4101": {
+  "class_type": "ResizeImageMaskNode",
+  "inputs": {
+   "input": [
+    "4059",
+    0
+   ],
+   "resize_type": "scale longer dimension",
+   "resize_type.longer_size": 1536,
+   "scale_method": "lanczos"
+  },
+  "_meta": {
+   "title": "장면4: 시작 그림 크기 맞춤"
+  }
+ },
+ "4102": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "4101",
+    0
+   ],
+   "img_compression": 18
+  },
+  "_meta": {
+   "title": "장면4: 시작 그림 전처리"
+  }
+ },
+ "4103": {
+  "class_type": "TextGenerateLTX2Prompt",
+  "inputs": {
+   "clip": [
+    "305",
+    0
+   ],
+   "prompt": [
+    "4052",
+    0
+   ],
+   "max_length": 600,
+   "image": [
+    "4102",
+    0
+   ],
+   "sampling_mode": "on",
+   "sampling_mode.temperature": 0.7,
+   "sampling_mode.top_k": 64,
+   "sampling_mode.top_p": 0.95,
+   "sampling_mode.min_p": 0.05,
+   "sampling_mode.repetition_penalty": 1.15,
+   "sampling_mode.seed": 0,
+   "sampling_mode.presence_penalty": 0.0,
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "장면4: 영상 글 자동 보강"
+  }
+ },
+ "4104": {
+  "class_type": "ComfySwitchNode",
+  "inputs": {
+   "switch": [
+    "110",
+    0
+   ],
+   "on_false": [
+    "4052",
+    0
+   ],
+   "on_true": [
+    "4103",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 보강/원래 글"
+  }
+ },
+ "4106": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": [
+    "4104",
+    0
+   ],
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 영상 글 인코딩"
+  }
+ },
+ "4107": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "4106",
+    0
+   ],
+   "negative": [
+    "311",
+    0
+   ],
+   "frame_rate": [
+    "205",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: fps 조건"
+  }
+ },
+ "4108": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": [
+    "203",
+    1
+   ],
+   "height": [
+    "204",
+    1
+   ],
+   "length": [
+    "4054",
+    1
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "장면4: 빈 영상"
+  }
+ },
+ "4109": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "4102",
+    0
+   ],
+   "latent": [
+    "4108",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면4: 1단계 첫 프레임"
+  }
+ },
+ "4110": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": [
+    "4054",
+    1
+   ],
+   "frame_rate": [
+    "108",
+    0
+   ],
+   "batch_size": 1,
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 빈 소리"
+  }
+ },
+ "4111": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "4109",
+    0
+   ],
+   "audio_latent": [
+    "4110",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 영상+소리 (1단계)"
+  }
+ },
+ "4112": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": [
+    "4055",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 1단계 노이즈"
+  }
+ },
+ "4113": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "301",
+    0
+   ],
+   "positive": [
+    "4107",
+    0
+   ],
+   "negative": [
+    "4107",
+    1
+   ],
+   "video_cfg": 1.0,
+   "audio_cfg": 1.0
+  },
+  "_meta": {
+   "title": "장면4: 가이더"
+  }
+ },
+ "4114": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "4112",
+    0
+   ],
+   "guider": [
+    "4113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "309",
+    0
+   ],
+   "latent_image": [
+    "4111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 1단계 생성"
+  }
+ },
+ "4115": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "4114",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 나누기 (1단계)"
+  }
+ },
+ "4116": {
+  "class_type": "LTXVLatentUpsampler",
+  "inputs": {
+   "samples": [
+    "4115",
+    0
+   ],
+   "upscale_model": [
+    "306",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 2배 업스케일"
+  }
+ },
+ "4117": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "4102",
+    0
+   ],
+   "latent": [
+    "4116",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면4: 2단계 첫 프레임"
+  }
+ },
+ "4118": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "4117",
+    0
+   ],
+   "audio_latent": [
+    "4115",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 영상+소리 (2단계)"
+  }
+ },
+ "4119": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "312",
+    0
+   ],
+   "guider": [
+    "4113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "310",
+    0
+   ],
+   "latent_image": [
+    "4118",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 2단계 다듬기"
+  }
+ },
+ "4120": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "4119",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 나누기 (2단계)"
+  }
+ },
+ "4121": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "4120",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  },
+  "_meta": {
+   "title": "장면4: 프레임 풀기"
+  }
+ },
+ "4122": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "4120",
+    1
+   ],
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 소리 풀기"
+  }
+ },
+ "5052": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: a soft ripple circle of light expands from the tip of the mouse cursor, small dots of light flow from the data file to the chart panel, and the bars in the small chart smoothly grow taller. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech."
+  },
+  "_meta": {
+   "title": "장면5: 움직임 글 (LTX)"
+  }
+ },
+ "5053": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 121
+  },
+  "_meta": {
+   "title": "장면5: 프레임 수 (8n+1)"
+  }
+ },
+ "5054": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "5053",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 프레임 수 (정수)"
+  }
+ },
+ "5055": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a + 115",
+   "values.a": [
+    "109",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 시드"
+  }
+ },
+ "5059": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s11_k5.png"
+  },
+  "_meta": {
+   "title": "장면5: 고른 장면 그림 불러오기"
+  }
+ },
+ "5101": {
+  "class_type": "ResizeImageMaskNode",
+  "inputs": {
+   "input": [
+    "5059",
+    0
+   ],
+   "resize_type": "scale longer dimension",
+   "resize_type.longer_size": 1536,
+   "scale_method": "lanczos"
+  },
+  "_meta": {
+   "title": "장면5: 시작 그림 크기 맞춤"
+  }
+ },
+ "5102": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "5101",
+    0
+   ],
+   "img_compression": 18
+  },
+  "_meta": {
+   "title": "장면5: 시작 그림 전처리"
+  }
+ },
+ "5103": {
+  "class_type": "TextGenerateLTX2Prompt",
+  "inputs": {
+   "clip": [
+    "305",
+    0
+   ],
+   "prompt": [
+    "5052",
+    0
+   ],
+   "max_length": 600,
+   "image": [
+    "5102",
+    0
+   ],
+   "sampling_mode": "on",
+   "sampling_mode.temperature": 0.7,
+   "sampling_mode.top_k": 64,
+   "sampling_mode.top_p": 0.95,
+   "sampling_mode.min_p": 0.05,
+   "sampling_mode.repetition_penalty": 1.15,
+   "sampling_mode.seed": 0,
+   "sampling_mode.presence_penalty": 0.0,
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "장면5: 영상 글 자동 보강"
+  }
+ },
+ "5104": {
+  "class_type": "ComfySwitchNode",
+  "inputs": {
+   "switch": [
+    "110",
+    0
+   ],
+   "on_false": [
+    "5052",
+    0
+   ],
+   "on_true": [
+    "5103",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 보강/원래 글"
+  }
+ },
+ "5106": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": [
+    "5104",
+    0
+   ],
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 영상 글 인코딩"
+  }
+ },
+ "5107": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "5106",
+    0
+   ],
+   "negative": [
+    "311",
+    0
+   ],
+   "frame_rate": [
+    "205",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: fps 조건"
+  }
+ },
+ "5108": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": [
+    "203",
+    1
+   ],
+   "height": [
+    "204",
+    1
+   ],
+   "length": [
+    "5054",
+    1
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "장면5: 빈 영상"
+  }
+ },
+ "5109": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "5102",
+    0
+   ],
+   "latent": [
+    "5108",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면5: 1단계 첫 프레임"
+  }
+ },
+ "5110": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": [
+    "5054",
+    1
+   ],
+   "frame_rate": [
+    "108",
+    0
+   ],
+   "batch_size": 1,
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 빈 소리"
+  }
+ },
+ "5111": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "5109",
+    0
+   ],
+   "audio_latent": [
+    "5110",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 영상+소리 (1단계)"
+  }
+ },
+ "5112": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": [
+    "5055",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 1단계 노이즈"
+  }
+ },
+ "5113": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "301",
+    0
+   ],
+   "positive": [
+    "5107",
+    0
+   ],
+   "negative": [
+    "5107",
+    1
+   ],
+   "video_cfg": 1.0,
+   "audio_cfg": 1.0
+  },
+  "_meta": {
+   "title": "장면5: 가이더"
+  }
+ },
+ "5114": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "5112",
+    0
+   ],
+   "guider": [
+    "5113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "309",
+    0
+   ],
+   "latent_image": [
+    "5111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 1단계 생성"
+  }
+ },
+ "5115": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "5114",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 나누기 (1단계)"
+  }
+ },
+ "5116": {
+  "class_type": "LTXVLatentUpsampler",
+  "inputs": {
+   "samples": [
+    "5115",
+    0
+   ],
+   "upscale_model": [
+    "306",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 2배 업스케일"
+  }
+ },
+ "5117": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "5102",
+    0
+   ],
+   "latent": [
+    "5116",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면5: 2단계 첫 프레임"
+  }
+ },
+ "5118": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "5117",
+    0
+   ],
+   "audio_latent": [
+    "5115",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 영상+소리 (2단계)"
+  }
+ },
+ "5119": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "312",
+    0
+   ],
+   "guider": [
+    "5113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "310",
+    0
+   ],
+   "latent_image": [
+    "5118",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 2단계 다듬기"
+  }
+ },
+ "5120": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "5119",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 나누기 (2단계)"
+  }
+ },
+ "5121": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "5120",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  },
+  "_meta": {
+   "title": "장면5: 프레임 풀기"
+  }
+ },
+ "5122": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "5120",
+    1
+   ],
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 소리 풀기"
+  }
+ },
+ "6052": {
+  "class_type": "PrimitiveStringMultiline",
+  "inputs": {
+   "value": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly. Sound: a calm deep resonant tone, no voice, no speech."
+  },
+  "_meta": {
+   "title": "장면6: 움직임 글 (LTX)"
+  }
+ },
+ "6053": {
+  "class_type": "PrimitiveInt",
+  "inputs": {
+   "value": 73
+  },
+  "_meta": {
+   "title": "장면6: 프레임 수 (8n+1)"
+  }
+ },
+ "6054": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a",
+   "values.a": [
+    "6053",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 프레임 수 (정수)"
+  }
+ },
+ "6055": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "a + 116",
+   "values.a": [
+    "109",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 시드"
+  }
+ },
+ "6059": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_end2.png"
+  },
+  "_meta": {
+   "title": "장면6: 고른 장면 그림 불러오기"
+  }
+ },
+ "6101": {
+  "class_type": "ResizeImageMaskNode",
+  "inputs": {
+   "input": [
+    "6059",
+    0
+   ],
+   "resize_type": "scale longer dimension",
+   "resize_type.longer_size": 1536,
+   "scale_method": "lanczos"
+  },
+  "_meta": {
+   "title": "장면6: 시작 그림 크기 맞춤"
+  }
+ },
+ "6102": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "6101",
+    0
+   ],
+   "img_compression": 18
+  },
+  "_meta": {
+   "title": "장면6: 시작 그림 전처리"
+  }
+ },
+ "6103": {
+  "class_type": "TextGenerateLTX2Prompt",
+  "inputs": {
+   "clip": [
+    "305",
+    0
+   ],
+   "prompt": [
+    "6052",
+    0
+   ],
+   "max_length": 600,
+   "image": [
+    "6102",
+    0
+   ],
+   "sampling_mode": "on",
+   "sampling_mode.temperature": 0.7,
+   "sampling_mode.top_k": 64,
+   "sampling_mode.top_p": 0.95,
+   "sampling_mode.min_p": 0.05,
+   "sampling_mode.repetition_penalty": 1.15,
+   "sampling_mode.seed": 0,
+   "sampling_mode.presence_penalty": 0.0,
+   "thinking": false,
+   "use_default_template": true,
+   "mtp": "auto"
+  },
+  "_meta": {
+   "title": "장면6: 영상 글 자동 보강"
+  }
+ },
+ "6104": {
+  "class_type": "ComfySwitchNode",
+  "inputs": {
+   "switch": [
+    "110",
+    0
+   ],
+   "on_false": [
+    "6052",
+    0
+   ],
+   "on_true": [
+    "6103",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 보강/원래 글"
+  }
+ },
+ "6106": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": [
+    "6104",
+    0
+   ],
+   "clip": [
+    "304",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 영상 글 인코딩"
+  }
+ },
+ "6107": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "6106",
+    0
+   ],
+   "negative": [
+    "311",
+    0
+   ],
+   "frame_rate": [
+    "205",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: fps 조건"
+  }
+ },
+ "6108": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": [
+    "203",
+    1
+   ],
+   "height": [
+    "204",
+    1
+   ],
+   "length": [
+    "6054",
+    1
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "장면6: 빈 영상"
+  }
+ },
+ "6109": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "6102",
+    0
+   ],
+   "latent": [
+    "6108",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면6: 1단계 첫 프레임"
+  }
+ },
+ "6110": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": [
+    "6054",
+    1
+   ],
+   "frame_rate": [
+    "108",
+    0
+   ],
+   "batch_size": 1,
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 빈 소리"
+  }
+ },
+ "6111": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "6109",
+    0
+   ],
+   "audio_latent": [
+    "6110",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 영상+소리 (1단계)"
+  }
+ },
+ "6112": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": [
+    "6055",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 1단계 노이즈"
+  }
+ },
+ "6113": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "301",
+    0
+   ],
+   "positive": [
+    "6107",
+    0
+   ],
+   "negative": [
+    "6107",
+    1
+   ],
+   "video_cfg": 1.0,
+   "audio_cfg": 1.0
+  },
+  "_meta": {
+   "title": "장면6: 가이더"
+  }
+ },
+ "6114": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "6112",
+    0
+   ],
+   "guider": [
+    "6113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "309",
+    0
+   ],
+   "latent_image": [
+    "6111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 1단계 생성"
+  }
+ },
+ "6115": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "6114",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 나누기 (1단계)"
+  }
+ },
+ "6116": {
+  "class_type": "LTXVLatentUpsampler",
+  "inputs": {
+   "samples": [
+    "6115",
+    0
+   ],
+   "upscale_model": [
+    "306",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 2배 업스케일"
+  }
+ },
+ "6117": {
+  "class_type": "LTXVImgToVideoInplace",
+  "inputs": {
+   "vae": [
+    "302",
+    0
+   ],
+   "image": [
+    "6102",
+    0
+   ],
+   "latent": [
+    "6116",
+    0
+   ],
+   "strength": 1.0,
+   "bypass": false
+  },
+  "_meta": {
+   "title": "장면6: 2단계 첫 프레임"
+  }
+ },
+ "6118": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "6117",
+    0
+   ],
+   "audio_latent": [
+    "6115",
+    1
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 영상+소리 (2단계)"
+  }
+ },
+ "6119": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "312",
+    0
+   ],
+   "guider": [
+    "6113",
+    0
+   ],
+   "sampler": [
+    "307",
+    0
+   ],
+   "sigmas": [
+    "310",
+    0
+   ],
+   "latent_image": [
+    "6118",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 2단계 다듬기"
+  }
+ },
+ "6120": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "6119",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 나누기 (2단계)"
+  }
+ },
+ "6121": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "6120",
+    0
+   ],
+   "vae": [
+    "302",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  },
+  "_meta": {
+   "title": "장면6: 프레임 풀기"
+  }
+ },
+ "6122": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "6120",
+    1
+   ],
+   "audio_vae": [
+    "303",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 소리 풀기"
+  }
+ },
+ "702": {
+  "class_type": "BatchImagesNode",
+  "inputs": {
+   "images.image0": [
+    "1121",
+    0
+   ],
+   "images.image1": [
+    "2121",
+    0
+   ],
+   "images.image2": [
+    "3121",
+    0
+   ],
+   "images.image3": [
+    "4121",
+    0
+   ],
+   "images.image4": [
+    "5121",
+    0
+   ],
+   "images.image5": [
+    "6121",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면 프레임 이어 붙이기 (컷)"
+  }
+ },
+ "721": {
+  "class_type": "AudioConcat",
+  "inputs": {
+   "audio1": [
+    "1122",
+    0
+   ],
+   "audio2": [
+    "2122",
+    0
+   ],
+   "direction": "after"
+  },
+  "_meta": {
+   "title": "효과음 잇기 1"
+  }
+ },
+ "722": {
+  "class_type": "AudioConcat",
+  "inputs": {
+   "audio1": [
+    "721",
+    0
+   ],
+   "audio2": [
+    "3122",
+    0
+   ],
+   "direction": "after"
+  },
+  "_meta": {
+   "title": "효과음 잇기 2"
+  }
+ },
+ "723": {
+  "class_type": "AudioConcat",
+  "inputs": {
+   "audio1": [
+    "722",
+    0
+   ],
+   "audio2": [
+    "4122",
+    0
+   ],
+   "direction": "after"
+  },
+  "_meta": {
+   "title": "효과음 잇기 3"
+  }
+ },
+ "724": {
+  "class_type": "AudioConcat",
+  "inputs": {
+   "audio1": [
+    "723",
+    0
+   ],
+   "audio2": [
+    "5122",
+    0
+   ],
+   "direction": "after"
+  },
+  "_meta": {
+   "title": "효과음 잇기 4"
+  }
+ },
+ "725": {
+  "class_type": "AudioConcat",
+  "inputs": {
+   "audio1": [
+    "724",
+    0
+   ],
+   "audio2": [
+    "6122",
+    0
+   ],
+   "direction": "after"
+  },
+  "_meta": {
+   "title": "효과음 잇기 5"
+  }
+ },
+ "707": {
+  "class_type": "ImageScale",
+  "inputs": {
+   "image": [
+    "702",
+    0
+   ],
+   "upscale_method": "bicubic",
+   "width": [
+    "211",
+    1
+   ],
+   "height": [
+    "112",
+    1
+   ],
+   "crop": "center"
+  },
+  "_meta": {
+   "title": "정확한 9:16 (720x1280)"
+  }
+ },
+ "206": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "(a + b + c + d + e + f) / g",
+   "values.a": [
+    "1053",
+    0
+   ],
+   "values.b": [
+    "2053",
+    0
+   ],
+   "values.c": [
+    "3053",
+    0
+   ],
+   "values.d": [
+    "4053",
+    0
+   ],
+   "values.e": [
+    "5053",
+    0
+   ],
+   "values.f": [
+    "6053",
+    0
+   ],
+   "values.g": [
+    "108",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "계산: 완성 길이 (초) = 장면 프레임 합 / fps"
+  }
+ },
+ "212": {
+  "class_type": "ComfyMathExpression",
+  "inputs": {
+   "expression": "round(a) + 10",
+   "values.a": [
+    "206",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "음악 곡 길이 (영상+10초)"
+  }
+ },
+ "801": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "acestep_v1.5_xl_turbo_bf16.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "ACE-Step 1.5 XL Turbo"
+  }
+ },
+ "802": {
+  "class_type": "ModelSamplingAuraFlow",
+  "inputs": {
+   "model": [
+    "801",
+    0
+   ],
+   "shift": 3.0
+  },
+  "_meta": {
+   "title": "음악 샘플링"
+  }
+ },
+ "803": {
+  "class_type": "DualCLIPLoader",
+  "inputs": {
+   "clip_name1": "qwen_0.6b_ace15.safetensors",
+   "clip_name2": "qwen_4b_ace15.safetensors",
+   "type": "ace",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "음악 글 인코더"
+  }
+ },
+ "804": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "ace_1.5_vae.safetensors"
+  },
+  "_meta": {
+   "title": "음악 VAE"
+  }
+ },
+ "805": {
+  "class_type": "TextEncodeAceStepAudio1.5",
+  "inputs": {
+   "clip": [
+    "803",
+    0
+   ],
+   "tags": [
+    "104",
+    0
+   ],
+   "lyrics": "[Instrumental]",
+   "seed": [
+    "109",
+    0
+   ],
+   "bpm": 100,
+   "duration": [
+    "212",
+    0
+   ],
+   "timesignature": "4",
+   "language": "en",
+   "keyscale": "D major",
+   "generate_audio_codes": true,
+   "cfg_scale": 2.0,
+   "temperature": 0.85,
+   "top_p": 0.9,
+   "top_k": 0,
+   "min_p": 0.0
+  },
+  "_meta": {
+   "title": "음악 글 인코딩"
+  }
+ },
+ "806": {
+  "class_type": "EmptyAceStep1.5LatentAudio",
+  "inputs": {
+   "seconds": [
+    "212",
+    0
+   ],
+   "batch_size": 1
+  },
+  "_meta": {
+   "title": "빈 음악"
+  }
+ },
+ "807": {
+  "class_type": "ConditioningZeroOut",
+  "inputs": {
+   "conditioning": [
+    "805",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "음악 부정"
+  }
+ },
+ "808": {
+  "class_type": "KSampler",
+  "inputs": {
+   "model": [
+    "802",
+    0
+   ],
+   "seed": [
+    "109",
+    0
+   ],
+   "steps": 8,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "805",
+    0
+   ],
+   "negative": [
+    "807",
+    0
+   ],
+   "latent_image": [
+    "806",
+    0
+   ],
+   "denoise": 1.0
+  },
+  "_meta": {
+   "title": "음악 만들기"
+  }
+ },
+ "809": {
+  "class_type": "VAEDecodeAudio",
+  "inputs": {
+   "samples": [
+    "808",
+    0
+   ],
+   "vae": [
+    "804",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "음악 풀기"
+  }
+ },
+ "810": {
+  "class_type": "SaveAudioAdvanced",
+  "inputs": {
+   "audio": [
+    "809",
+    0
+   ],
+   "filename_prefix": "sf67v/s11/music",
+   "format": "mp3",
+   "format.quality": "V0"
+  },
+  "_meta": {
+   "title": "배경음악 저장"
+  }
+ },
+ "811": {
+  "class_type": "AudioAdjustVolume",
+  "inputs": {
+   "audio": [
+    "809",
+    0
+   ],
+   "volume": [
+    "111",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "배경음악 크기"
+  }
+ },
+ "812": {
+  "class_type": "TrimAudioDuration",
+  "inputs": {
+   "audio": [
+    "811",
+    0
+   ],
+   "start_index": 0.0,
+   "duration": [
+    "206",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "배경음악을 영상 길이로"
+  }
+ },
+ "901": {
+  "class_type": "AudioMerge",
+  "inputs": {
+   "audio1": [
+    "812",
+    0
+   ],
+   "audio2": [
+    "725",
+    0
+   ],
+   "merge_method": "add"
+  },
+  "_meta": {
+   "title": "배경음악 + 효과음 (음악 길이 기준)"
+  }
+ },
+ "902": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "707",
+    0
+   ],
+   "fps": [
+    "205",
+    0
+   ],
+   "audio": [
+    "901",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "영상 만들기"
+  }
+ },
+ "903": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "902",
+    0
+   ],
+   "filename_prefix": "sf67v/s11/story",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "영상 저장"
+  }
+ }
+}

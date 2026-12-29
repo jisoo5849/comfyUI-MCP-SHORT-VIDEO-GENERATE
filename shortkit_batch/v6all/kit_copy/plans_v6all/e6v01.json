@@ -1,0 +1,117 @@
+{
+ "title": "EP.01 슈뢰딩거의 고양이",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "상자 속 고양이가 / 살아 있으면서 죽어 있다면 믿기시나요?",
+   "phrases": [
+    "상자 속 고양이가",
+    "살아 있으면서",
+    "죽어 있다면",
+    "믿기시나요?"
+   ],
+   "scene": "A dark wooden study at night. On an old oak desk in the upper middle stands a clear glass box lit by soft blue light. Inside it, a real grey tabby cat sits awake, and overlapping the same spot a faint translucent second silhouette of the same cat lies curled asleep, both glowing gently. Bookshelves fade into darkness behind. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The two overlapping cat silhouettes inside the glass box shimmer softly as the awake cat blinks once, then everything holds still.",
+   "visual_hint": "어두운 서재의 원목 책상 위, 은은한 푸른 조명이 비추는 투명 유리 상자 안에서 깨어 앉아 있는 고양이와 잠든 고양이의 반투명 실루엣이 겹쳐 빛나며 카메라가 천천히 줌인한다."
+  },
+  {
+   "subtitle": "양자컴퓨팅의 / '중첩'을 설명하는 유명한 비유입니다",
+   "phrases": [
+    "양자컴퓨팅의",
+    "'중첩'을 설명하는",
+    "유명한 비유입니다"
+   ],
+   "scene": "Close view of the same clear glass box on the oak desk in the dark study. The two overlapping grey tabby cat silhouettes inside are dissolving into fine blue glowing dust that rises and spreads into several soft concentric rings of light floating above the box against a deep navy background. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue glowing dust drifts upward and the concentric light rings expand slowly outward, then everything holds still.",
+   "visual_hint": "유리 상자 속 겹쳐 있던 두 고양이 실루엣이 미세한 푸른 빛가루로 흩어지며, 짙은 남색 스튜디오 배경 한가운데 여러 겹의 동심원 빛 물결로 부드럽게 퍼져 나가는 클로즈업."
+  },
+  {
+   "subtitle": "기존 컴퓨터는 / 영과 일 중 하나만 계산하지만,",
+   "phrases": [
+    "기존 컴퓨터는",
+    "0과 1 중 하나만",
+    "계산하지만,"
+   ],
+   "scene": "Macro shot of a dark brushed-metal workbench. In the upper middle, a single straight row of six small vintage glass light bulbs on switches. Only the second bulb from the left glows warm orange, all others are dark. A thin copper circuit track runs straight beneath the row like a single road. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glowing bulb dims and the next bulb to its right lights up warm orange, one at a time, then everything holds still.",
+   "visual_hint": "어두운 금속 작업대 위 일렬로 놓인 전구 스위치들이 왼쪽부터 차례로 하나씩만 켜졌다 꺼지며, 주황색 빛 신호가 외길 회로를 따라 느리게 이동하는 매크로 샷."
+  },
+  {
+   "subtitle": "양자컴퓨터는 중첩으로 / 여러 가능성을 동시에 계산합니다",
+   "phrases": [
+    "양자컴퓨터는 중첩으로",
+    "여러 가능성을",
+    "동시에 계산합니다"
+   ],
+   "scene": "A deep dark space. In the upper middle float six clear glass spheres at different heights, each holding a small golden arrow pointing a different direction, each glowing a mix of blue and gold. Soft curved ribbons of blue and gold light loop gently between all of the spheres at once, forming one connected web. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. All six glass spheres rotate slowly at the same time and the light ribbons between them pulse together, then everything holds still.",
+   "visual_hint": "깊은 어둠 속 공간에 투명 유리 구슬 수십 개가 공중에 떠올라 동시에 회전하고, 구슬마다 뻗어 나온 푸른빛과 금빛 광선 수백 가닥이 사방으로 한꺼번에 뻗어 나가는 역동적 장면."
+  },
+  {
+   "subtitle": "그래서 변수가 많은 / AI 서비스에 꼭 맞죠",
+   "phrases": [
+    "그래서 변수가 많은",
+    "AI 서비스에 꼭 맞죠"
+   ],
+   "scene": "Inside a modern data center, rows of tall server racks with small blue status lights recede into the distance. In the upper middle in front of them floats a large transparent glass panel showing many small colorful round icons of a shopping bag, a map pin, a sun and a heart, all linked by thin glowing lines into one network. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The small icons on the glass panel drift gently and the glowing lines between them brighten one after another, then everything holds still.",
+   "visual_hint": "현대적인 데이터센터 유리벽 앞, 대형 투명 화면에 쇼핑·지도·날씨·고객 취향 아이콘 수백 개가 폭포처럼 쏟아지며 동시에 연결되어 정확도 게이지가 올라가는 모습."
+  },
+  {
+   "subtitle": "하지만 양자 알고리즘을 / 직접 짜긴 어렵습니다",
+   "phrases": [
+    "하지만 양자 알고리즘을",
+    "직접 짜긴 어렵습니다"
+   ],
+   "scene": "A dim office late at night, lit only by a desk lamp. An empty office chair is pushed back from the desk, facing two large monitors in the upper middle filled with dense tangled abstract glowing symbols and wavy shapes that cannot be read. A cold cup of coffee sits on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The abstract shapes on the monitors flicker faintly and the desk lamp light stays steady, then everything holds still.",
+   "visual_hint": "늦은 밤 스탠드 불빛만 켜진 사무실 책상에서 일반 개발자가 복잡한 수학 기호와 낯선 코드가 빼곡한 듀얼 모니터를 보며 미간을 찌푸리고 머리를 감싸 쥔 오버숄더 샷."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 자동으로 코딩해 줍니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "자동으로 코딩해 줍니다"
+   ],
+   "scene": "A bright tidy desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor shows neat colorful rounded blocks stacking themselves into a clean flowchart of connected boxes, with no readable writing. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor snap into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "밝고 정돈된 모던 소프트웨어 화면, 사용자가 분석 목표를 클릭하자 화면 속 스마트 커서가 깔끔한 코드 블록과 연결 흐름도를 빠른 속도로 스스로 작성해 나가는 클로즈업."
+  },
+  {
+   "subtitle": "양자 AI 모델링까지 / 알아서 해 주죠",
+   "phrases": [
+    "양자 AI 모델링까지",
+    "알아서 해 주죠"
+   ],
+   "scene": "A white and navy scene. A glowing 3D network of layered spheres floats above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it on a white desk, with a progress ring beside it almost full of mint-green light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows and the progress ring fills completely with mint-green light, then everything holds still.",
+   "visual_hint": "화이트와 네이비 톤의 대시보드 배경 위, 자동 작성된 블록들이 연결되며 입체 다층 데이터 노드들이 스스로 정교하게 정렬되고 학습 진행 막대가 100%로 부드럽게 채워지는 장면."
+  },
+  {
+   "subtitle": "덕분에 더 정확한 AI로 / 플랫폼 서비스를 고도화할 수 있습니다",
+   "phrases": [
+    "덕분에 더 정확한 AI로",
+    "플랫폼 서비스를",
+    "고도화할 수 있습니다"
+   ],
+   "scene": "A sunlit startup office. In the upper middle a wall monitor shows one smooth curve rising steeply to a bright peak. Below it sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it beside a smartphone showing neat colorful rounded cards. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve on the monitor glows brighter at its peak and the phone cards shift into a neater order, then everything holds still.",
+   "visual_hint": "햇살이 드는 세련된 IT 스타트업 사무실, 대형 모니터의 예측 정확도 곡선이 가파르게 상승해 최고점을 찍고 스마트폰 앱 추천 화면이 즉각 정교해지며 팀원들이 환하게 웃는 모습."
+  },
+  {
+   "subtitle": "상자를 여는 AI 플랫폼, / StatUpAI로 완성하세요",
+   "phrases": [
+    "상자를 여는 AI 플랫폼,",
+    "StatUpAI로",
+    "완성하세요"
+   ],
+   "scene": "On a dark background a clear glass box stands wide open, and blue and gold streams of light flow out of it into a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it resting in front of it on a dark polished surface. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue and gold light streams flow gently from the open glass box into the glowing analysis box, which brightens once, then everything holds still.",
+   "visual_hint": "어두운 배경 위 투명 유리 상자가 활짝 열리며 찬란한 푸른빛과 금빛 데이터 선들이 세련된 앱 화면으로 모여들고, 화면 중앙에 StatUpAI 로고가 선명히 떠오르는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP01.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_user9_en/v13.json",
+ "read_map": {
+  "0과 1": "영과 일"
+ }
+}

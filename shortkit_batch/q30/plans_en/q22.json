@@ -1,0 +1,41 @@
+{
+  "title": "드문 이상 거래를 가려내는 양자 커널",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "드물게 섞인 이상 거래, / 어떻게 가려낼까요?",
+      "scene": "A clay bar chart stands on a bright pale grid board in the upper middle. On the left, a tall bar built from stacked small white clay beads reaches about two-thirds of the frame height; on the right, a very short bar made of only five coral-red clay beads. The background is clean and pastel. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A few more white beads drop onto the top of the white bar while the coral-red bar stays tiny, then everything holds still."
+    },
+    {
+      "subtitle": "양자 방식은 정상 거래만 / 양자 상태로 옮겨 익혀요",
+      "scene": "On the left, a low wooden rail carries a row of small white clay beads toward the right, while one coral-red clay bead sits alone on the floor beside the rail, set aside. At the end of the rail, two little clay stands each hold a transparent glass qubit sphere with a small golden arrow inside, both arrows pointing up. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white beads roll along the rail toward the qubit spheres and touch them, then everything holds still."
+    },
+    {
+      "subtitle": "양자 상태끼리 겹치는 정도로 / 정상 범위에 울타리를 쳐요",
+      "scene": "A clay dot chart on a bright pale grid board: in the center, about ten small white clay dots gather in a rounded cluster, each wrapped in a translucent mint-green halo that slightly overlaps its neighbors. One coral-red dot sits alone, far outside the cluster. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The overlapping halos merge into one and their outer edge turns into a smooth glowing mint-green boundary line, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 이 겹침 원리로 / 데이터의 정상 범위를 그려요",
+      "scene": "A clay flow diagram on a tabletop: on the left, a small grid board with white dots inside a smooth glowing mint-green boundary line. An arrow-shaped rail leads right to a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft mint-green glow travels from the grid board along the rail into the box, and the box glows brighter, then everything holds still."
+    },
+    {
+      "subtitle": "울타리 밖으로 벗어난 거래를 / 드문 사례로 따로 짚어 내요",
+      "scene": "In the back, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front, a bright grid board shows white clay dots inside a smooth glowing mint-green boundary line and one coral-red dot sitting outside the line. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A thin mint-green glow line grows from the boundary line and circles around the coral-red dot outside it, then everything holds still."
+    },
+    {
+      "subtitle": "이상 사례가 적어도 정상만 익혀 / 이상 거래를 더 잘 찾기도 해요",
+      "scene": "A clay comparison chart on a grid board. Left: a plain gray clay computer, a gray-rimmed glass column before it holding two coral-red beads, three loose ones outside. Right: a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, a mint-rimmed glass column before it holding three coral-red beads, two loose ones outside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-rimmed glass column on the right glows brighter, then everything holds still."
+    },
+    {
+      "subtitle": "이상 거래를 걸러 내는 솔루션의 / AI 모델이 더 정확해질 수 있어요",
+      "scene": "A clear glass tube runs from an empty open plain clay wallet on the left, with no cards or coins, carrying small white beads and one coral-red bead through a mint-green glowing arch gate built of round clay nodes joined by sticks, topped by a small glass sphere with a golden arrow. One short side branch angled downward ends at a small red dish. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the coral-red bead slides into the side branch and drops into the red dish, then everything holds still."
+    }
+  ]
+}

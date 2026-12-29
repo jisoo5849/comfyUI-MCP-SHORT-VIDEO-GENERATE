@@ -1,0 +1,9 @@
+제출됨 {"name": "a_ltx1", "at": "2026-12-08T09:16:03.127Z", "prompt_id": "cc83adcb-1493-4b25-9302-51f9ac690ecd", "number": 7103, "node_errors": {}}
+기다리는 중 0분째 (prompt_id cc83adcb-1493-4b25-9302-51f9ac690ecd)
+끝: success, 기다림 포함 136초, 실행 124초
+내려받음: output/elx_js/results/shorts_kit_00008_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00008.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00008.flac
+점검: {"총 길이": {"sec": 5.38, "ok": null}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 1, "plan": 1, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "해당 없음"}}
+완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\_시험\02_LTX1컷시험_막대.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\_시험\\02_LTX1컷시험_막대.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 0.935, 'bgm_used_sec': 1.625, 'in_sec': 5.375, 'out_sec': 7.375, 'card_sec': 2.0, 'size': '720x1280', 'fps': '24/1'})
+마무리 끝

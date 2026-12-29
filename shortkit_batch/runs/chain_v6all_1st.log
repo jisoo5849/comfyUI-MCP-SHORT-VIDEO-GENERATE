@@ -1,0 +1,4 @@
+e6v01 준비 실패 → 다음 편
+    best = min(cs.values(), key=lambda c: c["score"])
+                                          ~^^^^^^^^^
+KeyError: 'score'

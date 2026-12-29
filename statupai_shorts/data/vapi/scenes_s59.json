@@ -1,0 +1,48 @@
+{
+ "prefix": "sf67v/s59",
+ "music": "cinematic electronic, slow rising strings with synth arpeggio, quantum mystery turning into confidence, polished technology trailer, instrumental, short-form background music",
+ "scenes": [
+  {
+   "frames": 113,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light and tiny details move: the coins on the counter glint softly. Sound: soft warm room ambience with a quiet low string drone, no voice, no speech.",
+   "image": "Vertical 9:16 antique copperplate engraving illustration printed on aged warm sepia parchment paper that fills the entire picture from edge to edge, fine dark brown ink lines with delicate cross-hatching, classical old book illustration style, elegant and detailed. An illustration of a young woman bank clerk in a nineteenth-century dress standing behind an old wooden bank counter with a low brass grille, with an open ledger and a few coins on the counter. The illustration stays in the upper three quarters of the picture; the bottom quarter is plain empty parchment. Absolutely no text, no letters, no numbers, no captions and no signature anywhere.",
+   "image_file": "sf67_s59_k1.png",
+   "seed_offset": 591
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light and tiny details move: the outline of the small circle glows softly. Sound: soft warm room ambience with a quiet low string drone, no voice, no speech.",
+   "image": "Vertical 9:16 antique copperplate engraving illustration printed on aged warm sepia parchment paper that fills the entire picture from edge to edge, fine dark brown ink lines with delicate cross-hatching, classical old book illustration style, elegant and detailed. An illustration of an old diagram of one large circle with a smaller circle drawn completely inside it, the smaller circle lightly shaded. The illustration stays in the upper three quarters of the picture; the bottom quarter is plain empty parchment. Absolutely no text, no letters, no numbers, no captions and no signature anywhere.",
+   "image_file": "sf67_s59_k2.png",
+   "seed_offset": 592
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light moves: the bright bands glow softly and the waves shimmer. Sound: soft airy ambience with a gentle low resonant tone, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint illustration drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan glowing line drawings, flat vector style, clean and elegant. One large drawing of two small glowing dots side by side, each one the center of many thin concentric circles, the two sets of circles overlapping in the middle and making a pattern of bright and dark bands. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. Absolutely no text, no letters, no numbers and no labels anywhere.",
+   "image_file": "sf67_s59_k3.png",
+   "seed_offset": 593
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light moves: the two bars glow softly one after the other and the check mark glows. Sound: soft airy ambience with a gentle low resonant tone, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint illustration drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan glowing line drawings, flat vector style, clean and elegant. One large drawing of a simple bar chart of two bars, the left bar clearly taller than the right bar, with a large check mark beside it. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. Absolutely no text, no letters, no numbers and no labels anywhere.",
+   "image_file": "sf67_s59_k4.png",
+   "seed_offset": 594
+  },
+  {
+   "frames": 121,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light moves: the needle tip glows and the rim of the compass shimmers. Sound: soft airy ambience with a gentle low resonant tone, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint illustration drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan glowing line drawings, flat vector style, clean and elegant. One large drawing of a round compass whose needle points steadily straight up, standing on the grid. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. Absolutely no text, no letters, no numbers and no labels anywhere.",
+   "image_file": "sf67_s59_k5.png",
+   "seed_offset": 595
+  },
+  {
+   "frames": 73,
+   "video": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly. Sound: a calm deep resonant tone, no voice, no speech.",
+   "image": "",
+   "image_file": "sf67_end2.png",
+   "seed_offset": 596
+  }
+ ]
+}

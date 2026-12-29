@@ -1,0 +1,41 @@
+{
+  "title": "고객 무리를 정확히 나누는 양자 모델",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "흩어진 고객 데이터를 두 무리로 / 어디서 나눠야 할까요?",
+      "scene": "A clay scatter plot on a bright cream grid board lying flat on a tabletop, seen from a high three-quarter angle: six round white clay dots, three loosely spread in the upper half and three in the lower half. A thin wooden divider plank floats just above the dots, in the gap between the upper and lower groups. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The thin wooden divider plank tilts slowly left and right above the gap between the two groups, then everything holds still."
+    },
+    {
+      "subtitle": "점은 고객, 멀수록 굵은 선 / 그 선을 많이 끊을수록 잘 나눠요",
+      "scene": "The same cream grid board lying flat, seen from a high three-quarter angle, with six white clay dots. Three thick navy-blue clay threads each join an upper dot to the far lower dot facing it, and thin cream-white threads join nearby dots inside each group. A thin upright wooden plank, standing on its edge, hovers just above the gap between the two groups. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The upright wooden plank lowers straight down into the gap, slicing through the three thick navy threads, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘은 이런 나눔이 / 답으로 나올 확률을 키워요",
+      "scene": "At the top, a row of six transparent glass qubit spheres, each with a small golden arrow inside. Below them, two thin clay circuit strips, one sky-blue and one peach. At the bottom, a clay bar chart: two medium gray bars and two mint-green bars of the same medium height in mirrored positions, each mint bar topped by a larger disc split half yellow and half purple. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two mint-green bars rise equally tall while the two gray bars shrink lower, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 이 양자 방법을 / 보통 컴퓨터 계산과 함께 써요",
+      "scene": "A clay flow diagram: on the left, the cream grid board with three yellow dots above and three purple dots below, a wooden divider plank between them, and a few small glowing beads at the start of the rail. An arrow-shaped rail runs right into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing beads travel along the rail into the analysis box, then everything holds still."
+    },
+    {
+      "subtitle": "양자와 보통 계산이 번갈아 / 고객 무리를 나눌 답을 다듬어요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Left of it, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. Right of it, a small white clay computer with a blank screen. A round rail loop links all three, with a glowing bead resting beside the chip. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing bead travels once around the rail loop and stops in front of the analysis box, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 서로 먼 고객끼리 / 다른 무리로 갈리도록 나눠요",
+      "scene": "Two cream grid boards lying flat side by side. Left: a coral plank slanted across, yellow and purple dots mixed, a red X below. Right: two yellow dots above, two purple below, an upright wooden plank hovering over the gap, a green check below, and beside it a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. On the right board the upright wooden plank lowers straight down into the gap between the yellow and purple dots, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 고객 분석 AI가 / 무리를 정확히 나누게 도와요",
+      "scene": "A tiny clay shop shelf with two levels: the upper holds only yellow gift boxes, the lower only purple gift boxes, with one empty spot at its end and one more purple gift box on the tabletop right next to it; no price tags or signs. Beside the shelf sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. That purple gift box slides onto the lower shelf into the empty spot, then everything holds still."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "플랑크와 양자라는 생각의 시작",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "양자라는 생각은 / 어떤 빛에서 시작됐을까요?",
+      "scene": "A round clay furnace sits in the upper middle of a plain, dim surface. One small circular hole in its side glows a faint deep red from within, while the rest of the furnace and the background stay dim and quiet. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glow in the furnace hole slowly shifts from deep red through orange to bright white, then everything holds still."
+    },
+    {
+      "subtitle": "백여 년 전 베를린에선 / 달군 가마 속 빛을 정밀히 쟀어요",
+      "scene": "On the left, the small round clay furnace sends a soft beam from its glowing hole through a tiny clay prism. The prism fans the light into a rainbow band, violet on the left and red on the right, along the bottom of an upright bright grid board on the right, where pale faint white clay dots already form one gentle hill. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The pale dots brighten one by one from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "그런데 긴 파장 쪽 측정값이 / 당시 공식과 어긋났어요",
+      "scene": "An upright bright grid board fills the upper middle, with a rainbow band along its bottom, violet on the left and red on the right. White clay dots form one hill. A smooth gray clay curve hugs the dots on the left and at the peak, but on the red right side it sags clearly below them, leaving a wide empty gap. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft coral glow fills the empty gap between the sagging gray curve and the dots on the right, then everything holds still."
+    },
+    {
+      "subtitle": "어느 일요일 실험가 루벤스가 / 플랑크에게 알렸죠",
+      "scene": "Warm late-afternoon light. In the foreground left stands a grid board with a sagging gray curve and a coral gap; two small clay houses sit farther back, the right one with a window glowing plain warm yellow, curtains drawn. An arrow-shaped clay rail curves from the board to the door of the right house. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A single coral bead rolls along the rail from the board and stops at the door of the right house, then everything holds still."
+    },
+    {
+      "subtitle": "플랑크는 그날 밤 측정에 맞는 / 새 공식을 찾아냈어요",
+      "scene": "A deep navy night backdrop with a small clay crescent moon near the top. In the middle stands an upright bright grid board with white clay dots forming one hill. A faint thin gray line still sags on the right, and a thick raised mint-green clay curve already runs from the left end up to the peak, touching every dot on the way. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green curve continues down the right side through the remaining dots, then everything holds still."
+    },
+    {
+      "subtitle": "두 달 뒤 이유를 밝히려고 / 에너지를 덩어리로 나눴죠",
+      "scene": "A small upright grid board with a mint-green curve through round dots stands at the back. In front, two shapes of equal height stand side by side: on the left, a smooth gray clay ramp; on the right, a golden clay staircase with four even, chunky steps. A single glowing golden bead rests on the lowest step. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead hops up two steps, one at a time with small bounces, never sliding between steps, then everything holds still."
+    },
+    {
+      "subtitle": "양자는 어긋난 데이터를 / 외면하지 않아서 태어났어요",
+      "scene": "An upright bright grid board with white clay dots forming one hill and a gray line sagging on the right. Only the dots on the right that stand above the sagging gray line are coral. Just in front of those coral dots stands a small golden clay staircase with four even steps, a golden bead resting on its third step. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead hops up onto the top step right in front of the coral dots, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 어긋난 값을 / 버리기 전에 따져요",
+      "scene": "At the back center stands a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A rail runs into it from a small grid board of coral dots on the left. In front lies a wooden grid tray of four cells, each with one coral clay dot; three cells hold dim green clay checks and one a dim red clay cross. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A mint glow from the box sweeps over the tray, and the checks and the cross light up brightly, then everything holds still."
+    },
+    {
+      "subtitle": "값을 따져 본 분석이라 / 논문 결과를 더 믿을 수 있죠",
+      "scene": "A lab bench with a small round clay furnace and a tiny clay prism at the back. In front stand two white chart boards side by side. On the left gray board the right-side dots are missing and a gray curve sags low; on the right board one stray dot is set aside below, dimmed, and a mint curve passes through all the other dots, the once-coral ones now tinted mint. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint curve on the right board glows softly along its dots while the gray board stays dull, then everything holds still."
+    }
+  ]
+}

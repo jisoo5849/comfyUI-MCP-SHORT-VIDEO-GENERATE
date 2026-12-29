@@ -1,0 +1,120 @@
+{
+ "title": "EP.13 에니그마 암호와 양자 파워",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "절대 못 푼다던 / '에니그마 암호'를 아시나요?",
+   "phrases": [
+    "절대 못 푼다던",
+    "'에니그마 암호'를",
+    "아시나요?"
+   ],
+   "scene": "A 1940s underground operations room at night with bare brick walls. In the upper third, under a single warm hanging bulb, a heavy antique cipher machine with a dark metal body, three brass rotor wheels on top and rows of blank round buttons, no letters on it, sits close on a worn wooden desk. Deep navy shadows fill the lower part. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The three brass rotor wheels turn slowly one step at a time and the hanging bulb glows warm and steady, then everything holds still.",
+   "visual_hint": "1940년대 어두운 지하 작전실 나무 책상 위, 은은한 백열등 불빛 아래 묵직한 금속 톱니바퀴 암호 타자기의 다이얼이 철컥거리며 돌아가는 클로즈업."
+  },
+  {
+   "subtitle": "수학자 튜링의 기계가 / 결국 그 암호를 깼죠",
+   "phrases": [
+    "수학자 튜링의 기계가",
+    "결국 그 암호를 깼죠"
+   ],
+   "scene": "The same underground room, wider. In the upper third, a wall-sized bronze decoding machine fills the back wall, its front covered with rows of large round drums in black, red and brass. Below the drums, a long row of small round lamps glows scattered red. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The round drums spin and then stop together, and the row of small lamps turns from scattered red to steady warm gold, then everything holds still.",
+   "visual_hint": "벽면 가득 회전하던 대형 해독 기계의 원형 톱니바퀴들이 일제히 딸깍 멈춰 서며, 뒤섞여 있던 알파벳들이 선명한 문장으로 풀리는 극적 장면."
+  },
+  {
+   "subtitle": "양자컴퓨팅의 / 해독 능력은 그보다 강합니다",
+   "phrases": [
+    "양자컴퓨팅의",
+    "해독 능력은",
+    "그보다 강합니다"
+   ],
+   "scene": "A dark modern quantum lab. In the upper third floats a large glowing blue circular dial made of thin rings of light, shaped like a brass rotor wheel, with a transparent glass sphere holding a small golden arrow at its center. Around it a vast pattern of tiny blue and gold dots fills the dark. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue rings of the dial turn quickly in opposite directions and a fine grid of blue light sweeps across the dot pattern in one fast pass, then everything holds still.",
+   "visual_hint": "빈티지 금속 톱니바퀴가 빛나는 현대식 원형 디지털 다이얼과 고속 푸른 광선 격자로 변환되어 거대한 암호 패턴을 단숨에 훑는 매치 컷."
+  },
+  {
+   "subtitle": "금융과 보안의 이상 거래도, 교묘한 암호와 같죠",
+   "phrases": [
+    "금융과 보안의",
+    "이상 거래도",
+    "교묘한 암호와 같죠"
+   ],
+   "scene": "A dark modern financial security control room at night with empty desks in rows. In the upper third, a huge curved wall screen glows with countless tiny blue dots flowing in smooth streams. Hidden among them, one tiny red dot flickers faintly. Desk monitors below glow dim blue. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue dot streams flow steadily across the wall screen and the one tiny red dot flickers faintly, then everything holds still.",
+   "visual_hint": "현대적인 금융 보안 관제센터 대형 스크린, 수백만 건의 푸른 정상 거래 흐름 사이에 미세하게 숨어든 붉은 이상 신호가 교묘히 깜빡이는 모습.",
+   "subtitle_before": "금융과 보안의 / 이상 거래도 교묘한 암호와 같죠"
+  },
+  {
+   "subtitle": "그래서, 기존 AI가 놓치는 이상 징후도, 양자로 잡아냅니다",
+   "phrases": [
+    "그래서 기존 AI가",
+    "놓치는 이상 징후도",
+    "양자로 잡아냅니다"
+   ],
+   "scene": "Close view of the huge curved wall screen in the dark control room, countless tiny blue dots flowing in smooth streams. A wide band of soft blue scanning light crosses the upper third, and inside it three tiny red dots are clearly lit, each ringed by a bright gold circle. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The band of blue scanning light moves slowly down the screen and the gold rings around the red dots brighten one by one, then everything holds still.",
+   "visual_hint": "기존 필터가 지나쳐 버린 수많은 정상 거래 로그 사이를 푸른 스캔 빛이 통과하며, 교묘히 숨어 있던 붉은 이상 거래 점들만 또렷이 포착하는 화면.",
+   "subtitle_before": "그래서 기존 AI가 / 놓치는 이상 징후도 양자로 잡아냅니다"
+  },
+  {
+   "subtitle": "하지만 보안 연구자가 / 양자 탐지 코드를 짜긴 어렵죠",
+   "phrases": [
+    "하지만 보안 연구자가",
+    "양자 탐지 코드를",
+    "짜긴 어렵죠"
+   ],
+   "scene": "A dim financial security lab late at night. An empty office chair is pushed back from a cluttered desk under one desk lamp. In the upper third, a wide monitor glows with a dense tangle of scattered colored blocks and crossing lines tinted coral-red. Crumpled paper sheets lie on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red tangle on the monitor flickers softly and the desk lamp light stays steady, then everything holds still.",
+   "visual_hint": "금융 보안 연구실 책상, 복잡한 패턴 수식과 낯선 코드 창 사이에서 고심하는 보안 AI 연구원의 오버숄더 클로즈업."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 탐지 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "탐지 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright tidy security lab desk in soft daylight. In the upper third, a wide monitor shows rounded colorful blocks stacking neatly into tidy columns. In front of it stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor snap into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 보안 분석 플랫폼 UI에서 거래 로그 데이터셋을 선택하자, 자동 코딩 창이 정교한 패턴 탐색 코드를 즉각 작성하는 장면."
+  },
+  {
+   "subtitle": "패턴을 분석하는 / 양자 AI 모델링까지 해내죠",
+   "phrases": [
+    "패턴을 분석하는",
+    "양자 AI 모델링까지",
+    "해내죠"
+   ],
+   "scene": "A white and navy studio. In the upper third floats a large 3D grid of hundreds of small glowing blue cubes, and a few cubes deep inside glow red, each wrapped in a thin gold outline. Below the grid stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. A soft wave of mint-green light passes through the cube grid and the red cubes in gold outlines brighten, then everything holds still.",
+   "visual_hint": "수백만 건의 복잡한 데이터 격자를 자동 학습 모델이 단숨에 분석하며, 숨은 이상 징후 탐지 모델이 높은 정밀도로 완성되는 3D 시각화."
+  },
+  {
+   "subtitle": "그 결과, 탐지 정확도를 높여, 보안과 금융 연구를 앞당깁니다",
+   "phrases": [
+    "그 결과",
+    "탐지 정확도를 높여",
+    "보안과 금융 연구를",
+    "앞당깁니다"
+   ],
+   "scene": "A sunlit modern research office with an empty meeting table. In the upper third, a wall display shows a mint-green curve rising high to a bright peak and a coral curve falling low. On the table stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve glows brighter at its peak while warm sunlight fills the room, then everything holds still.",
+   "visual_hint": "오탐률이 대폭 줄고 정밀 탐지율이 최고치를 기록한 연구 결과 대시보드를 보며 안도하고 미소 짓는 보안·금융 연구팀의 모습.",
+   "subtitle_before": "그 결과 / 탐지 정확도를 높여 보안과 금융 연구를 앞당깁니다"
+  },
+  {
+   "subtitle": "복잡한 패턴 속 암호, / StatUpAI로 풀어 보세요",
+   "phrases": [
+    "복잡한 패턴 속 암호,",
+    "StatUpAI로",
+    "풀어 보세요"
+   ],
+   "scene": "The underground room with brick walls, now lit warm gold. In the upper third, a large shield shape of soft mint-green light rises above the glowing brass rotor wheels of an old cipher machine. In front on the wooden desk stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The brass rotor wheels turn once and stop, and the mint-green shield of light brightens and settles, then everything holds still.",
+   "visual_hint": "회전하던 빈티지 금속 다이얼이 견고하게 빛나는 현대적 디지털 방패와 StatUpAI 로고로 완성되는 묵직하고 세련된 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6/기획틀/CEO_EP13.json (subtitle·phrases 그대로), 장면은 visual_hint 를 사람·글자 없이 옮김 | 12-21 er13: 컷 4·5·9 읽는 대사에 쉼표(뜻 마디), 목소리는 tts_pick 으로 고름"
+}

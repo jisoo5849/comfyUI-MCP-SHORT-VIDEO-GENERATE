@@ -1,0 +1,51 @@
+{
+  "title": "설문 핵심 문항, 양자 최적화로 고르기",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "문항이 많은 설문에서 / 핵심은 어떻게 고를까요?",
+      "scene": "On the right, a tall stack of smooth blank cream clay cards, each with a single row of three small raised empty clay rings, no lines. Beside the stack, two loose blank cream clay cards lie flat on the table. On the left, a wide wooden grid tray table packed with many small pastel clay tiles in pink, yellow, blue, lavender, peach, and sage, all equally dim. Soft cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two loose blank cards beside the stack slide up onto its top, then everything holds still."
+    },
+    {
+      "subtitle": "조합이 너무 많을 때 / 과학자들은 쇠 풀림을 떠올렸죠",
+      "scene": "On the left, an upright bright grid board bar chart whose clay bars rise from short to tall, left to right. On the right, a small clay forge with a thick iron bar resting on a little anvil, the bar glowing bright orange with heat. Between them, a few small pastel tiles from the survey tray lie in a loose pile. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The last bar on the right shoots up far taller than all the others, then everything holds still."
+    },
+    {
+      "subtitle": "달군 쇠를 천천히 식히면 / 원자가 안정된 자리를 찾죠",
+      "scene": "On the left, the thick iron bar lies on the little anvil, its orange glow slowly fading. On the right, a shallow three-by-three grid tray with nine round gray clay atom beads scattered loosely across it, none in a cell yet. A soft curved clay arrow points from the iron bar to the tray, over a pale warm background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The nine gray atom beads roll into the nine cells, one bead in each, then everything holds still."
+    },
+    {
+      "subtitle": "잘 맞는 조합일수록 / 낮은 골짜기에 두었죠",
+      "scene": "An upright bright grid board holds a raised clay curve of rolling hills and valleys of different depths; only the bottom of the deepest valley is mint-green. On top of the hills rest three small clusters of pastel tiles, one cluster tinted mint-green. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tile clusters slide down into the valleys, and the mint-tinted cluster settles in the deepest valley, then everything holds still."
+    },
+    {
+      "subtitle": "하지만 높은 언덕 앞에선 / 얕은 골짜기에 갇히곤 했죠",
+      "scene": "The same upright grid board and raised clay curve: a shallow valley on the left, then a very tall, thin hill in the middle, then the deepest valley with a mint-green bottom on the right. A gray clay ball rests in the shallow valley. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gray ball rolls partway up the tall hill, slides back, and settles in the shallow valley again, then everything holds still."
+    },
+    {
+      "subtitle": "일본의 두 물리학자는 / 언덕을 뚫는 양자 흔들림을 썼죠",
+      "scene": "An upright grid board with a raised clay curve: a shallow valley on the left, a very tall, thin hill in the middle with a faint glowing narrow channel running straight through its base, and the deepest valley with a mint-green bottom on the right. In the shallow valley sit a transparent glass qubit sphere with a small golden arrow inside and, beside it, a gray clay ball. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glass qubit sphere rolls through the glowing channel inside the tall hill and settles at the bottom of the deepest mint valley, while the gray ball stays put, then everything holds still."
+    },
+    {
+      "subtitle": "설문의 핵심 문항 조합도 / 가장 낮은 골짜기에 있죠",
+      "scene": "Above, the same grid board and clay curve, its deepest valley glowing mint-green. Right against its lower edge sits the wooden grid tray packed with small pastel tiles; only a pink tile, a blue tile, and a peach tile stand raised above the rest. A short glowing rail runs from the three raised tiles up to the bottom of the deepest valley. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The raised pink, blue, and peach tiles slide up the short rail and settle together at the bottom of the deepest valley, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi의 양자 최적화가 / 꼭 물을 문항 조합을 찾아요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a tray of pastel tiles joins the box by a short rail. On the right, a two-row wooden grid tray: the top row holds every tile color, with pink, blue, and peach tiles raised, and the empty bottom row has a mint-green rim. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three raised tiles slide down into the bottom row, then everything holds still."
+    },
+    {
+      "subtitle": "군더더기 문항을 덜어 / SCI급 설문 결론이 선명해요",
+      "scene": "On a desk in a quiet clay study room, a tall gray clay card stack on the left leans to one side with pastel clay tiles scattered around its base. On the right, three thin cream clay cards lie neatly on a mint-rimmed base, each holding one tile in pink, blue, or peach. A small arched window and a green desk lamp stay soft behind. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gray stack on the left leans a little further while the three cards on the right stay perfectly neat, then everything holds still."
+    }
+  ]
+}

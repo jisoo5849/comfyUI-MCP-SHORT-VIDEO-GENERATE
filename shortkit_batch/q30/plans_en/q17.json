@@ -1,0 +1,41 @@
+{
+  "title": "맨해튼 길찾기와 양자 알고리즘",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "바둑판 같은 맨해튼 거리, / 어느 길로 가야 좋을까요?",
+      "scene": "A small clay street grid on a white tabletop, five blocks by five, lined with low, long rectangular pastel clay block buildings. A mint clay marble sits at the bottom-left corner and a golden clay star at the top-right corner. Three raised white clay ribbon routes of equal length join them, meeting only at the start and end: one turns right first, one goes up first, and one zigzags in an even staircase. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three white ribbon routes softly light up one after another, then everything holds still."
+    },
+    {
+      "subtitle": "여러 차가 길을 나눠 쓰면 / 막힘 없는 조합 찾기가 어려워요",
+      "scene": "The same clay street grid with the three raised white ribbon routes from the mint marble to the golden star. A cluster of small coral-red clay cars waits beside the mint marble, and more cars already sit on the routes: crowded on one, a few on another, a single car on the third. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral-red cars on the crowded route slowly roll closer together into a tight jam, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘은 간섭으로 / 좋은 조합이 나올 확률을 키워요",
+      "scene": "At the top, three transparent glass qubit spheres with a small golden arrow inside float in a row. Below them on a bright clay board stand three clay bars of about the same height, two coral and one mint-green. In front of each bar lies a tiny staircase road piece: two small coral cars sit on each piece in front of the coral bars, and the piece in front of the mint bar is empty. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two coral bars sink low while the mint-green bar behind the empty road rises tall, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 이처럼 길 대신 / 데이터 항목 조합을 골라요",
+      "scene": "A clay street grid with six small data cylinders of stacked discs at its crossings, each cylinder a different soft pastel color. A raised mint-green ribbon route climbs in a staircase past three of the cylinders to a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A small glowing orb rests at the start of the route. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A glowing orb travels along the mint ribbon route, lighting the three cylinders it passes, and flows into the analysis box, then everything holds still."
+    },
+    {
+      "subtitle": "항목마다 큐비트를 하나씩 두고 / 막힌 길 피하듯 군더더기를 빼요",
+      "scene": "A wooden grid tray with six compartments in a row, each holding one clay data cylinder under a transparent glass qubit sphere with a small golden arrow inside. In three compartments the arrow points up, the cylinder is mint-green, and a green check-mark piece lies in front; in the other three the arrow points down, the cylinder is coral, and a red cross piece lies in front. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three coral cylinders under the down arrows slowly tip over and lie flat in their compartments, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 꼭 필요한 항목만 남아 / 예측이 실제 값에 더 가까워요",
+      "scene": "Two bright boards, each with three pastel block buildings of varied heights and a slim bar beside each. Left, behind a gray clay funnel heaped with coral and pastel data cylinders, the gray bars miss the rooftops widely. Right, behind a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, the mint bars stand at half height. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green bars on the right board slowly grow until they come much closer to their rooftops than the gray bars, then everything holds still."
+    },
+    {
+      "subtitle": "골라낸 항목 조합으로 / SCI급 논문의 분석을 세워요",
+      "scene": "A small clay street grid of pastel block buildings. A raised mint-green ribbon route climbs in a staircase from a mint clay marble at the bottom-left to a golden clay star at the top-right. Beside the star lie a single white sheet showing only one mint-green line chart and a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft mint glow travels along the ribbon route from the marble to the golden star, then everything holds still."
+    }
+  ]
+}

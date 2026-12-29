@@ -1,0 +1,108 @@
+{
+ "title": "EP.21 양자 노이즈와 NISQ 시대",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "완벽한 양자컴퓨터가 나오려면 / 10년은 더 걸린다고들 하죠.",
+   "scene": "A long dim corridor of a modern lab at dawn, lined with dark steel racks with small blue status lights. Far away at its end, in the upper middle, a tall golden quantum machine of stacked gold-plated discs glows softly, distant and small. In the foreground on a steel bench rests an antique brass pocket watch resting closed. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The distant golden machine glows softly while the blue status lights along the corridor blink slowly, then everything holds still.",
+   "phrases": [
+    "완벽한 양자컴퓨터가",
+    "나오려면 10년은",
+    "더 걸린다고들 하죠"
+   ]
+  },
+  {
+   "subtitle": "지금은 오류가 섞인 초기 단계, / 'NISQ 시대'이기 때문입니다.",
+   "scene": "A dark lab bench in deep navy light. In the upper middle, five transparent glass spheres, each with a small golden arrow inside, stand in a row on small brass stands, glowing blue. Faint coral-red specks of noise flicker around them like static, blurring two of the golden arrows. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red specks of noise flicker around the spheres and the two blurred arrows waver softly, then everything holds still.",
+   "phrases": [
+    "지금은 오류가",
+    "섞인 초기 단계,",
+    "'NISQ 시대'이기",
+    "때문입니다"
+   ]
+  },
+  {
+   "subtitle": "그럼 그때까지 손 놓고 / 기다리기만 해야 할까요?",
+   "scene": "A quiet office at dusk with a wide window onto a fading orange sky. An empty office chair is turned toward the window. On the desk in the upper middle rests an antique brass pocket watch resting closed, beside a small desktop computer whose screen is switched off and dark. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The orange sky outside fades slowly and the brass pocket watch glints once in the last light, then everything holds still.",
+   "phrases": [
+    "그럼 그때까지 손 놓고",
+    "기다리기만 해야 할까요?"
+   ]
+  },
+  {
+   "subtitle": "아닙니다, 지금도 강력한 / 실전 알고리즘이 돌아갑니다.",
+   "scene": "A modern data center at night, server racks with blue status lights fading behind. In the upper middle, the same five transparent glass spheres, each with a small golden arrow inside, glow bright steady blue and gold, linked by thin glowing threads of light, with only a few faint coral-red specks left around them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The thin threads between the spheres pulse brightly one after another while the faint coral-red specks fade, then everything holds still.",
+   "phrases": [
+    "아닙니다, 지금도",
+    "강력한 실전 알고리즘이",
+    "돌아갑니다"
+   ]
+  },
+  {
+   "subtitle": "다만 오류를 피해 안정적으로 / 양자 코딩하기가 어렵죠.",
+   "scene": "A dim office late at night, lit by one desk lamp. An empty office chair is pushed back from the desk. In the upper middle, a slim monitor displays one narrow winding path weaving between many coral-red dots, tangled and hard to follow. An antique brass pocket watch resting closed lies on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red dots on the monitor flicker faintly and the lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "다만 오류를",
+    "피해 안정적으로",
+    "양자 코딩하기가 어렵죠"
+   ]
+  },
+  {
+   "subtitle": "현업 팀엔 지금 당장 정확도를 / 높일 도구가 필요한데도요.",
+   "scene": "An empty modern meeting room in daylight, chairs neatly tucked around a long table. In the upper middle, a wall monitor displays one low, flat grey curve that barely rises, with no axes or writing. On the table rests an antique brass pocket watch resting closed, beside a small stack of blank paper. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Daylight shifts softly across the table and the flat grey curve on the monitor flickers dimly, then everything holds still.",
+   "phrases": [
+    "현업 팀엔",
+    "지금 당장 정확도를",
+    "높일 도구가",
+    "필요한데도요"
+   ]
+  },
+  {
+   "subtitle": "그래서 StatUpAI가 실전 / 코딩을 자동화합니다.",
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. An antique brass pocket watch resting closed rests in front of the box. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "그래서 StatUpAI가",
+    "실전 코딩을",
+    "자동화합니다"
+   ]
+  },
+  {
+   "subtitle": "이어서 안정적인 실전 양자 / AI 모델링까지 수행하죠.",
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it, the five transparent glass spheres, each with a small golden arrow inside, float in a calm arc, linked by thin steady mint-green threads. Beside it sits a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green threads between the spheres glow steadily brighter and the analysis box pulses softly once, then everything holds still.",
+   "phrases": [
+    "이어서 안정적인 실전",
+    "양자 AI 모델링까지",
+    "수행하죠"
+   ]
+  },
+  {
+   "subtitle": "덕분에 기다림 없이 오늘부터 / AI 플랫폼을 고도화합니다.",
+   "scene": "A sunlit startup office in early morning light. In the upper middle, a wall monitor displays one smooth curve rising steeply to a bright mint-green peak, with no axes. Below it on the desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside an antique brass pocket watch resting closed. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the pocket watch glints in the morning sun, then everything holds still.",
+   "phrases": [
+    "덕분에 기다림 없이",
+    "오늘부터 AI 플랫폼을",
+    "고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "기다림 없는 양자 AI, / StatUpAI로 만나 보세요.",
+   "scene": "A dark polished surface lit by the first golden light of sunrise through a tall window. In the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it rests an antique brass pocket watch resting closed, glinting gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The sunrise light grows slowly warmer and the analysis box glows brighter mint-green, then everything holds still.",
+   "phrases": [
+    "기다림 없는 양자 AI,",
+    "StatUpAI로",
+    "만나 보세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

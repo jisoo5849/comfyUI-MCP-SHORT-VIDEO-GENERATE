@@ -1,0 +1,41 @@
+{
+  "title": "향연의 반쪽과 짝짝이 양말",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "플라톤 향연 속 갈라진 반쪽은 / 왜 서로 꼭 맞는 짝일까요?",
+      "scene": "On a plain white pedestal in the upper middle, a round pastel clay ball has been split into two halves like a geode. The two halves sit close to the center with a small gap, facing each other at a slight angle toward the viewer, so their sparkling violet crystal insides are partly visible in mirror-matching patterns, and their jagged zigzag edges match exactly. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two halves slide straight toward each other until their jagged edges lock together into one whole ball, then everything holds still."
+    },
+    {
+      "subtitle": "미리 정해진 짝이라서요 / 물리학자 벨이 든 짝짝이 양말처럼",
+      "scene": "A short clay clothesline stretches between two small wooden posts in the upper middle. A single plain pink clay sock hangs on the left part of the line and a single plain yellow clay sock hangs on the right part, each large, about a quarter of the frame wide, held by a small wooden clothespin, with a modest gap between them. No patterns. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Both socks sway gently on the line and come to rest at the same moment, then everything holds still."
+    },
+    {
+      "subtitle": "그런데 양자 얽힘의 두 입자는 / 미리 정한 짝의 한계를 넘어요",
+      "scene": "An upright clay bar chart board with a thick dark gray horizontal limit line across its middle. On the left, a light gray clay bar rises exactly to the line, with a small pair of pink and yellow socks at the foot of the bar. On the right stands a short golden bar, with two small separate transparent glass qubit spheres at its foot, each holding a small golden arrow and glowing the same soft gold. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bar on the right grows upward and rises clearly above the dark gray limit line, then everything holds still."
+    },
+    {
+      "subtitle": "벨처럼 StatUpAi도 묻죠 / 콘과 파라솔, 무엇이 좌우할까요",
+      "scene": "In the back sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front stands a clay bar chart board with one pink bar and one yellow bar side by side; a tiny ice cream cone sits at the foot of the pink bar and a tiny beach parasol at the foot of the yellow bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The pink bar and the yellow bar grow taller together side by side, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘이 후보를 견줘 / 판매를 좌우한 햇볕을 골라요",
+      "scene": "A clay flow diagram stands in front of a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. At the top sit two candidates side by side, a clay sun and a gray clay cloud; from each, one pale arrow rail runs down to a small tray holding a tiny ice cream cone and a tiny beach parasol. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the rail from the sun to the tray lights up mint-green while the rail from the cloud stays gray, then everything holds still."
+    },
+    {
+      "subtitle": "겉보기 짝 대신 햇볕으로 예측해 / 실제 판매량에 더 가까워요",
+      "scene": "Two bar charts, each of four clay ice cream cup stacks of varied heights. Behind the left sits a gray clay computer; its gray outline frames float above or sit low on the stacks. Behind the right sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it; its mint frames sit just off each stack top. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint frames on the right chart glow softly one by one from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "햇볕을 읽는 판매 예측 AI가 / 솔루션에서 더 정확해져요",
+      "scene": "A round clay sun glows at the top. On a sandy clay base stands a clay ice cream cart with a plain striped canopy; its clear front freezer is neatly filled with ice cream cups up to a mint band. Beside it sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint band on the cart's freezer glows softly brighter, then everything holds still."
+    }
+  ]
+}

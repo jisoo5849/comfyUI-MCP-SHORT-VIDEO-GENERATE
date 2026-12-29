@@ -1,0 +1,46 @@
+{
+  "title": "아리스토텔레스의 도토리",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "작은 도토리 한 알에 / 참나무가 들어 있을까요?",
+      "scene": "A single glossy brown clay acorn sits in the center of a small round stone pedestal covered with soft green moss. Floating just above the acorn is a large, faint, translucent mint-green glow shaped like a full oak tree, as if the tree is hidden inside the acorn. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The translucent oak-shaped glow above the acorn slowly brightens, then everything holds still."
+    },
+    {
+      "subtitle": "아리스토텔레스는 이걸 / 될 수 있는 힘, 가능태라 했죠",
+      "scene": "A clay growth diagram on a tabletop: on the left, a brown clay acorn rests on a small mossy pedestal, with a small glowing bead resting on the rail beside it. A single arrow-shaped clay rail runs from the acorn to the right through a tiny sprout, a young sapling, and a small leafy clay oak, the largest of the three, in order of size. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing bead rolls along the single rail, lighting up the sprout, the sapling, and finally the oak one after another, then everything holds still."
+    },
+    {
+      "subtitle": "하이젠베르크는 양자 확률을 / 가능태에 빗댔죠",
+      "scene": "In the center stands a perfectly level clay balance scale on a simple round base. A glossy brown clay acorn rests on its left pan, and a transparent glass qubit sphere with a small golden arrow inside rests on its right pan, both pans held at exactly the same height. The background is plain and soft. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The scale stays level while the acorn and the glass sphere glow softly in the same rhythm, then everything holds still."
+    },
+    {
+      "subtitle": "양자 컴퓨터 큐비트도 / 두 결과를 품다가 재면 하나예요",
+      "scene": "In the center, a transparent glass qubit sphere with a small golden arrow inside sits on a pedestal. In front of the pedestal stand two clear upright tubes holding clay bars, lavender and pale blue, both at the same middle height. To the right, a small lit clay lantern already casts a warm beam onto the sphere. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The lavender bar sinks flat while the pale blue bar rises to the top of its tube, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 양자 모델도 / 여러 결과를 확률로 품어요",
+      "scene": "A clay flow diagram on a tabletop: on the left, a data cylinder of stacked round clay discs with a small oak seedling in a tiny pot beside it. An arrow-shaped clay rail runs right into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Glowing discs slide from the data cylinder along the rail into the box, and the glass sphere on its lid lights up, then everything holds still."
+    },
+    {
+      "subtitle": "참나무 묘목 데이터로 / 튼튼할지 시들지 확률을 따져요",
+      "scene": "Upper back, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Two short clear chutes run from its front down into two clear upright tubes, one mint-green and one brown, each holding a few glowing beads. A single young oak seedling in a tiny pot sits between the tubes. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Glowing beads roll down the two chutes one by one, piling up tall in the mint tube and short in the brown tube, then everything holds still."
+    },
+    {
+      "subtitle": "그 확률을 실제와 견줘 / 더 잘 맞는 모델을 골라요",
+      "scene": "Two clay bar charts side by side on a bright grid board, three bars each. Behind every bar stands a thin upright pin topped with a white clay bead marking the true value. On the left, gray bars stop clearly above or below their beads; on the right, mint-green bars stand low, below their beads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the mint-green bars on the right grow upward and stop just below their white beads, far closer than the gray bars, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 묘목 가려내는 AI 모델이 / 더 정확해질 수 있어요",
+      "scene": "A wooden grid tray of four cells in one row: two hold large dark green sturdy seedlings, two hold small drooping brown ones. A green clay check stands before each sturdy seedling, a red clay cross before each weak one. Behind the tray sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft mint beam from the box sweeps across the tray, and the checks and crosses light up cell by cell, then everything holds still."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+ "title": "EP.29 양자 최적화 (QAOA / 어닐링)",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "조건이 수백 개인 스케줄을 / 완벽히 짜본 적 있으신가요?",
+   "scene": "A modern operations room at night, a night city glowing through the window. In the upper middle stands a large tilted glass planning board with six colored rounded blocks in uneven rows; several blocks overlap with a soft coral-red glow where they collide, and thin colored threads tangle between them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow where the blocks overlap pulses and the tangled threads flicker, then everything holds still.",
+   "phrases": [
+    "조건이 수백 개인",
+    "스케줄을 완벽히",
+    "짜본 적 있으신가요?"
+   ]
+  },
+  {
+   "subtitle": "하나를 맞추면 다른 / 조건이 어긋나기 일쑤죠.",
+   "scene": "Close view of a clear glass puzzle tray holding six colored rounded glass tiles on a dark desk. On the left, one tile sits neatly in place glowing mint-green, while on the opposite right side another tile sits crooked, glowing soft coral-red. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green tile on the left glows brighter while the crooked tile on the right pulses coral-red, then everything holds still.",
+   "phrases": [
+    "하나를 맞추면",
+    "다른 조건이",
+    "어긋나기 일쑤죠"
+   ]
+  },
+  {
+   "subtitle": "이처럼 얽힌 조건 속 최적의 답을 / 찾는 게 '양자 최적화'입니다.",
+   "scene": "The same clear glass puzzle tray holding six colored rounded glass tiles on the dark desk, now with all six tiles aligned in one perfect grid, glowing soft blue and gold. Above it floats a transparent glass sphere with a small golden arrow inside, its light spreading calmly over the tray. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. A soft wave of blue and gold light sweeps across the aligned tiles, then everything holds still.",
+   "phrases": [
+    "이처럼 얽힌 조건 속",
+    "최적의 답을 찾는 게",
+    "'양자 최적화'입니다"
+   ]
+  },
+  {
+   "subtitle": "QAOA와 어닐링 같은 기법이 / 복잡한 조합을 빠르게 풀죠.",
+   "scene": "A deep navy space. In the upper middle lies a smooth glass landscape model of rolling hills and valleys, lit from within by soft blue light. A small glowing golden ball rests in the deepest valley, and a faint blue shimmer of cooling light drifts over the hills around it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden ball in the deepest valley glows brighter while the blue shimmer over the hills fades, then everything holds still.",
+   "phrases": [
+    "QAOA와",
+    "어닐링 같은 기법이",
+    "복잡한 조합을",
+    "빠르게 풀죠"
+   ]
+  },
+  {
+   "subtitle": "그래서 공장 공정, 금융, 에너지 / 배분에 꼭 필요합니다.",
+   "scene": "A wide white table in soft daylight with navy shadows. In the upper middle stand a miniature factory model, a small neat stack of six gold coins, and a miniature wind turbine beside a small solar panel, side by side, linked by thin glowing blue threads of light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The wind turbine blades turn slowly and the blue threads between the models pulse softly, then everything holds still.",
+   "phrases": [
+    "그래서 공장",
+    "공정·금융·에너지 배분에",
+    "꼭 필요합니다"
+   ],
+   "subtitle_shown": "그래서 공장 공정·금융·에너지 / 배분에 꼭 필요합니다."
+  },
+  {
+   "subtitle": "하지만 이런 양자 최적화 / 코드를 직접 짜긴 어렵죠.",
+   "scene": "An office desk late at night, lit by one small desk lamp. In the upper middle a slim monitor glows soft coral-red with dense tangled abstract wavy shapes that cannot be read. Beside it rests a clear glass puzzle tray holding six colored rounded glass tiles, its tiles sitting crooked, and an empty office chair is pushed back from the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled shapes on the monitor flicker faintly in coral-red and the desk lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "하지만 이런 양자",
+    "최적화 코드를",
+    "직접 짜긴 어렵죠"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 복잡한 / 조건 코딩을 자동화합니다.",
+   "scene": "A bright tidy white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart. In front rests a clear glass puzzle tray holding six colored rounded glass tiles. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "복잡한 조건 코딩을",
+    "자동화합니다"
+   ]
+  },
+  {
+   "subtitle": "게다가 수백 가지 조건을 푸는 / 양자 AI 모델링까지 하죠.",
+   "scene": "A calm white and navy room. A glowing 3D network of layered spheres floats above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it lies a smooth glass landscape model of rolling hills and valleys, with a small glowing golden ball resting in the deepest valley. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows and the golden ball in the valley glows brighter, then everything holds still.",
+   "phrases": [
+    "게다가 수백 가지 조건을",
+    "푸는 양자 AI",
+    "모델링까지 하죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 정교한 최적해로 산업 / AI 시스템을 고도화합니다.",
+   "scene": "A bright modern operations room in daylight. In the upper middle stand a miniature factory model, a small neat stack of six gold coins, and a miniature wind turbine beside a small solar panel, each glowing soft mint-green. Behind them a slim monitor glows with one smooth curve rising to a bright peak. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The three models glow brighter mint-green together and the peak of the curve shines, then everything holds still.",
+   "phrases": [
+    "그 결과 정교한 최적해로",
+    "산업 AI 시스템을",
+    "고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "가장 완벽한 조합, / StatUpAI로 설계하세요.",
+   "scene": "A dark polished desk in soft navy light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it rests a clear glass puzzle tray holding six colored rounded glass tiles, all six tiles aligned in one perfect grid and glowing warm gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The aligned tiles glow brighter gold and the analysis box glows mint-green once, then everything holds still.",
+   "phrases": [
+    "가장 완벽한 조합,",
+    "StatUpAI로",
+    "설계하세요"
+   ]
+  }
+ ],
+ "read_map": {
+  "·": ", "
+ },
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

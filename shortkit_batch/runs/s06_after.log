@@ -1,0 +1,11 @@
+기다리는 중 0분째 (prompt_id 86716c22-24a2-47c9-8e2c-0b6497cb5f05)
+기다리는 중 5분째 (prompt_id 86716c22-24a2-47c9-8e2c-0b6497cb5f05)
+기다리는 중 10분째 (prompt_id 86716c22-24a2-47c9-8e2c-0b6497cb5f05)
+끝: success, 기다림 포함 830초, 실행 814초
+내려받음: output/elx_js/results/shorts_kit_00012_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00012.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00012.flac
+점검: {"총 길이": {"sec": 33.44, "ok": true}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 7, "plan": 7, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "사람 확인 필요(목소리만 flac 의 마지막 컷)"}}
+완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\06_빈칸_많은_데이터를_믿을_수_있는_데이터로.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\06_빈칸_많은_데이터를_믿을_수_있는_데이터로.mp4', 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.999, 'bgm_used_sec': 1.562, 'in_sec': 33.438, 'out_sec': 35.438, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝

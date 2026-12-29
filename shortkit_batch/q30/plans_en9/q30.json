@@ -1,0 +1,51 @@
+{
+  "title": "겨뤄서 검증한 양자 모델의 정확함",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "양자 모델이면 어떤 데이터든 / 더 잘 맞힐까요?",
+      "scene": "A dish of lavender and pale peach data beads feeds a clay rail that splits into two branches, with a single bead resting at the fork. The left branch ends at a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, the right branch at a gray clay computer with a blank screen and no keyboard. Each branch ends in a round clay lamp, both off. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The single bead at the fork rocks left and right, then everything holds still."
+    },
+    {
+      "subtitle": "한 양자 연구팀이 / 이 물음을 모의실험으로 따졌죠",
+      "scene": "On a clean clay lab bench, a small dish of lavender and pale peach data beads sits on the left. On the right, a gray clay computer with a blank screen and no keyboard carries on top a translucent pale-blue glass replica of a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. An open clay chute links the dish to the computer. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The data beads roll along the open chute into the gray computer, then everything holds still."
+    },
+    {
+      "subtitle": "흔한 양자 모델 여럿을 / 고전 모델과 나란히 겨뤘죠",
+      "scene": "A wooden grid tray table with two rows. In each row,a small glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it sits in the left cell, and a small gray clay computer with no keyboard sits in the right cell. A dish of lavender and pale peach data beads rests above the tray. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The chip and the computer in each row glow a little brighter at the same moment, then everything holds still."
+    },
+    {
+      "subtitle": "뜻밖에 많은 데이터에서 / 고전 모델도 못지않았죠",
+      "scene": "An upright bright grid board bar chart with five pairs of clay bars standing side by side: in each pair, a pale gold bar and a gray bar of almost the same height. At the foot of the board sit a small glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it and a small gray clay computer with no keyboard. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The bar pairs grow upward one pair after another, each gray bar reaching the height of its gold partner, then everything holds still."
+    },
+    {
+      "subtitle": "데이터끼리 닮은 정도를 / 두 방식이 달리 재는지 봤죠",
+      "scene": "Below on the left, a gray clay computer with no keyboard stands behind a square tile grid with a faint diagonal pattern of darker tiles; below on the right, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it stands behind a tile grid with a faint checkered pattern. Above them, a dish of lavender and pale peach beads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The darker tiles in both grids deepen at once, making the two different patterns clear, then everything holds still."
+    },
+    {
+      "subtitle": "차이가 클 때만 양자가 / 앞설 여지가 있다고 밝혔죠",
+      "scene": "In the center, one square heatmap grid of clay tiles: most tiles are pale, but a small cluster stands raised and glowing gold. On the right, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, and beside it two clearly visible clay bars, one pale gold and one gray, of equal height. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The raised gold cluster on the heatmap glows brighter, and only then the pale gold bar rises clearly, about a third taller than the gray bar, then everything holds still."
+    },
+    {
+      "subtitle": "어떤 모델이 맞을지는 / 데이터로 따져 봐야 알아요",
+      "scene": "A wooden grid tray with three columns and two rows. The first column holds a lavender bead dish (top) and a peach bead dish (bottom). The middle column is headed by a glowing square quantum chip with an atom ornament (a nucleus with orbit rings) floating above it, the right by a gray clay computer with no keyboard. A green check hovers over the top row's middle cell and the bottom row's right cell. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The green check pieces drop straight down into the cells below them, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 두 모델을 / 처음 보는 데이터로 겨뤄 골라요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a fresh dish of new pale yellow data beads joins the box by a rail. On the right, a small upright grid board with one pair of clay bars: a pale gold bar standing slightly taller than a gray bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The slightly taller pale gold bar lights up mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "두 방식 중 앞선 쪽 결과가 / SCI급 논문의 바탕이 돼요",
+      "scene": "In the back, a plain uncarved clay archway. On a stone plinth in front, a wooden grid tray with two columns and two rows: the left column headed by a glowing square quantum chip with an atom ornament (a nucleus with orbit rings) floating above it, the right by a gray clay computer with no keyboard, a green check in one cell of each row. Beside it, a tiny grid board with two bars, one glowing mint-green. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The green check pieces glow softly one row after another, then everything holds still."
+    }
+  ]
+}

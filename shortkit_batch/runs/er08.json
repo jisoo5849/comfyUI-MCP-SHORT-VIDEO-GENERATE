@@ -1,0 +1,54 @@
+{
+ "id": 8,
+ "pid": "cbe25cb7-ac54-41dc-b356-26b5d2d19880",
+ "status": "success",
+ "wait_sec": 45,
+ "run_sec": 44,
+ "files": {
+  "mp4": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_00076_.mp4",
+  "voice": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_voice_00076.flac",
+  "bgm": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_bgm_00076.flac"
+ },
+ "checks": {
+  "총 길이": {
+   "sec": 54.88,
+   "ok": false
+  },
+  "소리": {
+   "audio_streams": 1,
+   "ok": true
+  },
+  "컷 수": {
+   "cutlist": 10,
+   "plan": 10,
+   "ok": true
+  },
+  "금지 표현": {
+   "hits": [],
+   "ok": true
+  },
+  "StatUpAi 발음": {
+   "ok": null,
+   "note": "해당 없음"
+  }
+ },
+ "final": "C:\\Users\\shj04\\Downloads\\숏폼\\StatUpAI_예시_EP08자막_EP13읽기수정_20261221\\_자막없는_원본\\08_EP.08_리처드_파인만의_예언.mp4",
+ "card": {
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\StatUpAI_예시_EP08자막_EP13읽기수정_20261221\\_자막없는_원본\\08_EP.08_리처드_파인만의_예언.mp4",
+  "card": "sf67_end2.png",
+  "audio": "bgm",
+  "gain": 1.003,
+  "bgm_used_sec": 1.125,
+  "in_sec": 54.875,
+  "out_sec": 56.875,
+  "card_sec": 2.0,
+  "size": "720x1280",
+  "fps": "16/1"
+ },
+ "record": {
+  "code": 0,
+  "out": "기록함: logs/cycles.jsonl (사이클 1008), logs/cycle_1008.md, logs/cycle_1008/ (기획·컷 목록·공통 칸 사본)\n  변경 노드 0개\n  산출물 shorts_kit_00076_.mp4: 54.88초, 소리 있음\n  산출물 08_EP.08_리처드_파인만의_예언.mp4: 56.88초, 소리 있음\n다음: logs/cycle_NN.md 의 사람 칸(점검 결과·평가)을 채우고 8단계 회고로.\n",
+  "err": ""
+ },
+ "test": false
+}

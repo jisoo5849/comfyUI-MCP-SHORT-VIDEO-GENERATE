@@ -1,0 +1,11 @@
+기다리는 중 0분째 (prompt_id c8924331-c148-4ab1-b95b-abdb04c5eae4)
+기다리는 중 5분째 (prompt_id c8924331-c148-4ab1-b95b-abdb04c5eae4)
+기다리는 중 10분째 (prompt_id c8924331-c148-4ab1-b95b-abdb04c5eae4)
+끝: success, 기다림 포함 619초, 실행 617초
+내려받음: output/elx_js/results/shorts_kit_00025_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00025.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00025.flac
+점검: {"총 길이": {"sec": 47.12, "ok": false}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 10, "plan": 10, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "사람 확인 필요(목소리만 flac 의 마지막 컷)"}}
+완성본: C:\Users\shj04\Downloads\숏폼\사용자원문_3편_20261214\05_이중_슬릿,_쌓여야_보이는_무늬.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_3편_20261214\\05_이중_슬릿,_쌓여야_보이는_무늬.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 0.948, 'bgm_used_sec': 1.875, 'in_sec': 47.125, 'out_sec': 49.125, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝 (점검 실패 항목 있음)

@@ -1,0 +1,46 @@
+{
+  "title": "플랑크와 양자라는 생각의 시작",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "양자라는 생각은 달군 화덕의 / 빛에서 시작됐어요",
+      "scene": "A round clay furnace sits in the upper middle of a plain tabletop, with one small circular hole in its side glowing a deep dim red from within. In front of the hole, three small glowing clay beads rest in a neat row: red on the left, orange in the middle, white on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glow in the furnace hole slowly shifts from deep red through orange to bright white, then everything holds still."
+    },
+    {
+      "subtitle": "그 빛을 정밀히 재 보니 / 당시 공식과 어긋났어요",
+      "scene": "On the left, the small round clay furnace sends a soft beam through a tiny clay prism, which fans it into a rainbow band along the bottom of an upright bright grid board on the right. On the board, round clay dots rise and fall like one hill. A smooth gray clay curve hugs the dots on the rising left side and the peak, but on the right side it sags clearly below the dots, leaving a wide empty gap. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft coral glow fills the empty gap on the right side between the sagging gray curve and the dots, then everything holds still."
+    },
+    {
+      "subtitle": "물리학자 플랑크는 측정에 / 맞는 공식을 찾았어요",
+      "scene": "An upright bright grid board fills the upper middle of the frame, with round clay dots forming one hill that rises and falls. A faint, thin, translucent gray line still sags on the right, while a thick raised green clay curve stays close to the dots all the way from left to right. A small glowing bead rests at the left end of the green curve. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small glowing bead travels along the green curve from left to right, touching each dot, then everything holds still."
+    },
+    {
+      "subtitle": "공식을 설명하려 에너지를 / 계단 같은 양자로 가정했어요",
+      "scene": "A small upright grid board with a green curve through round dots stands at the back. In front, two shapes of equal height stand side by side: on the left, a smooth gray clay ramp; on the right, a golden clay staircase with four even, chunky steps. A single glowing golden bead rests on the lowest step of the staircase. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead hops up two steps, one at a time with small bounces, never sliding between steps, then everything holds still."
+    },
+    {
+      "subtitle": "통계 분석 StatUpAi도 / 플랑크처럼 데이터를 믿어요",
+      "scene": "A clay flow diagram: on the left, a small upright grid board with a green curve through round white clay dots. A rail runs to the right into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A row of small mint beads waits at the start of the rail. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint beads roll one by one along the rail into the glowing box, then everything holds still."
+    },
+    {
+      "subtitle": "데이터가 퍼진 모양을 보고 / 맞는 분석법을 골라요",
+      "scene": "A rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it stands a left-leaning bead hill. In front, a wooden tray holds three hill tiles: a symmetric bell, the same left-leaning hill, a two-humped hill. A flat green check lies on the left-leaning tile, flat red crosses on the others. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The green check on the left-leaning tile lifts and glows mint while the red crosses stay flat, then everything holds still."
+    },
+    {
+      "subtitle": "맞지 않는 가정을 피해 / 결론을 더 믿을 수 있어요",
+      "scene": "Left: a gray clay computer stands behind a left-leaning bead hill, with a thin gray wire bent into a symmetric bell resting crookedly over it, leaving gaps. Right: a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, stands behind an identical bead hill, with a thin mint wire hugging its top. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint wire on the right glows softly along its hill while the gray wire on the left stays dull, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi로 논문에 쓸 / 탄탄한 결과를 얻어요",
+      "scene": "A golden clay staircase with four even, chunky steps stands in the upper middle. On its top step stands one blank white card with only a small raised left-leaning bead hill and a mint wire on it. The golden bead sits on the step just below the top. Beside the staircase rests a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead hops up the last step and settles beside the card, which glows softly, then everything holds still."
+    }
+  ]
+}

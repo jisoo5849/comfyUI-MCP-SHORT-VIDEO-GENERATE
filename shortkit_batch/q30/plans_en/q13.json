@@ -1,0 +1,41 @@
+{
+  "title": "자개의 무지갯빛과 간섭",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "고려 나전칠기 자개는 / 물감 없이 왜 무지갯빛일까요?",
+      "scene": "A low wooden stand in the upper middle holds one glossy black lacquer box. Its lid is densely inlaid with tiny mother-of-pearl chrysanthemums encircled by thin golden metal-wire vine scrolls, shimmering pink, green, and sky blue. Beside the box rests one abalone shell with a rainbow-colored inner surface. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mother-of-pearl chrysanthemums on the lid slowly shift between pink, green, and sky blue as they sparkle, then everything holds still."
+    },
+    {
+      "subtitle": "얇은 층들이 되비친 빛이 겹쳐 / 어떤 색이 커지는 간섭이에요",
+      "scene": "A simple clay diagram. At the bottom, a large cross-section of mother-of-pearl made of five thin white plates stacked in layers. A slanted white light beam enters and reflects off the plates as three thin rays rising to a pale grid board above, where two large clay wave ribbons, one green and one pink, lie over each other. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. On the grid board, the green wave ribbon swells tall while the pink ribbon flattens out, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘도 이런 간섭으로 / 맞는 답의 확률을 키워요",
+      "scene": "On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. On the right, a pale grid board holding a bar chart of six pale cream clay bars of nearly equal height. Two overlapping clay wave ribbons, one green and one pink, reach from the chip and arch over the bars. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One bar under the wave ribbons turns mint and rises tall while the other bars shrink low, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 양자 알고리즘으로 / 데이터 변수 조합을 골라요",
+      "scene": "Flow diagram. Upper left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. A short green wave ribbon joins an arrow rail, with a glowing green bead at its start, running lower right into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing green bead travels along the rail into the analysis box, which brightens mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "쓸모없는 변수는 밀려나고 / 핵심 변수 조합만 남아요",
+      "scene": "In front of a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, lies a wooden grid tray with four rows of five large round beads. Each row ends in a short upright clay bar, all the same medium height. Three rows mix in coral beads and end in coral bars; one row has only mint beads and a mint bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral bars sink low while the single mint bar rises tall, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 분석이 덜 흔들리고 / 분류가 더 정확해질 수 있어요",
+      "scene": "Two three-by-three wooden grid trays with large pieces, side by side. Left, before a gray clay computer with a blank screen and no keyboard: six green checks and three red crosses. Right, before a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it: eight green checks and one red cross. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The green check pieces in the right tray light up mint one after another, then everything holds still."
+    },
+    {
+      "subtitle": "덕분에 솔루션 속 AI 모델이 / 불량 진주를 더 정확히 골라요",
+      "scene": "A wooden pearl-sorting workbench. Upper middle, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A short sloped chute leaves the box with one glossy and one dull pearl at its top, then splits into a mint-rimmed tray of three glossy pearls and a coral-rimmed tray of three dull, scratched pearls. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two pearls at the top roll down the chute, the glossy one into the mint-rimmed tray and the dull one into the coral-rimmed tray, then everything holds still."
+    }
+  ]
+}

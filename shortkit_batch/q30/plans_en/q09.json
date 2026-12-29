@@ -1,0 +1,41 @@
+{
+  "title": "슈뢰딩거의 고양이",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "슈뢰딩거 상자 속 고양이, / 원자 하나에 생사가 걸렸어요",
+      "scene": "A white clay box with its front side cut open shows a simple flow diagram inside: three large stations along one arrow-shaped clay rail, from left to right a small glowing clay atom on a plain round stand, a plain unlabeled amber glass vial, and one grey striped clay cat. The box's white lid is held high above the open top, clearly separated by a gap. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white lid slowly lowers from above and closes over the box, then everything holds still."
+    },
+    {
+      "subtitle": "양자역학대로라면 열기 전엔 / 삶과 죽음이 겹친 상태예요",
+      "scene": "A clear glass box in the upper middle holds two ghostly see-through grey striped clay cats occupying the same spot, their outlines overlapping: one sitting upright and tinted mint-green, one curled up and tinted soft lavender. In front of the box stands a round clay pie chart split exactly in half, one half mint-green and one half soft lavender. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft shimmer ripples once across both overlapping see-through cats together while they stay equally faint, then everything holds still."
+    },
+    {
+      "subtitle": "상자를 열어 확인하면 / 둘 중 하나의 결과만 보여요",
+      "scene": "An open white clay box with its lid tipped back, and inside it one clearly visible grey striped clay cat sitting upright with a soft mint-green glow. To the right of the box stands a simple clay bar chart with two equal bars, one mint-green and one soft lavender. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green bar rises tall while the soft lavender bar sinks flat to the base, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 속 양자 회로도 / 잴 때마다 결과 하나를 내요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A small opening on its right side has one clay bead waiting at the edge. To its right stand two clear glass tubes side by side like a simple bar chart, one tinted mint-green and one soft lavender, each holding a few clay beads at the bottom. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Clay beads roll out of the side opening one by one, some landing in the left tube and some in the right tube, then everything holds still."
+    },
+    {
+      "subtitle": "여러 번 잰 결과를 실제와 견주며 / 오차를 조금씩 줄여 가요",
+      "scene": "On the left, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the right, a clay bar chart of coral bars stepping down like stairs from tall to very short. A simple oval rail on the tabletop passes the box and the chart, with a small glowing bead at its start beside the box. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing bead travels along the oval rail past the chart and back to the box, then everything holds still."
+    },
+    {
+      "subtitle": "이렇게 오차를 줄인 예측은 / 실제 값에 더 가깝게 맞아요",
+      "scene": "Two clay balance scales side by side, each with an identical golden weight on one pan and a prediction weight on the other. On the left, a plain grey clay computer tower stands behind the scale; its heavier grey weight tips it clearly down. On the right, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, stands behind the scale; its mint-green weight hangs almost level. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The right scale sways gently and settles almost level, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 빵집 수요 예측 AI는 / 구울 양을 더 정확히 정해요",
+      "scene": "A clay bakery shelf with two cubbies: the left grey cubby has plain clay loaves piled too high on one side, the other side empty; the right mint-green cubby is almost exactly filled with loaves. In front stands a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, with the grey striped clay cat curled beside it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The right mint-green cubby glows softly brighter, then everything holds still."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "드문 이상 거래를 가려내는 양자 커널",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "수많은 거래 속 이상 거래, / 어떻게 가려낼까요?",
+      "scene": "A long transparent glass tube lies across the upper middle, leading out of an empty open plain clay wallet with no cards or coins at its left end. Small round white clay beads fill the tube in a row, and a single coral-red clay bead is mixed in among the white ones near the right end. A round clay magnifying lens with a plain wooden rim hovers just above the tube near the wallet. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The magnifying lens drifts slowly along the tube and stops above the coral-red bead, then everything holds still."
+    },
+    {
+      "subtitle": "카드 결제는 끝없이 쌓이고 / 사기는 아주 드물죠",
+      "scene": "A clay bar chart on a plain pale tabletop. On the left, an empty open plain clay wallet with no cards or coins feeds a short chute into a tall glass column stacked high with white clay beads. Beside it stands a very short glass column holding only five coral-red beads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. White beads keep sliding out of the wallet down the chute and piling onto the tall column while the coral column stays tiny, then everything holds still."
+    },
+    {
+      "subtitle": "사기 본보기가 너무 적어 / AI가 배우기 어려웠죠",
+      "scene": "A clay table made of a wooden grid tray with two rows of square cells. Every cell in the top row is full of white clay beads; in the bottom row only the first cell holds one coral-red bead and the rest are empty. To the right sits a small, dim clay neural network sculpture of round nodes joined by thin sticks. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The nodes of the neural network sculpture flicker faintly and fade dim, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 거꾸로 생각했죠 / 정상 거래만 익히자고요",
+      "scene": "A clay flow diagram on a tabletop: a low wooden rail carries a row of white clay beads from the left toward a small clay neural network sculpture of round nodes and thin sticks on the right. One coral-red bead sits alone on the floor beside the rail, set aside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white beads roll into the sculpture and its nodes light up mint-green one by one, then everything holds still."
+    },
+    {
+      "subtitle": "이 생각을 양자로 풀어 / 정상 거래를 양자 상태에 담죠",
+      "scene": "A clay flow diagram: a low wooden rail carries white clay beads from the left to three small stands on the right, each holding a transparent glass qubit sphere with a small golden arrow inside. One coral-red bead still sits apart on the floor beside the rail. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white beads roll up to the stands one by one, and as each bead touches a stand, a soft mint-green ring lights up around the base of that qubit sphere, then everything holds still."
+    },
+    {
+      "subtitle": "상태끼리 겹치는 정도로 / 정상 범위에 울타리 쳐요",
+      "scene": "A clay dot chart on a bright pale grid board: in the center, about ten small white clay dots gather in a rounded cluster, each wrapped in a translucent glass-like mint-green bubble that slightly overlaps its neighbors. One coral-red dot sits alone far outside the cluster. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The overlapping mint bubbles merge into one, and their outer edge becomes a smooth glowing mint-green fence line, then everything holds still."
+    },
+    {
+      "subtitle": "울타리를 벗어난 새 거래가 / 드문 이상 거래로 드러나요",
+      "scene": "A clay dot chart on a bright pale grid board: white clay dots rest together inside a smooth glowing mint-green fence line. Near the left edge of the board, a new coral-red dot has just arrived from outside the board. The background is clean and pastel. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral-red dot rolls in and stops just outside the mint fence line, glowing brighter coral, then everything holds still."
+    },
+    {
+      "subtitle": "양자 울타리를 친 StatUpAi가 / 이상 거래를 짚어 내요",
+      "scene": "Two stacked pale grid boards hold the same white clay dots and three coral-red dots. Upper: a loose gray fence wanders wide, enclosing one coral dot. Lower: a tight mint-green fence hugs the white dots, coral dots outside. Beside it rests a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three coral dots outside the mint fence on the lower board glow brighter, then everything holds still."
+    },
+    {
+      "subtitle": "결제 보안 AI가 정상과 사기를 / 더 정확히 가를 수 있어요",
+      "scene": "On a small plain wooden shop counter, an empty open plain clay wallet with no cards or coins sends a single line of white clay beads toward a small round mint-green glowing clay fence with one open gate. One coral-red bead sits at the end of the line, just before the gate. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white beads roll through the open gate while the coral-red bead stops in front of the gate, then everything holds still."
+    }
+  ]
+}

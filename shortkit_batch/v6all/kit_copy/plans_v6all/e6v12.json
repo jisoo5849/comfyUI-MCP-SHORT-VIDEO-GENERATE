@@ -1,0 +1,116 @@
+{
+ "title": "EP.12 영화 '앤트맨' 팩트체크",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "영화 '앤트맨'처럼 / 양자 영역에서 시간 여행이 가능할까요?",
+   "phrases": [
+    "영화 '앤트맨'처럼",
+    "양자 영역에서",
+    "시간 여행이",
+    "가능할까요?"
+   ],
+   "scene": "Extreme macro view on a dark navy desk at night. In the upper middle sits a large clear dewdrop on a green leaf, holding a tiny glowing miniature world of swirling blue and gold light. Just below it lies an antique brass pocket watch with a plain cream dial and two slender golden pointers, catching warm gold light. Soft blue bokeh glows in the darkness behind. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The swirling blue and gold light inside the dewdrop turns slowly and the slender golden pointers of the pocket watch drift backward a little, then everything holds still.",
+   "visual_hint": "화려한 보랏빛과 주황빛 네온 소용돌이 터널 속으로 카메라가 초고속으로 빨려 들어가며 시계가 거꾸로 돌아가는 SF 영화풍 오프닝 컷."
+  },
+  {
+   "subtitle": "아쉽게도 / 영화 속 양자 세계는 대부분 상상입니다",
+   "phrases": [
+    "아쉽게도",
+    "영화 속 양자 세계는",
+    "대부분 상상입니다"
+   ],
+   "scene": "A quiet empty cinema at night with rows of dark red velvet seats, every seat empty. In the upper middle the large cinema screen is blank and glows with a soft dreamy swirl of purple, blue and gold light. On a velvet armrest in the foreground rests an antique brass pocket watch with a plain cream dial and two slender golden pointers. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The dreamy swirl of light on the cinema screen slowly fades to a dim plain glow while the empty seats stay still, then everything holds still.",
+   "visual_hint": "화려한 SF 우주 터널 화면이 순간 멈추며 중앙에 경쾌한 빨간 'FACT CHECK' 도장이 찍히고, 밝고 현실적인 IT 연구 오피스로 전환되는 장면."
+  },
+  {
+   "subtitle": "양자 기술의 진짜 힘은 / 시간 여행이 아니라 계산입니다",
+   "phrases": [
+    "양자 기술의 진짜 힘은",
+    "시간 여행이 아니라",
+    "계산입니다"
+   ],
+   "scene": "A dark navy desk lit softly from above. In the upper middle stands a square gold-plated quantum processor chip on a dark circuit board, its fine golden traces glowing soft blue, with a transparent glass sphere holding a small golden arrow resting on it. Off to the left lies an antique brass pocket watch with a plain cream dial and two slender golden pointers, its glow faded to plain grey. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden traces on the chip light up soft blue one after another and the golden arrow in the glass sphere turns slowly, then everything holds still.",
+   "visual_hint": "영화 속 판타지 빛줄기가 정교하게 빛나는 현대적인 반도체 프로세서와 고속 데이터 흐름 화면으로 깔끔하게 바뀌는 매치 컷."
+  },
+  {
+   "subtitle": "기존 컴퓨터가 못 푸는 / 계산을 빠르게 해내죠",
+   "phrases": [
+    "기존 컴퓨터가 못 푸는",
+    "계산을 빠르게 해내죠"
+   ],
+   "scene": "A dark studio desk in two moods. On the left, a small desktop computer with a blank softly glowing screen sits in plain grey light beside a tangled grey knot of thread. On the right, a square gold-plated quantum processor chip on a dark circuit board glows soft blue, and smooth parallel lines of blue and gold light stream neatly away from it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue and gold light lines on the right flow brighter while the grey left side stays dim and quiet, then everything holds still.",
+   "visual_hint": "어두운 스튜디오 배경, 복잡하게 얽힌 대형 3D 퍼즐 큐브가 왼쪽 일반 화면에선 멈칫거리다 오른쪽 고속 엔진 화면에서 순식간에 풀리는 대비 컷."
+  },
+  {
+   "subtitle": "게다가 먼 미래가 아니라 / 지금 AI 서비스에 쓸 수 있습니다",
+   "phrases": [
+    "게다가 먼 미래가 아니라",
+    "지금 AI 서비스에",
+    "쓸 수 있습니다"
+   ],
+   "scene": "A bright white desk by a large window with a morning city skyline. In the upper middle stands a smartphone on a small stand, its display holding colorful rounded cards with no writing. A thin glowing blue thread links it to a square gold-plated quantum processor chip on a dark circuit board resting beside it, both lit by fresh morning sunlight. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Soft morning sunlight brightens across the desk and the thin blue thread shimmers between the phone and the chip, then everything holds still.",
+   "visual_hint": "어두운 연구실 유리벽이 활짝 열리고, 빛나는 연산 선이 현실의 스마트폰 앱과 웹 서비스 대시보드로 실시간 연결되는 밝은 전환 컷."
+  },
+  {
+   "subtitle": "다만 양자 코딩 전문가가 / 없어 망설이는 팀이 많죠",
+   "phrases": [
+    "다만 양자 코딩 전문가가",
+    "없어 망설이는 팀이 많죠"
+   ],
+   "scene": "An empty startup meeting room at dusk. A long white table with six empty chairs leads toward the upper middle, where a wall display glows dim grey with a dense knot of tangled grey lines. On the table rests a square gold-plated quantum processor chip on a dark circuit board, untouched, glowing faint coral-red. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The faint coral-red glow on the chip pulses slowly and the tangled grey lines on the wall display flicker dimly, then everything holds still.",
+   "visual_hint": "깔끔한 회의실 유리벽 앞, '전문 인력 채용 중' 공고 화면과 낯선 코드 문서를 보며 서비스 도입을 망설이는 스타트업 대표와 CTO의 모습."
+  },
+  {
+   "subtitle": "그래서 StatUpAI가 / 실전 코딩을 자동화해 줍니다",
+   "phrases": [
+    "그래서 StatUpAI가",
+    "실전 코딩을",
+    "자동화해 줍니다"
+   ],
+   "scene": "A bright tidy desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays neat colorful rounded blocks stacking into a clean chain of connected shapes, with no writing. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 StatUpAI 웹 워크스페이스, 개발자가 서비스 데이터를 연동하자 자동 코딩 창이 실전용 연산 코드를 막힘없이 작성해 주는 장면."
+  },
+  {
+   "subtitle": "서비스에 바로 붙일 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "서비스에 바로 붙일",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "A white and navy desk scene. Above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it floats a glowing 3D network of six layered spheres linked by thin light threads. To its right a smartphone glows with colorful rounded cards, joined to the box by a thin mint-green thread. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows and the mint-green thread to the phone brightens gently, then everything holds still.",
+   "visual_hint": "자동 생성된 모델이 실제 서비스 데이터로 빠르게 학습을 마치고, 바로 연동 가능한 API 버튼이 녹색으로 활성화되는 세련된 UI 화면."
+  },
+  {
+   "subtitle": "덕분에 더 정확한 AI로 / 내 앱과 서비스를 고도화합니다",
+   "phrases": [
+    "덕분에 더 정확한 AI로",
+    "내 앱과 서비스를",
+    "고도화합니다"
+   ],
+   "scene": "A sunlit startup office with a window onto a modern city. On a white desk stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a smartphone and a tablet on small stands display neat colorful rounded cards and one smooth curve rising to a bright peak, with no writing. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve on the tablet glows brighter at its peak and the cards on the phone shift into a neater order, then everything holds still.",
+   "visual_hint": "지하철과 카페에서 일반 사용자들이 한층 정교하고 똑똑해진 모바일 AI 앱을 쾌적하게 사용하는 일상 풍경과 상승하는 서비스 지표 그래프."
+  },
+  {
+   "subtitle": "상상을 현실 앱으로, / StatUpAI로 시작하세요",
+   "phrases": [
+    "상상을 현실 앱으로,",
+    "StatUpAI로",
+    "시작하세요"
+   ],
+   "scene": "On the left of a dark desk rests a large clear dewdrop on a green leaf, holding a tiny glowing miniature world of swirling blue and gold light. A ribbon of blue and gold light flows from it into a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, then on to a smartphone with colorful rounded cards. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The ribbon of blue and gold light flows gently from the dewdrop into the box, which brightens once in mint-green, then everything holds still.",
+   "visual_hint": "영화 같던 푸른 빛줄기가 손안의 현실 스마트폰 앱 화면으로 부드럽게 스며들며 StatUpAI 로고가 선명히 떠오르는 경쾌한 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP12.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e12.json"
+}

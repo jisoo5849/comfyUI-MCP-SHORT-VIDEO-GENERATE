@@ -1,0 +1,41 @@
+{
+  "title": "설문 핵심 문항, 양자 최적화로 고르기",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "문항이 조금만 늘어도 / 문항 사이 관계 꼴은 확 늘어요",
+      "scene": "On the left, a small clay survey card with just three empty square checkboxes. On the right, an upright bright grid board holds three short clay bar stubs, the right one only slightly taller. On the tabletop below each bar sits a large bead network joined by short clay sticks: two beads with one stick, three beads in a triangle, four beads in a square with both diagonals. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three clay bars grow up one after another from left to right, the last one shooting up very high, then everything holds still."
+    },
+    {
+      "subtitle": "연결마다 큐비트를 두고 / 켜면 있음, 끄면 없음이에요",
+      "scene": "On a white board, three clay beads in pink, yellow, and blue sit at the corners of a triangle. At the middle of each side sits a transparent glass qubit sphere with a small golden arrow inside. On the two sides whose arrow points up, a mint-green clay rod joins the beads; on the third side the arrow points down, that sphere is dim, and the gap stays empty. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden arrow in the dim sphere flips up and a mint-green clay rod grows across that side, then everything holds still."
+    },
+    {
+      "subtitle": "잘 맞을수록 낮은 골짜기예요 / 양자 흔들림을 줄여 자리 잡아요",
+      "scene": "An upright bright grid board in the upper middle with a raised clay curve of hills and valleys of different heights. A thin, tall clay wall rises just before the deepest valley. In a shallow valley on the left sits a transparent glass qubit sphere with a small golden arrow inside, with a faint shimmer around it. Only the bottom of the deepest valley is mint-green. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glass sphere fades into a soft glow that drifts straight through the thin wall and gathers at the bottom of the deepest mint valley, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 같은 원리로 / 응답에 맞는 문항 조합을 찾아요",
+      "scene": "At the bottom center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a small stack of clay survey cards; a thin clay rail runs from them into the box, and a soft light beam rises from the box to a bright grid board above. The board holds a clay curve with several valleys, all with plain white bottoms. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Glowing particles travel along the rail and up the beam and pool in one of the deeper valleys, which turns mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "이렇게 찾은 조합을 읽어 / 결과를 가르는 핵심 문항을 골라요",
+      "scene": "At the bottom, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A soft light beam rises to a white board above, where four transparent glass qubit spheres tinted pink, yellow, blue, and lavender, each with a small golden arrow inside, stand in a row with a faint shimmer around each. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The shimmer fades; the pink and blue spheres light up bright mint-green while the yellow and lavender spheres dim to plain clear glass, then everything holds still."
+    },
+    {
+      "subtitle": "내리막만 따르면 얕은 골에 갇혀요 / 양자 흔들림은 벽을 뚫기도 해요",
+      "scene": "Two grid boards stacked one above the other, each with the same clay curve: a shallow valley, a thin tall wall, then a deeper valley. Top board: a gray clay ball resting in the shallow valley at the end of a gray downhill-only rail. Bottom board: a transparent glass qubit sphere with a small golden arrow inside, glowing mint-green, in the shallow valley. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the mint sphere on the bottom board passes straight through the thin wall and settles in the deeper valley, then everything holds still."
+    },
+    {
+      "subtitle": "더 맞는 핵심 문항으로 / 논문에 쓸 분석이 탄탄해져요",
+      "scene": "In the upper middle, a row of four transparent glass qubit spheres tinted pink, yellow, blue, and lavender, each with a small golden arrow inside; only the pink and blue ones glow mint-green. Below, a wooden grid tray of two rows of four cells: the top row holds tiles in the same four colors, the bottom row is empty. Beside it rest two small green clay checkmark pieces and a thin bound stack of blank white paper with a mint ribbon. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two green checkmark pieces slide one by one into the empty cells under the pink and blue tiles, then everything holds still."
+    }
+  ]
+}

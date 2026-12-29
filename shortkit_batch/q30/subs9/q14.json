@@ -1,0 +1,36 @@
+{
+  "id": "q14",
+  "title": "오리일까 토끼일까",
+  "value": "academia",
+  "cuts": [
+    {"beat": 1, "role": "던지는 주제", "subtitle": "오리도 토끼도 되는 그림, / 함께 볼 수 있을까요?"},
+    {"beat": 2, "role": "스토리", "subtitle": "백 년도 더 전 독일 잡지에 / 이 그림이 실렸죠"},
+    {"beat": 3, "role": "스토리", "subtitle": "미국 심리학자 재스트로는 / 마음으로도 본다고 했죠"},
+    {"beat": 4, "role": "스토리", "subtitle": "한 조사에선 부활절엔 토끼, / 가을엔 오리로 더 많이 봤대요"},
+    {"beat": 5, "role": "스토리", "subtitle": "선은 그대로인데 / 한 번에 하나로만 보이죠"},
+    {"beat": 6, "role": "스토리", "subtitle": "양자 실험에선 장치에 따라 / 드러나는 성질이 달라요"},
+    {"beat": 7, "role": "스토리", "subtitle": "데이터도 묶느냐 나누느냐로 / 결론이 뒤집히기도 해요"},
+    {"beat": 8, "role": "장점", "subtitle": "StatUpAi는 양자 계산으로 / 결론 가를 변수를 짚어요"},
+    {"beat": 9, "role": "장점", "subtitle": "섞여 뒤집힌 해석을 걸러 / SCI급 논문을 더 정확히 써요"}
+  ],
+  "story": "백 년도 더 전 독일 유머 잡지에 실린 오리-토끼 그림을 미국 심리학자 재스트로가 '우리는 마음으로도 본다'는 예로 소개했고, 훗날 조사에서는 부활절엔 토끼로, 가을엔 오리로 본 사람이 더 많았다 → 선은 그대로인데 한 번에 한 해석만 보인다 → 양자 실험에서도 어떤 장치로 재느냐에 따라 드러나는 성질이 다르다 → 데이터도 묶느냐 나누느냐로 결론이 뒤집히기도 한다(심슨의 역설).",
+  "feature": [4, 9],
+  "verified": [
+    {"cut": 2, "sentence": "오리-토끼 그림의 가장 이른 판은 1892년 10월 23일 독일 유머 잡지 Fliegende Blätter('Kaninchen und Ente')에 실렸다 — '백 년도 더 전'의 근거.", "source": "https://en.wikipedia.org/wiki/Rabbit%E2%80%93duck_illusion"},
+    {"cut": 3, "sentence": "미국 심리학자 조지프 재스트로(폴란드 바르샤바 태생, 어려서 미국 이주)는 1899년 Popular Science Monthly 'The Mind's Eye'에서 이 그림을 소개하며, 지각은 눈만이 아니라 마음의 활동이기도 하다는 점을 보였다.", "source": "https://en.wikisource.org/wiki/Popular_Science_Monthly/Volume_54/January_1899/The_Mind%27s_Eye ; https://www.ocf.berkeley.edu/~jfkihlstrom/JastrowDuck.htm ; https://en.wikipedia.org/wiki/Joseph_Jastrow"},
+    {"cut": 4, "sentence": "Brugger & Brugger(1993, Perceptual and Motor Skills 76(2):577-578, 'The Easter Bunny in October: Is It Disguised as a Duck?'): 부활절에 조사한 사람들은 토끼로, 10월에 조사한 사람들은 오리(새)로 보는 쪽이 더 많았다(아이와 어른 모두).", "source": "https://mathworld.wolfram.com/Rabbit-DuckIllusion.html ; https://peerj.com/articles/19022 ; https://en.wikipedia.org/wiki/Rabbit%E2%80%93duck_illusion"},
+    {"cut": 5, "sentence": "오리 부리가 토끼 귀가 되는 쌍안정 그림으로, 보는 사람은 두 해석 사이를 오가며 한 번에 하나로 본다(비트겐슈타인의 '~으로 봄').", "source": "https://mathworld.wolfram.com/Rabbit-DuckIllusion.html ; https://en.wikipedia.org/wiki/Rabbit%E2%80%93duck_illusion"},
+    {"cut": 6, "sentence": "보어 상보성: 실험 장치 전체가 어떤 성질을 드러낼지 정하며, 상보적 성질은 한 장치에서 함께 드러나지 않는다(이중 슬릿에서 경로를 재는 장치를 두면 간섭무늬가 사라짐).", "source": "https://plato.stanford.edu/entries/qm-copenhagen/"},
+    {"cut": 7, "sentence": "심슨의 역설: 신장 결석 치료(Charig 1986)에서 각 집단에서는 A 가 높지만 합치면 B 가 높아 보임. 늘 생기는 일은 아니며 나눈 쪽이 늘 옳은 것도 아님.", "source": "https://en.wikipedia.org/wiki/Simpson%27s_paradox ; https://plato.stanford.edu/entries/paradox-simpson/"},
+    {"cut": 9, "sentence": "결과를 좌우하는 변수(교란 변수)를 분석에서 빠뜨리면 겉보기 결론이 비뚤어질 수 있다(누락 변수 편향, 심슨의 역설의 한 원인).", "source": "https://plato.stanford.edu/entries/paradox-simpson/ ; https://en.wikipedia.org/wiki/Omitted-variable_bias"}
+  ],
+  "to_confirm": [
+    {"cut": 3, "reason": "사실 확인 — '마음으로도 본다고 했죠'는 재스트로의 'The Mind's Eye' 요지(보는 일에 마음의 해석이 들어간다)를 풀어 쓴 말이지 직접 인용이 아님. '미국 심리학자'는 폴란드 태생 미국 학자를 줄인 말"},
+    {"cut": 4, "reason": "사실 확인 — Brugger 조사는 스위스에서 부활절과 10월에 한 것. 자막의 '가을'은 10월을 풀어 쓴 말이고, 오리를 '새'로 적은 자료도 있음. 대상은 아이와 어른 모두"},
+    {"cut": 6, "reason": "비유 확인 — 주어를 '장치'로 두어, 보는 마음이 실재를 바꾼다거나 지각이 양자 현상이라는 뜻을 피함. 오리-토끼 그림과는 '보는 틀이 드러나는 모습을 정한다'는 점만 빌린 비유. 뇌가 양자라는 뜻 아님"},
+    {"cut": 7, "reason": "사실·비유 확인 — 심슨의 역설은 양자가 아닌 통계 현상이고, '뒤집히기도'로 늘 생기는 일이 아님을 밝힘. 묶은 결론과 나눈 결론 중 무엇이 맞는지는 인과 구조에 달려 있음"},
+    {"cut": 8, "reason": "회사 확인 필요 — StatUpAi 가 양자 알고리즘(자막은 '양자 계산')으로 결과를 가르는 핵심 변수(조합)를 고르는지(기능 4). 층화·하위집단 분석 기능은 목록에 없어 말하지 않음"},
+    {"cut": 9, "reason": "회사 확인 필요 — 핵심 변수를 짚어 해석 리포트(기능 9)에 무엇이 결과를 좌우했는지 보여 주어, 집단이 섞여 결론이 뒤집혀 보이는 해석(심슨의 역설·누락 변수 편향)을 걸러 내고 SCI급 논문을 더 정확하게 쓰도록 돕는다는 방향(보장·수치 아님, 게재 약속 아님, 늘 그렇다는 뜻 아님). 12-14 교차 검수로 자막을 '섞여 뒤집힌 해석을 걸러 / SCI급 논문을 더 정확히 써요'로 바꿈. 묶은 쪽과 나눈 쪽 중 무엇이 맞는지는 인과 구조에 달려 있어 '섞여 뒤집힌'은 섞어서 생긴 잘못된 해석만 가리킴. 'SCI' 를 목소리가 바르게 읽는지 생성 뒤 확인"}
+  ],
+  "change_note": "7컷 → 9컷. 그림 설명 2컷을 이야기 4컷(독일 잡지에 처음 실림 → 미국 심리학자 재스트로의 소개 → 부활절·가을 조사 → 한 번에 하나만 보임)으로 늘렸다. 심슨의 역설은 컷 7(데이터 쪽 교훈)로 두고, StatUpAi 는 컷 5 에서 컷 8 로 옮겼다. 검수 반영: 컷 3 인물 소개, 컷 4 '오리로 더 많이 봤대요'(실제 오리 수가 아니라 본 사람 수), 컷 6 주어를 장치로, 컷 7 '묶느냐 나누느냐로'(무엇을 합치고 나누는지), 컷 8 층화 분석 대신 기능 4 의 말로, 컷 9 게재 약속처럼 들리던 'SCI급 논문에 실어요'를 정확도 말('변수를 빠뜨린 착시가 줄어 SCI급 논문이 더 정확해져요')로 바꿈. 기능 목록에서 5·7 을 빼고 4·9 로 줄임. 12-14 교차 검수 반영: 컷 9 꼬리 'SCI급 논문이 더 정확해져요'가 q10·q19·q29 와 같은 틀이라 컷 7(묶느냐 나누느냐로 뒤집힘)을 받아 '섞여 뒤집힌 해석을 걸러 / SCI급 논문을 더 정확히 써요'로 바꿈(제안의 '논문에 실어요'는 앞 검수에서 게재 약속처럼 들려 뺀 말이라 쓰지 않음). 컷 8 은 B 에서 바꿀 편이 q13 이고 F 에는 바꿀 편 지정이 없어 그대로 둠."
+}

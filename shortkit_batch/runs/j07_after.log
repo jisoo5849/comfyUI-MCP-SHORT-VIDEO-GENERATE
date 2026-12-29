@@ -1,0 +1,11 @@
+기다리는 중 0분째 (prompt_id cb45208e-af95-43e9-8156-16766bfb32f7)
+기다리는 중 5분째 (prompt_id cb45208e-af95-43e9-8156-16766bfb32f7)
+기다리는 중 10분째 (prompt_id cb45208e-af95-43e9-8156-16766bfb32f7)
+끝: success, 기다림 포함 725초, 실행 743초
+내려받음: output/elx_js/results/shorts_kit_00048_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00048.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00048.flac
+점검: {"총 길이": {"sec": 47.62, "ok": true}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 10, "plan": 10, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "사람 확인 필요(목소리만 flac 의 마지막 컷)"}}
+완성본: C:\Users\shj04\Downloads\StatUpAi_어린이양자숏폼_쉬운설명판_15편_20261218\07_맨해튼_거리는_가로_칸_더하기_세로_칸.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\StatUpAi_어린이양자숏폼_쉬운설명판_15편_20261218\\07_맨해튼_거리는_가로_칸_더하기_세로_칸.mp4', 'card': 'sf67_end1.png', 'audio': 'bgm', 'gain': 0.949, 'bgm_used_sec': 1.375, 'in_sec': 47.625, 'out_sec': 49.625, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝

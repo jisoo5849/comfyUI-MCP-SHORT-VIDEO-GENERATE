@@ -1,0 +1,41 @@
+{
+  "title": "엉킨 데이터를 굽은 경계로 가르는 양자 커널",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "정상과 불량이 엉킨 점들, / 곧은 선 하나로 나뉠까요?",
+      "scene": "A clay scatter plot on a bright square grid board on a tabletop: in the center, a tight cluster of small coral clay beads, surrounded by a loose ring of mint-green clay beads. A plain straight gray clay stick hovers diagonally just above the board, slightly higher than the beads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The straight gray stick slowly swings once above the board from one diagonal to the other, passing over the coral cluster, then everything holds still."
+    },
+    {
+      "subtitle": "선 하나론 안 돼요. 양자 커널은 / 데이터를 큐비트 각도로 담아요",
+      "scene": "A clay flow diagram on a tabletop: on the left, a small grid board with a few coral and mint beads. An arrow-shaped rail runs from it to the right and ends at three transparent glass qubit spheres on small stands, each with a small golden arrow inside, all arrows pointing straight up. A small glowing bead rests at the start of the rail. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small glowing bead travels along the rail into the spheres, and the three golden arrows lean to three different angles, then everything holds still."
+    },
+    {
+      "subtitle": "두 양자 상태가 같은 쪽을 볼수록 / 데이터가 닮았다고 봐요",
+      "scene": "Two transparent glass qubit spheres sit side by side on small stands, each with a small golden arrow inside, the two arrows leaning in clearly different directions. In front, between them, stands one tall smooth vertical clay gauge with a hollow groove and no tick marks, a short mint-green clay bar resting at the bottom of the groove. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. As the golden arrow in the right sphere slowly turns to match the left one, the mint-green bar rises high inside the gauge, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 데이터 쌍마다 / 이 겹침을 재어 표로 엮어요",
+      "scene": "In the upper middle, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, two transparent glass qubit spheres, each with a small golden arrow inside, connect to the box by a short glowing rail. In front lies a wooden tray divided into a four-by-four grid of square cells, each holding a pale cream clay tile. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The top-left two-by-two block of tiles turns deep coral, then the bottom-right two-by-two block turns deep mint-green, while the other cells stay pale, then everything holds still."
+    },
+    {
+      "subtitle": "닮음 표를 바탕으로 / 두 무리를 굽은 경계로 나눠요",
+      "scene": "At the top sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it lies the bright grid board scatter plot: a coral bead cluster in the center and a mint bead ring around it, separated by a wavy closed loop of golden clay cord. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels once around the wavy golden cord loop between the coral cluster and the mint ring, then everything holds still."
+    },
+    {
+      "subtitle": "굽은 경계라서 곧은 선이 놓치던 / 불량까지 더 잘 골라내요",
+      "scene": "A clay comparison bar chart on a long base: two equally short stubs, gray on the left and mint-green on the right. A large straight gray clay stick lies before the gray stub, a large wavy golden cord loop before the mint stub. Off to the right of the base sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gray bar grows a little and stops low while the mint-green bar keeps rising tall, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 StatUpAi 속 AI 모델의 / 불량 판별이 더 정확해져요",
+      "scene": "A clay battery-cell sorting station: a single plain coral cylindrical clay cell, no plus or minus symbols, rests on a wooden rail just before a fork. The left branch ends in a crate of a few mint cells, the right in a crate of a few coral cells. Beside the rail sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral cell rolls down the right branch of the rail and drops into the coral crate, then everything holds still."
+    }
+  ]
+}

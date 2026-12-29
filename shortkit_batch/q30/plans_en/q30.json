@@ -1,0 +1,41 @@
+{
+  "title": "겨뤄서 검증한 양자 모델의 정확함",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "양자 모델이라고 해서 / 어떤 데이터든 늘 앞서진 않아요",
+      "scene": "In the center stands a wooden clay balance scale. On its left pan sits a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it; on its right pan sits a gray clay computer with a blank screen. A small dish of mint-green and coral data beads rests at the foot of the scale, centered between the two pans. Pale sky-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The balance scale tips left and right a few times and comes to rest almost level, then everything holds still."
+    },
+    {
+      "subtitle": "양자와 고전 방식은 데이터끼리 / 닮은 정도를 다르게 잴 수 있어요",
+      "scene": "Below on the left, a gray clay computer with a blank screen stands behind a square grid of plain pale clay tiles; below on the right, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, stands behind a second grid of plain pale clay tiles. Both grids start the same pale shade. Pale sky-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tiles of both grids darken row by row from the top into two clearly different patterns, then everything holds still."
+    },
+    {
+      "subtitle": "두 방식의 차이가 클 때에만 / 양자가 앞설 여지가 생겨요",
+      "scene": "In the center, one square heatmap grid of clay tiles in mixed shades, with a few tiles raised and glowing gold. On the right stands a tall empty clear glass frame column, hollow inside, and beside it sits a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The empty glass column grows taller while staying hollow inside, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 StatUpAi는 양자와 고전을 / 같은 데이터로 겨뤄 봐요",
+      "scene": "A clay flow diagram: at the top, a small dish of mint-green and coral data beads. A rail runs down into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the table to its left sits a gray clay computer; to its right, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The data beads roll out of the analysis box along two short side rails, splitting evenly toward the computer and the chip, then everything holds still."
+    },
+    {
+      "subtitle": "처음 보는 검증 데이터로 / 더 잘 맞힌 쪽을 골라 써요",
+      "scene": "A wooden grid tray with two rows. Left of top row: a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it; left of bottom row: a gray clay computer. Top row: three green checks, a red cross; bottom row, two each. A rail joins a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The green check tiles in the top row light up one after another from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 짐작으로 고른 모델보다 / 새 데이터에서 덜 빗나가요",
+      "scene": "Two round clay targets stand side by side. On the left, pale yellow darts spread loosely around the center. On the right, mint-green darts cluster tightly in the center, beside a small wooden grid tray of green check tiles. Below the right target sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The clustered mint-green darts in the right target glow softly one after another, then everything holds still."
+    },
+    {
+      "subtitle": "겨뤄서 검증한 결과를 / SCI급 논문에 바로 쓸 수 있어요",
+      "scene": "In the upper middle, one row of a small wooden bookshelf holds thin pastel clay journals with plain spines and one empty slot; right beside the slot stands a new thin journal tied with a mint ribbon. Below the shelf on the left sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The new mint-ribboned journal slides sideways along the shelf into the empty slot, then everything holds still."
+    }
+  ]
+}

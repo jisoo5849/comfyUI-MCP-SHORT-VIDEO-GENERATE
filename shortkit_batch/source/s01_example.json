@@ -1,0 +1,41 @@
+{
+  "title": "원시 데이터에서 박사급 인사이트까지",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "데이터는 산더미인데, / 믿을 만한 결론은 어디 있죠?",
+      "scene": "작은 나무 책상 위에 색색의 종이 카드가 뒤죽박죽 쌓여 있고 그 옆에 작은 돋보기 하나가 기울어져 있는 장면",
+      "motion": "쌓인 카드 더미가 살짝 흔들리고 돋보기가 천천히 기울어진다"
+    },
+    {
+      "subtitle": "핵심은 고전 머신러닝과 / 양자 알고리즘의 하이브리드예요.",
+      "scene": "나무색 점토 톱니바퀴와 푸른 빛을 띠는 유리 톱니바퀴가 서로 맞물려 있는 장면",
+      "motion": "두 톱니바퀴가 맞물려 천천히 돌아간다, 카메라는 고정"
+    },
+    {
+      "subtitle": "큐비트는 여러 가능성을 / 겹쳐 둔 채 함께 살펴봐요.",
+      "scene": "반투명한 유리 구슬 하나 안에 여러 색의 작은 빛 알갱이가 겹쳐 떠 있는 장면",
+      "motion": "구슬 안의 빛 알갱이들이 천천히 맴돌며 겹쳤다 흩어진다"
+    },
+    {
+      "subtitle": "그래서 복잡하게 얽힌 패턴도 / 더 정확하게 짚어 내요.",
+      "scene": "실이 복잡하게 엉킨 작은 실타래 위로 작은 집게가 실 한 가닥을 집어 올리는 장면",
+      "motion": "집게가 실 한 가닥을 천천히 들어 올리고 실타래가 살짝 흔들린다"
+    },
+    {
+      "subtitle": "전처리부터 통계, 시각화까지 / 분석 과정이 끊김 없이 이어져요.",
+      "scene": "작은 점토 컨베이어 벨트 위로 색색의 블록이 차례로 지나가며 가지런히 정렬되는 장면",
+      "motion": "컨베이어 벨트가 천천히 움직이며 블록이 한 칸씩 나아간다"
+    },
+    {
+      "subtitle": "숫자만 늘어놓지 않고 / 결과의 의미까지 풀어 줘요.",
+      "scene": "작은 나무 상자의 뚜껑이 열리며 안에서 따뜻한 빛이 새어 나오는 장면",
+      "motion": "상자 뚜껑이 천천히 열리고 빛이 부드럽게 퍼진다"
+    },
+    {
+      "subtitle": "StatUpAi로 SCI급 논문에 / 바로 쓸 결과를 얻으세요.",
+      "scene": "작은 책상 위에 정돈된 유리 구슬들이 금빛으로 하나씩 켜지고 그 옆에 금색 별 장식이 놓인 장면",
+      "motion": "구슬들이 차례로 금빛으로 밝아지고 별 장식이 살짝 반짝인다"
+    }
+  ]
+}

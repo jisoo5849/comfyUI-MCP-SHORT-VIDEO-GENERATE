@@ -1,0 +1,41 @@
+{
+  "title": "계절 리듬을 잔물결까지 담는 양자 회로",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "철새 수는 계절 따라 오르내려요 / 이 리듬을 정확히 그릴까요?",
+      "scene": "A long light wood-colored clay base divided from left to right into four season color strips: pale pink, green, orange, and pale sky-blue. Behind it stands a clay bar chart of twelve bars, three per strip, rising and falling like a big wave with small ripples on top, tallest behind the pale sky-blue winter strip. One small brown and white clay duck sits in front of the winter strip. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the tops of the clay bars from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "이 리듬은 큰 물결에 / 잔물결을 더한 모양이에요",
+      "scene": "An upright bright grid board in the upper middle. At the top runs a large, gentle sky-blue clay wave curve; below it sits a chunky clay plus sign beside a small, tightly rippled pink clay wave curve. A clay arrow points down to a golden clay curve at the bottom that looks like the two added together, big swells carrying small ripples. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow passes along the sky-blue and pink curves, travels down the arrow, and the golden curve lights up warmly, then everything holds still."
+    },
+    {
+      "subtitle": "양자 회로에 데이터를 거듭 넣으면 / 그릴 수 있는 물결이 늘어요",
+      "scene": "In the upper part, a thin glowing rail with a glowing golden data bead at its left end and three transparent glass qubit spheres in a row along it, each with a small golden arrow inside. Below, a large bright grid board shows a pale gray clay curve with a single gentle bump and a golden clay curve with many small ripples riding on big swells. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden data bead rolls along the rail through the three qubit spheres, lighting each one up in turn, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 안의 이 양자 회로가 / 물결로 철새 수를 그려요",
+      "scene": "At the bottom center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. From the left, a thin glowing rail carrying three transparent glass qubit spheres with small golden arrows inside runs into the box. Above stands a bright grid board with blue clay dots rising and falling and a faint mint-green clay curve among them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A glow slides along the rail into the box and rises up to the board, and the faint mint curve lights up brightly from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "일반 컴퓨터가 물결 크기를 다듬어 / 실제 값과의 차이를 줄여요",
+      "scene": "A bright grid board in the upper middle with blue clay dots and a pale mint clay curve passing slightly off them. Short coral-red clay bars connect each dot to the curve, showing the gaps. Below the board sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral-red bars shrink one by one as the curve bends closer to the dots and turns deep mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 큰 물결만 그린 선과 달리 / 잔물결까지 실제 값에 붙어요",
+      "scene": "Two bright grid boards side by side with the same blue clay dots. On the left, a gray clay curve with one big smooth wave misses the small bumps. On the right, a mint-green clay curve follows the dots closely, small bumps included; below it sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along both curves from left to right, and only the mint curve glows brightly where it hugs the dots, then everything holds still."
+    },
+    {
+      "subtitle": "굽이까지 담은 계절 리듬을 / 논문에 실을 그림으로 그려요",
+      "scene": "In the upper middle, a clay bar chart of twelve bars in four seasonal color groups, pale pink, green, orange, and pale sky-blue, rising and falling like a big wave with small ripples, with a mint-green clay curve running closely along the bar tops. In front lies a plain white paper sheet showing the same mint curve drawn large, and one small brown and white clay duck hovers with spread wings just above the right end of that curve. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small brown and white clay duck gently settles down onto the right end of the curve on the paper, then everything holds still."
+    }
+  ]
+}

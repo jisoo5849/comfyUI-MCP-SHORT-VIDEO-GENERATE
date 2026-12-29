@@ -1,0 +1,41 @@
+{
+  "title": "간섭으로 더 정밀한 위험 확률",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "드문 고장 확률을 / 무작위로 뽑아 세면 정확할까요?",
+      "scene": "On the left, a clear glass jar filled with cream-white clay marbles and only a few golden marbles mixed in. A short arrow-shaped clay rail leads right to an upright light clay grid board showing a dot chart: one straight horizontal clay bar across the middle, with only a few small gray clay dots scattered above and below it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A few more gray clay dots pop onto the grid board, landing widely above and below the horizontal bar, then everything holds still."
+    },
+    {
+      "subtitle": "양자 계산은 물결 같은 진폭을 써요 / 겹치면 커지고 엇갈리면 줄어요",
+      "scene": "In the upper middle, a transparent glass qubit sphere with a small golden arrow inside rests on a bright round pedestal. Below it lie two pairs of pale sky-blue clay wave ribbons, each pair side by side with a small gap: in the left pair the crests line up, in the right pair each crest sits opposite the other ribbon's trough. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Each pair of ribbons slides together; the left pair swells into one tall wave while the right pair flattens into a nearly straight ribbon, then everything holds still."
+    },
+    {
+      "subtitle": "겹치는 간섭을 알맞게 되풀이하면 / 드문 경우의 진폭이 커져요",
+      "scene": "A bar chart on an upright light clay grid board: seven bars of the same short height stand in a row, six cream-white clay bars with one golden clay bar in the middle of the row. Above the chart floats a transparent glass qubit sphere with a small golden arrow inside, with a pale sky-blue clay wave ribbon hanging still from it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bar rises tall in small steps while the cream-white bars sink low, then everything holds still."
+    },
+    {
+      "subtitle": "커지는 모양을 재서 / 드문 고장 확률을 거꾸로 어림해요",
+      "scene": "An upright light clay grid board shows five golden clay bars in a row, growing taller step by step from a short bar on the left to the tallest bar on the right. A smooth golden clay curve links the tops of the bars and reaches its peak at the last bar. A small glowing bead rests at the peak of the curve on the tallest bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small glowing bead glides backward along the whole rising curve down to the shortest bar on the left, which lights up warmly, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 이 계산을 / 일반 컴퓨터 분석과 함께 써요",
+      "scene": "On the left, the glass jar of cream-white and golden marbles. An arrow-shaped clay rail runs from it into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A short rail continues from the box to an upright grid board on the right that holds one short golden clay bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Golden light from the marbles flows along the rail through the white box to the right board, and the golden bar rises tall, then everything holds still."
+    },
+    {
+      "subtitle": "이 계산은 이론상 같은 횟수로도 / 무작위 세기보다 오차가 작아요",
+      "scene": "A light clay grid board split into two panels, each with one straight horizontal clay bar. Above the left panel sits a small glass jar of marbles, and gray clay dots scatter widely around its bar. Above the right panel, a transparent glass qubit sphere with a small golden arrow inside rests on a small round pedestal, and a similar handful of mint-green dots lie loosely spread near its bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green dots in the right panel drift in and settle tightly along the horizontal bar, then everything holds still."
+    },
+    {
+      "subtitle": "이 확률로 고장 예측 AI가 / 점검할 발전기를 더 정확히 짚어요",
+      "scene": "On a green clay hill, one large white turbine stands front and center with its hub glowing coral-red, and two much smaller turbines stand behind it. At the foot of the hill sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, joined by a mint cord to a small clay neural network sculpture. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. With the turbine blades still, a mint-green beam runs from the box through the neural network sculpture and stops on the coral hub of the large turbine only, then everything holds still."
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+ "title": "EP.02 아인슈타인의 주사위 놀이",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "\"신은 주사위 놀이를 / 하지 않는다\"는 말 들어 보셨나요?",
+   "phrases": [
+    "\"신은 주사위 놀이를",
+    "하지 않는다\"는 말",
+    "들어 보셨나요?"
+   ],
+   "scene": "A dark walnut study at night, lit by a warm desk lamp, with a tall window onto a starry night sky behind. On the old walnut desk in the upper middle, a small polished violin resting beside interlocking brass clockwork gears sits on the left in warm gold light. On the right, three ivory dice with round black dots rest on a square of dark green felt in cool blue light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The brass gears turn slowly in the warm lamp light while a soft blue glint passes over the resting dice, then everything holds still.",
+   "visual_hint": "별빛이 은은히 흐르는 어두운 밤하늘 배경 위로 반투명한 크리스탈 주사위 하나가 슬로우 모션으로 굴러가며 빛을 반사하는 시네마틱 인트로 컷."
+  },
+  {
+   "subtitle": "아인슈타인이 / 양자 세계의 확률을 의심하며 남긴 말입니다",
+   "phrases": [
+    "아인슈타인이",
+    "양자 세계의 확률을",
+    "의심하며 남긴 말입니다"
+   ],
+   "scene": "Close view on the old walnut desk in the dark walnut study. In the upper middle, a small polished violin resting beside interlocking brass clockwork gears glows in steady warm gold light, precise and orderly. To the right, slightly out of focus in cool blue shadow, three ivory dice with round black dots rest beside a small brass magnifier, wrapped in a faint hazy cloud of tiny flickering blue light specks. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The brass gears keep turning with a slow steady rhythm while the hazy blue specks around the dice flicker unevenly, then everything holds still.",
+   "visual_hint": "따뜻한 빈티지 조명의 1930년대 강의실, 분필 가루가 날리는 대형 칠판 앞에 선 백발 과학자의 실루엣과 공중에 흩어지는 주사위 점들이 물결 모양 곡선으로 변하는 장면."
+  },
+  {
+   "subtitle": "하지만 양자컴퓨터는 / 이 확률을 무기로 씁니다",
+   "phrases": [
+    "하지만 양자컴퓨터는",
+    "이 확률을 무기로 씁니다"
+   ],
+   "scene": "A modern dark quantum lab bench lit in deep navy and blue. In the upper middle, a transparent glass sphere with a small golden arrow inside glows bright blue on a sleek dark metal chip plate. In front of it, three ivory dice with round black dots rest in a neat row, each now glowing softly blue and gold, joined to the sphere by thin shimmering threads of light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glass sphere brightens with a slow pulse and the thin threads of light shimmer from each die toward it, then everything holds still.",
+   "visual_hint": "어두운 스튜디오 공간에서 제멋대로 흩어지던 금빛 빛 입자들이 화면 중앙의 밝은 코어 주위로 모여들며 정교하고 안정적인 3차원 산맥 형태의 곡면으로 정렬되는 모습."
+  },
+  {
+   "subtitle": "하나의 답이 아니라 / 모든 가능성을 읽죠",
+   "phrases": [
+    "하나의 답이 아니라",
+    "모든 가능성을 읽죠"
+   ],
+   "scene": "Macro shot of the old walnut desk in the dark walnut study. Six ivory dice with round black dots rest in one row, each showing a different side. Above them in the upper middle floats a small chart of six rounded blocks with no labels, glowing blue and gold at different heights, all lit at once. On the far left, a single plain grey stone marker sits dark and alone. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. All six rounded blocks in the small chart glow brighter together in one gentle pulse while the grey stone marker stays dark, then everything holds still.",
+   "visual_hint": "짙은 남색 배경 위, 왼쪽의 단순한 직선 화살표 하나와 대비되게 오른쪽에서는 다채롭게 빛나는 입체 가능성 지형 전체를 푸른 스캔 빛이 한꺼번에 읽어 내리는 화면."
+  },
+  {
+   "subtitle": "그래서 불확실한 시장을 / 예측하는 AI에 꼭 맞습니다",
+   "phrases": [
+    "그래서 불확실한 시장을",
+    "예측하는 AI에",
+    "꼭 맞습니다"
+   ],
+   "scene": "A modern office at night with a wide window onto a glowing night city. In the upper middle, a slim monitor displays one smooth line that fans out into five soft glowing curves of blue and gold, like possible futures, with no axes or writing. On the desk in front of it rest three ivory dice with round black dots, catching the city glow. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five fanned curves on the monitor shimmer gently one after another and the city lights twinkle softly, then everything holds still.",
+   "visual_hint": "활기찬 도심 야경이 비치는 유리창 앞 회의실, 대형 스크린에 실시간 소비 트렌드와 시장 수요 곡선 수십 개가 요동치며 정교한 예측을 기다리는 장면."
+  },
+  {
+   "subtitle": "다만 양자 예측 코드를 / 직접 짜긴 어렵죠",
+   "phrases": [
+    "다만 양자 예측 코드를",
+    "직접 짜긴 어렵죠"
+   ],
+   "scene": "A dim office late at night, lit only by a desk lamp. An empty office chair is pushed back from the desk. In the upper middle, two slim monitors display dense tangled wavy shapes and knotted curves glowing soft coral-red, impossible to read. Three ivory dice with round black dots lie scattered beside a messy stack of blank paper. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red shapes on the monitors flicker faintly and the lamp light dims a little, then everything holds still.",
+   "visual_hint": "야근 중인 조용한 사무실, 모니터에 가득한 복잡한 확률 표와 낯선 프로그래밍 창 앞에서 고심하며 커피잔을 내려놓는 데이터 개발자의 측면 클로즈업."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 양자 예측 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "양자 예측 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. In front, three ivory dice with round black dots rest in a row, glowing faintly mint-green. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 클라우드 인터페이스 화면, 시장 데이터 파일을 끌어다 놓자 화면 우측 패널에서 정돈된 코드와 모델 구성 블록이 눈 깜짝할 새 자동으로 생성되는 컷."
+  },
+  {
+   "subtitle": "시장 데이터를 읽는 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "시장 데이터를 읽는",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it floats a glowing network of small glass spheres joined by thin threads of light, beside a small chart of rounded blocks with no labels. To the right sits a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The threads in the glowing network brighten one after another and the rounded blocks pulse mint-green, then everything holds still.",
+   "visual_hint": "세련된 다크 네이비 분석 대시보드 위에서 여러 미래 곡선이 자동으로 겹쳐 학습·검증되며, 오차 폭이 빠르게 좁혀져 정교한 예측 모델이 완성되는 UI 모션."
+  },
+  {
+   "subtitle": "그 결과 / 예측 정확도를 높여 AI 플랫폼을 고도화합니다",
+   "phrases": [
+    "그 결과",
+    "예측 정확도를 높여",
+    "AI 플랫폼을",
+    "고도화합니다"
+   ],
+   "scene": "A sunlit startup office. In the upper middle, a wall monitor displays one smooth curve rising steeply to a bright mint-green peak, with no axes or writing. Below it on the desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a smartphone displaying neat colorful rounded cards. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the cards on the phone shift into a neater order, then everything holds still.",
+   "visual_hint": "밝은 오피스 모니터에 실제 시장 흐름과 거의 완벽히 일치하는 예측 곡선이 그려지고, 커머스·금융 앱의 실시간 추천과 재고 알림이 매끄럽게 작동하는 분할 컷."
+  },
+  {
+   "subtitle": "미래를 읽는 주사위, / StatUpAI로 던져 보세요",
+   "phrases": [
+    "미래를 읽는 주사위,",
+    "StatUpAI로",
+    "던져 보세요"
+   ],
+   "scene": "A dark polished surface. In the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it rest three ivory dice with round black dots, glowing mint-green and gold. Behind, in soft focus, a small polished violin resting beside interlocking brass clockwork gears. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. One die rocks gently once and settles, and the analysis box glows brighter mint-green, then everything holds still.",
+   "visual_hint": "투명한 크리스탈 주사위가 부드럽게 회전하다 선명한 상승 예측 그래프와 StatUpAI 브랜드 로고로 자연스럽게 변환되는 시네마틱 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP02.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e02.json"
+}

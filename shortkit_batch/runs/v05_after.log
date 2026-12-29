@@ -1,0 +1,12 @@
+기다리는 중 0분째 (prompt_id 4ca74a4f-0c60-4e9f-999b-42a7414b192f)
+기다리는 중 5분째 (prompt_id 4ca74a4f-0c60-4e9f-999b-42a7414b192f)
+기다리는 중 10분째 (prompt_id 4ca74a4f-0c60-4e9f-999b-42a7414b192f)
+기다리는 중 15분째 (prompt_id 4ca74a4f-0c60-4e9f-999b-42a7414b192f)
+끝: success, 기다림 포함 1207초, 실행 1208초
+내려받음: output/elx_js/results/shorts_kit_00058_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00058.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00058.flac
+점검: {"총 길이": {"sec": 98.44, "ok": false}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 23, "plan": 23, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "해당 없음"}}
+완성본: C:\Users\shj04\Downloads\숏폼\사용자원문_9편_20261220\05_라플라스의_악마.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_9편_20261220\\05_라플라스의_악마.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 1.009, 'bgm_used_sec': 1.562, 'in_sec': 98.438, 'out_sec': 100.438, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝 (점검 실패 항목 있음)

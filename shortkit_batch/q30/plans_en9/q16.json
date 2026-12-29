@@ -1,0 +1,51 @@
+{
+  "title": "양자 알고리즘으로 키운 AI, StatUpAi 안에",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "잡음 많은 양자 컴퓨터로 / AI를 키울 수 있을까요?",
+      "scene": "In the upper middle, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, surrounded by tiny coral clay specks of noise drifting in the air. To its right, a small clay flowerpot holds a little clay neural network sculpture of beads joined by sticks, sitting in it like a young sprout. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tiny coral noise specks flicker and jitter as they drift around the glowing square, then everything holds still."
+    },
+    {
+      "subtitle": "지금 양자 컴퓨터는 / 회로가 길면 오류가 쌓여요",
+      "scene": "On a white stand, a long straight rail lined with eight clay blocks, each topped with a smooth plain round knob. At its left end sits a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, with a small glowing mint bead beside it. Below, a bright clay grid board holds coral clay bars growing taller from left to right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing mint bead travels along the rail past the blocks, turning cloudier and more coral with each block it passes, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 짧은 양자 회로에 / 보통 컴퓨터를 짝지었죠",
+      "scene": "A clay flow diagram on a tabletop: on the left, a short rail with only two knob-topped clay blocks; on the right, a plain cream clay computer tower, a smooth rounded upright shape. Two curved arrow rails, one above and one below, join them into a closed loop. A small glowing bead sits on the upper rail. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing bead travels around the loop from the short two-block rail to the computer tower and back, then everything holds still."
+    },
+    {
+      "subtitle": "분자 에너지를 찾던 이 짝이 / AI 학습에도 쓰였죠",
+      "scene": "On the left, a smooth clay energy curve with one deep valley holding a small clay molecule of two beads joined by a stick; a lit mint rail runs from it to a small loop of the short two-block rail and the cream computer tower in the center. A second, unlit rail runs on to a dim bead-and-stick clay neural network sculpture in a small clay flowerpot on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Mint light runs along the unlit rail and the neural network beads light up mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "데이터를 큐비트 각도로 담고 / 여러 번 재어 답을 내요",
+      "scene": "On a wooden stand at left, a short clay bar under a transparent glass qubit sphere with a small golden arrow inside, its arrow upright, and a tall clay bar under a matching sphere whose arrow lies almost flat. On the right, glowing clay bead columns stand on a lavender base and a pale yellow base, the lavender one clearly taller, with one glowing bead hovering just above it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering bead settles onto the lavender column, then everything holds still."
+    },
+    {
+      "subtitle": "보통 컴퓨터가 빗나간 만큼 / 각도를 고쳐 줘요",
+      "scene": "In the upper middle, a bright clay grid board holds white clay dots and a straight coral clay rod lying off to one side of them, with short coral gap sticks joining each dot to the rod. Beside the board, a transparent glass qubit sphere with a small golden arrow inside sits on a short rail leading back to a small plain cream clay computer tower at the back left. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. As the golden arrow tilts slightly, the coral rod swings toward the dots and the short gap sticks shrink, then everything holds still."
+    },
+    {
+      "subtitle": "이렇게 되풀이하면 / 예측이 데이터에 맞아 가요",
+      "scene": "A bright clay grid board with scattered white clay dots. Three faded coral clay rods share one pivot at the left edge and fan out in steps like a half-open fan, each lying closer to the dots than the last. In front of them, a white clay rod from the same pivot nearly touches the dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white rod swings one more step down onto the dots and turns mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘으로 나아진 AI가 / StatUpAi 안에 있죠",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, the bright grid board with a mint-green rod lying right along the white dots. A rail runs from the board into a slot in the side of the box. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A stream of mint light flows from the grid board along the rail into the box, and the box glows brighter, then everything holds still."
+    },
+    {
+      "subtitle": "모자라고 남을 재고를 / AI 모델이 더 정확히 가늠해요",
+      "scene": "A clay warehouse shelf bar chart: three stacks of smooth plain clay bundles of different heights stand in a row; beside each stack stand a gray bar clearly too tall or too short and a mint-green bar almost level with the stack top. Beside it, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The last mint-green bar on the right rises a little and stops level with its stack, then everything holds still."
+    }
+  ]
+}

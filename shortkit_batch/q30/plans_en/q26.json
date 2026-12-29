@@ -1,0 +1,41 @@
+{
+  "title": "양자 저수지로 내다보는 전력 수요",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "전력 수요는 날마다 출렁여요 / 내일은 얼마나 쓰일까요?",
+      "scene": "An upright bright grid board in the upper middle with a thick yellow clay curve that rises and falls like daily waves, stopping just before the right edge, where an empty dotted-outline slot glows faintly mint-green. Below the board stand three small clay houses with warm yellow lit windows and one small clay power pylon. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small glowing yellow bead travels along the yellow curve from left to right, rising and falling, and stops at the empty dotted slot, which pulses faintly, then everything holds still."
+    },
+    {
+      "subtitle": "이를 내다보려 양자 칩에 / 지난 기록을 차례로 넣어요",
+      "scene": "On the left, a small grid board with the yellow clay curve; below it, a row of glowing yellow beads, the same color as the curve, waits on a sloping wooden rail. On the right, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it; on the chip stand three transparent glass qubit spheres with small golden arrows inside, linked in a row by silver clay springs. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One yellow bead at a time rolls down the rail and touches the leftmost qubit sphere on the chip, which glows, then everything holds still."
+    },
+    {
+      "subtitle": "큐비트들이 서로 영향을 주며 / 지난 기록을 섞어 패턴으로 펼쳐요",
+      "scene": "In the center, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it; on it stand three transparent glass qubit spheres with small golden arrows inside, linked by silver clay springs, each glowing a mix of yellow, ochre, and lavender. Behind the chip, a small heatmap grid board stands on a clay stand, its tiles in the same shades. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Light spreads along the silver springs from sphere to sphere, and their colors blend into each other, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 양자 계산으로 / 수요 기록의 숨은 패턴을 찾아요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. From the left, a wooden rail of glowing yellow beads leads into the box. On the right sits a wooden grid tray half covered with yellow, ochre, and lavender clay tiles of different shades. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The yellow beads roll along the rail into the box, and the box's soft mint-green glow brightens, then everything holds still."
+    },
+    {
+      "subtitle": "찾아낸 패턴을 모아 읽어서 / 내일 수요를 내다봐요",
+      "scene": "On the left, a heatmap grid tray of yellow, ochre, and lavender clay tiles. Three thick golden clay rails run from it across the tabletop to the right, meeting at the foot of an upright bright grid board, right below the empty dotted-outline slot that glows faintly mint-green at the end of its yellow curve. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Light flows along the three golden rails to the foot of the board, and the dotted slot fills with a bright mint-green glow, continuing the yellow curve, then everything holds still."
+    },
+    {
+      "subtitle": "출렁임을 함께 살피니 / 예측선이 오르내림을 따라가요",
+      "scene": "Two upright grid boards side by side, each with the same wavy yellow clay curve. On the left, a ruler-straight gray clay line runs level across the waves; on the right, a thin mint-green clay line runs just alongside the yellow curve, following every rise and fall. Below sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the mint-green line on the right board brightens and pulses softly along the yellow curve while the gray line stays dull, then everything holds still."
+    },
+    {
+      "subtitle": "전력 수요 예측 AI가 / 더 정확해지도록 도와요",
+      "scene": "On the left, a clay power plant with two cooling towers; power lines run to two clay houses with warm lit windows. Behind the houses, a grid board on a small clay stand shows a mint-green curve beside the yellow curve. Beside the plant sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Soft mint-green light flows steadily along the power lines from the plant to the lit houses, then everything holds still."
+    }
+  ]
+}

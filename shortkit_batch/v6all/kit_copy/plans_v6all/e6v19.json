@@ -1,0 +1,118 @@
+{
+ "title": "EP.19 양자 간섭 (정답 증폭)",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "이어폰의 / 노이즈 캔슬링이 소음을 지우는 원리 아시나요?",
+   "phrases": [
+    "이어폰의",
+    "노이즈 캔슬링이",
+    "소음을 지우는 원리",
+    "아시나요?"
+   ],
+   "scene": "A dark modern desk by a window onto a busy night city of blurred traffic lights. In the upper middle, a pair of white wireless earbuds resting beside their closed white charging case on a soft grey felt pad. Around them, jagged coral-red ribbons of light, like visible city noise, drift in from the window and fade into calm darkness just before they reach the earbuds. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The jagged coral-red noise ribbons flicker and fade softly as they near the earbuds, which glow a faint calm blue, then everything holds still.",
+   "visual_hint": "퇴근길 시끄러운 지하철 안, 붉은 소음 물결이 사방에서 밀려오다 주인공이 무선 이어폰을 귀에 꽂는 순간 주변 파형이 고요히 사라지는 연출."
+  },
+  {
+   "subtitle": "반대 파동을 겹쳐 / 잡음만 없애는 기술이죠",
+   "phrases": [
+    "반대 파동을 겹쳐",
+    "잡음만 없애는 기술이죠"
+   ],
+   "scene": "Close view above the same pair of white wireless earbuds resting beside their closed white charging case. Two glowing wavy ribbons of light float side by side: a coral-red wave and an exactly opposite blue wave whose peaks meet the other's dips. Where they overlap on the right, they merge into one calm, flat line of soft white light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The two opposite waves shimmer gently and the flat white line on the right glows a little brighter, then everything holds still.",
+   "visual_hint": "어두운 음향 스튜디오 배경, 위아래가 정확히 반대인 두 붉은 물결선이 서로 만나 겹치는 순간 완벽하게 평평한 직선으로 깔끔히 사라지는 그래픽."
+  },
+  {
+   "subtitle": "양자 간섭도 이처럼 / 오답은 지우고 정답은 키웁니다",
+   "phrases": [
+    "양자 간섭도 이처럼",
+    "오답은 지우고",
+    "정답은 키웁니다"
+   ],
+   "scene": "A shallow dark slate tray of still water on a dark lab bench in deep navy light. Two sets of circular ripples spread from two points and overlap across the water. In the upper middle, where they meet, one tall bright golden crest rises, while elsewhere the ripples cancel into calm dark water. Beside the tray rests a transparent glass sphere with a small golden arrow inside. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The two sets of ripples spread slowly across the still tray and the single golden crest glows brighter, then everything holds still.",
+   "visual_hint": "짙은 남색 공간에서 여러 개의 흐릿한 오답 막대들이 바닥으로 잦아드는 사이, 단 하나의 찬란한 황금빛 정답 기둥만 하늘 높이 치솟는 시각화."
+  },
+  {
+   "subtitle": "그래서 작은 오분류도 / 치명적인 AI 연구에 꼭 필요하죠",
+   "phrases": [
+    "그래서 작은 오분류도",
+    "치명적인 AI 연구에",
+    "꼭 필요하죠"
+   ],
+   "scene": "A quiet research lab at night. In the upper middle, a slim monitor displays two neat clusters of small rounded dots, blue on the left and gold on the right, with one single coral-red dot sitting in the wrong cluster, glowing as a warning. A small brass magnifier rests on the bench in front of the monitor. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The single coral-red dot pulses softly while the blue and gold clusters stay calm, then everything holds still.",
+   "visual_hint": "어두운 정밀 연구실 모니터, 세밀한 데이터 분류 결과표 사이에 붉은 오분류 경고 마크 몇 개가 점멸하며 전체 신뢰도를 위협하는 클로즈업."
+  },
+  {
+   "subtitle": "기존 모델이 못 줄인 / 예측 오차를 낮춰 주니까요",
+   "phrases": [
+    "기존 모델이 못 줄인",
+    "예측 오차를",
+    "낮춰 주니까요"
+   ],
+   "scene": "Two slim monitors side by side on the same lab bench. The left one, in plain grey light, displays a smooth line wrapped in a wide, blurry grey band of error. The right one displays the same line wrapped in a thin, tight mint-green band. The shallow dark slate tray of still water rests calmly in front. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The wide grey band on the left flickers dimly while the thin mint-green band on the right glows steadily, then everything holds still.",
+   "visual_hint": "어두운 연구실 모니터 위, 설정 슬라이더를 수십 번 움직여도 멈춰 있던 붉은 오차 막대가 푸른 필터가 지나가자 바닥 가까이 뚝 떨어지는 화면."
+  },
+  {
+   "subtitle": "하지만 간섭을 다루는 / 양자 코딩은 직접 짜기 어렵습니다",
+   "phrases": [
+    "하지만 간섭을 다루는",
+    "양자 코딩은",
+    "직접 짜기 어렵습니다"
+   ],
+   "scene": "A dim research office late at night, lit by one desk lamp. An empty office chair is pushed back from the desk. In the upper middle, a slim monitor displays a dense tangle of overlapping wavy lines glowing soft coral-red, impossible to read. Scattered blank paper and a small brass magnifier lie on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red lines on the monitor flicker faintly and the lamp light dims a little, then everything holds still.",
+   "visual_hint": "복잡한 각도 그림과 빼곡한 수학 기호 노트 옆에서, 끝없이 이어지는 붉은 코드 오류를 수정하느라 지쳐 가는 연구원의 책상 위 오버숄더 샷."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 정답 증폭 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "정답 증폭 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. In front rests the shallow dark slate tray of still water, with one golden crest in its ripples. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 연구 소프트웨어 화면에서 오차가 큰 데이터셋을 선택하자, 자동 코딩 창이 잡음 억제·정답 강조 코드를 자동으로 작성하는 UI 모션."
+  },
+  {
+   "subtitle": "오차를 줄이는 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "오차를 줄이는",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it, several faint coral-red wavy ribbons of light fade away, while one smooth wave of mint-green light grows strong and bright. To the right sits a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The faint coral-red ribbons dim away and the mint-green wave glows steadily brighter, then everything holds still.",
+   "visual_hint": "자동화된 모델 학습 과정에서 흐릿한 잡음 파형들이 차례로 상쇄되고, 정밀도 곡선이 99%를 향해 매끄럽게 수렴하는 대시보드 화면."
+  },
+  {
+   "subtitle": "그 결과 / 더 정확한 AI 모델로 연구 신뢰도를 높입니다",
+   "phrases": [
+    "그 결과",
+    "더 정확한 AI 모델로",
+    "연구 신뢰도를 높입니다"
+   ],
+   "scene": "A research lab in morning light. In the upper middle, a slim monitor displays two neat clusters of rounded dots, blue and gold, every dot in its right place. Below it on the bench sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The dots on the monitor glow softly mint-green at their edges and the analysis box pulses gently once, then everything holds still.",
+   "visual_hint": "오분류 경고가 말끔히 사라진 깔끔한 분석 리포트를 보며 안도하고 연구 논문을 완성하는 AI 연구팀의 밝은 모습."
+  },
+  {
+   "subtitle": "오답은 지우고 / 정답은 키우고, StatUpAI로 완성하세요",
+   "phrases": [
+    "오답은 지우고",
+    "정답은 키우고,",
+    "StatUpAI로",
+    "완성하세요"
+   ],
+   "scene": "The shallow dark slate tray of still water on a dark polished surface, calm except for one bright golden crest in the middle. Behind it in the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside the pair of white wireless earbuds resting beside their closed white charging case. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden crest on the calm water glows brighter and the analysis box shines mint-green, then everything holds still.",
+   "visual_hint": "어지러운 붉은 잡음 물결이 평평하게 지워진 자리에 선명한 푸른 정답 빛줄기와 StatUpAI 로고만 또렷이 남는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP19.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e19.json"
+}

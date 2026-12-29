@@ -1,0 +1,41 @@
+{
+  "title": "제논의 화살과 지켜보는 냄비",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "매 순간 제자리에 멈춘 화살이 / 어떻게 날아갈까요?",
+      "scene": "In the upper middle, a round clay archery target with soft cream and light gray rings and a small mint-green center stands on a small wooden stand. Lower left, a single clay arrow hangs in midair pointing up toward the target, with three translucent, ghost-like pale copies of it fading out behind it at equal spacing. Plain pale background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The arrow does not move forward; only the feathers at its tail tremble very slightly, then everything holds still."
+    },
+    {
+      "subtitle": "고대 그리스 제논의 역설에서 / 이름을 딴 양자 현상이 있어요",
+      "scene": "A long wooden grid tray runs across the middle, divided into four square cells in a row. In each of the first three cells the same large clay arrow sits a little further to the right, like frozen snapshots of one flight. The fourth cell holds a transparent glass qubit sphere with a small golden arrow inside. A short white clay Greek column with a plain, empty flat top stands just left of the tray. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow moves cell by cell from left to right and comes to rest on the glass qubit sphere in the last cell, then everything holds still."
+    },
+    {
+      "subtitle": "양자 제논 효과는 상태를 / 아주 자주 재면 늦게 바뀌어요",
+      "scene": "In the upper middle, a large transparent glass qubit sphere with a small golden arrow inside, tilted slightly to the right, and a tiny unlit coral clay lantern just above it. Below, a light clay grid board holds two raised clay lines from the same high point: a coral line studded with tiny coral beads that slopes down very gently, and a pale cream line that slopes down steeply. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral lantern flashes once and the tilted golden arrow inside the sphere swings back upright, then everything holds still."
+    },
+    {
+      "subtitle": "이처럼 재면 상태가 바뀌니 / StatUpAi 양자 계산은 끝에 재요",
+      "scene": "A clay flow diagram: on the left, two glass qubit spheres with small golden arrows inside sit on a plain arrow-shaped rail. The rail enters a round opening in the left side of a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, exits its right side, and ends at one small unlit clay lantern. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The qubit spheres roll along the rail into the box, and only then the lantern at the far right end of the rail lights up once, then everything holds still."
+    },
+    {
+      "subtitle": "그러면 간섭으로 틀린 조합은 줄고 / 핵심 변수 조합의 확률이 커져요",
+      "scene": "In the upper middle, a light clay board holds a bar chart of five clay bars of nearly equal height: the middle bar is mint-green and the other four are pale beige. Below it sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beige bars sink lower while only the mint-green middle bar rises tall, then everything holds still."
+    },
+    {
+      "subtitle": "군더더기 변수를 덜어 낸 예측은 / 빗나가는 폭이 줄어들어요",
+      "scene": "Two wooden stands side by side, each holding four coral-red clay error bars. Left, before a small gray clay computer with a plain dark screen: tall, uneven bars and a red cross. Right, before a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it: medium, slightly uneven bars and a green check. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral bars on the right sink lower one by one from left to right until they lie low and flat, then everything holds still."
+    },
+    {
+      "subtitle": "이렇게 얻은 정확한 결과로 / SCI급 논문의 과녁을 노려요",
+      "scene": "In the upper middle, the round clay target with cream and light gray rings and a mint-green center, a clay arrow stuck in its center angled so its shaft and feathers show. Below, a few blank white sheets showing only a mint-green bar chart, beside a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green center of the target glows warm gold around the arrow, then everything holds still."
+    }
+  ]
+}

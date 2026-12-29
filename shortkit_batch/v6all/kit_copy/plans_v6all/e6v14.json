@@ -1,0 +1,122 @@
+{
+ "title": "EP.14 배달 기사의 최단 경로",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "배달 기사님이 / 열 곳을 도는 순서는 몇 가지일까요?",
+   "phrases": [
+    "배달 기사님이",
+    "10곳을 도는 순서는",
+    "몇 가지일까요?"
+   ],
+   "scene": "A dark room at night. In the upper middle sits a dark miniature city-block model on a wooden table, its tiny windows glowing warm, with six small glowing orange dome markers on its rooftops. A tiny parked empty white delivery van model sits at one street corner, and a single faint thin blue line waits beside it, ready to choose a way. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The six orange markers glow one after another and the thin blue line shimmers softly, then everything holds still.",
+   "visual_hint": "네온 불빛이 빛나는 도심 야경을 내려다본 입체 지도 위로, 배달 오토바이 아이콘과 10개의 밝은 주황색 목적지 핀이 차례로 떠오르는 장면."
+  },
+  {
+   "subtitle": "삼백육십이만 가지가 넘습니다",
+   "phrases": [
+    "362만 가지가 넘습니다"
+   ],
+   "scene": "The same dark miniature city-block model on a wooden table, seen from a little higher. Between the six small glowing orange dome markers, a dense tangled web of thin glowing blue and gold lines spreads across every street at once, crossing and looping over the rooftops. A tiny parked empty white delivery van model sits at one street corner. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled lines flicker and brighten across the rooftops while the orange markers pulse, then everything holds still.",
+   "visual_hint": "지도 위 10개 핀 사이로 수많은 빛나는 도로 경로 선들이 거미줄처럼 폭발적으로 얽혀 펼쳐지며 화면 상단에 '362만+' 숫자가 선명히 뜨는 컷."
+  },
+  {
+   "subtitle": "서른 곳만 넘어도 / 슈퍼컴퓨터가 다 따져 보지 못합니다",
+   "phrases": [
+    "30곳만 넘어도",
+    "슈퍼컴퓨터가",
+    "다 따져 보지 못합니다"
+   ],
+   "scene": "A dim data center. Rows of tall server racks recede into the distance, their small status lights all glowing soft coral-red. In the upper middle in front of them, a large transparent glass panel holds one ring of coral-red light, frozen far from full. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red status lights blink slowly and the frozen ring on the glass panel pulses dimly, then everything holds still.",
+   "visual_hint": "도심 지도 위 목적지 핀이 30개로 늘어나자 대형 서버실의 연산 게이지가 붉게 치솟으며 과부하 경고와 함께 화면이 멈춰 서는 모습."
+  },
+  {
+   "subtitle": "경로가 기하급수적으로 / 불어나는 '외판원 문제' 때문이죠",
+   "phrases": [
+    "경로가 기하급수적으로",
+    "불어나는",
+    "'외판원 문제' 때문이죠"
+   ],
+   "scene": "A deep navy space above a dark miniature city-block model on a wooden table. From one of the six small glowing orange dome markers in the upper middle, thin glowing coral-red lines branch upward, each line branching again and again into a wider and wider fan of light, like a tree that keeps growing. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The branching coral-red lines glow brighter from the bottom up, level after level, then everything holds still.",
+   "visual_hint": "어두운 배경 위 경유지 숫자가 하나씩 늘어날수록 수직에 가깝게 하늘로 치솟는 빨간 꺾은선 그래프가 조합 폭발을 직관적으로 보여 주는 장면."
+  },
+  {
+   "subtitle": "반면 양자컴퓨팅은 / 최단 경로를 단숨에 찾아냅니다",
+   "phrases": [
+    "반면 양자컴퓨팅은",
+    "최단 경로를",
+    "단숨에 찾아냅니다"
+   ],
+   "scene": "A dark miniature city-block model on a wooden table, seen from above. The tangled lines have faded to a faint blue haze, and one smooth bright golden route line now links the six small glowing orange dome markers in one clean loop. A transparent glass sphere with a small golden arrow inside rests at the corner of the table, glowing blue and gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden route brightens along its loop while the faint blue haze fades further, then everything holds still.",
+   "visual_hint": "거미줄처럼 얽혀 있던 도심 도로망 위로 부드러운 푸른 빛 파동이 훑고 지나가며 단 하나의 황금빛 최단 경로만 밝게 살아나는 컷."
+  },
+  {
+   "subtitle": "그래서 / 물류와 배달 AI엔 양자가 꼭 필요하지만 직접 짜긴 어렵죠",
+   "phrases": [
+    "그래서",
+    "물류와 배달 AI엔",
+    "양자가 꼭 필요하지만",
+    "직접 짜긴 어렵죠"
+   ],
+   "scene": "An office desk late at night, lit by one small desk lamp. In the upper middle a slim monitor glows soft coral-red with dense tangled abstract wavy shapes that cannot be read. Beside it rest a tiny parked empty white delivery van model and a small corner piece of the dark miniature city-block model, and an empty office chair is pushed back from the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled shapes on the monitor flicker faintly in coral-red and the desk lamp light dims a little, then everything holds still.",
+   "visual_hint": "모빌리티 IT 사무실 책상에서 배송 트럭 지도 화면 옆에 뜬 복잡한 경로 수식과 낯선 코드 창을 보며 머리를 짚는 개발자의 모습."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 경로 탐색 코딩을 자동화해 줍니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "경로 탐색 코딩을",
+    "자동화해 줍니다"
+   ],
+   "scene": "A bright tidy white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart. In front rests a tiny parked empty white delivery van model. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 StatUpAI 대시보드에 배송지 좌표와 시간 제약을 넣자, 자동 코딩 창이 최적 경로 탐색 코드를 순식간에 생성하는 UI 모션."
+  },
+  {
+   "subtitle": "실시간으로 경로를 찾는 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "실시간으로 경로를 찾는",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "Soft navy light over a dark miniature city-block model on a wooden table. In the upper middle beside it stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Across the model, one smooth bright golden route line glows between the six small glowing orange dome markers. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden route glides smoothly to a new path between the markers and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "변화하는 도심 교통량과 신규 주문을 자동 학습 모델이 즉시 반영해, 최적 배송 노선을 실시간으로 재계산하는 관제 대시보드 화면."
+  },
+  {
+   "subtitle": "그 결과 / 더 정확한 경로로 물류 AI 플랫폼을 고도화합니다",
+   "phrases": [
+    "그 결과",
+    "더 정확한 경로로",
+    "물류 AI 플랫폼을",
+    "고도화합니다"
+   ],
+   "scene": "A sunlit startup office. In the upper middle a wall monitor glows with one smooth curve rising steeply to a bright peak. Below it on the desk rests a smartphone whose screen glows with wordless rounded map blocks and one golden line, next to a tiny parked empty white delivery van model. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the golden line on the phone shimmers, then everything holds still.",
+   "visual_hint": "배달 관제 대형 모니터에서 평균 배송 시간과 연료 비용이 눈에 띄게 줄어들고, 기사님의 모바일 내비게이션이 매끄럽게 안내하는 모습."
+  },
+  {
+   "subtitle": "삼백육십이만 갈래 속 / 최단 경로, StatUpAI로 찾으세요",
+   "phrases": [
+    "362만 갈래 속",
+    "최단 경로,",
+    "StatUpAI로 찾으세요"
+   ],
+   "scene": "Soft navy light over a dark miniature city-block model on a wooden table, where one smooth bright golden route line links the orange markers. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden route glows brighter around its loop and the analysis box glows mint-green once, then everything holds still.",
+   "visual_hint": "도심 야경 지도를 가로지르는 찬란한 황금빛 최단 경로 선이 화면 중앙으로 모여 StatUpAI 로고를 그려 내는 역동적인 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP14.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e14.json",
+ "read_map": {
+  "10곳": "열 곳",
+  "30곳": "서른 곳",
+  "362만": "삼백육십이만"
+ }
+}

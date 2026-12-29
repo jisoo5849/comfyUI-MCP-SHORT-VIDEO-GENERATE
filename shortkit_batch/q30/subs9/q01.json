@@ -1,0 +1,37 @@
+{
+  "id": "q01",
+  "title": "보어의 방패에 그린 태극",
+  "value": "industry",
+  "cuts": [
+    {"beat": 1, "role": "던지는 주제", "subtitle": "물리학자 보어는 왜 방패에 / 태극을 그렸을까요?"},
+    {"beat": 2, "role": "스토리", "subtitle": "빛은 물결일까 알갱이일까? / 오랜 논쟁이 있었죠"},
+    {"beat": 3, "role": "스토리", "subtitle": "실험에 따라 물결무늬도, / 알갱이 자국도 남겼죠"},
+    {"beat": 4, "role": "스토리", "subtitle": "보어는 하나만 고르지 않고 / 둘이 서로를 채운다고 봤죠"},
+    {"beat": 5, "role": "스토리", "subtitle": "이를 상보성이라 해요 / 양자를 보는 그의 눈이죠"},
+    {"beat": 6, "role": "스토리", "subtitle": "훗날 덴마크 훈장을 받을 때 / 이 생각을 태극으로 그렸죠"},
+    {"beat": 7, "role": "스토리", "subtitle": "데이터 분석에선 양자 AI와 / 기존 AI가 서로 채우죠"},
+    {"beat": 8, "role": "장점", "subtitle": "StatUpAi는 두 눈으로 / 사용량 오르내림을 봐요"},
+    {"beat": 9, "role": "장점", "subtitle": "통신망 AI 모델이 사용량을 / 더 정확히 내다볼 수 있죠"}
+  ],
+  "story": "빛이 물결인지 알갱이인지 오랜 논쟁 → 실험에 따라 두 모습이 다 나타남 → 보어는 둘이 서로를 채운다고 봄(상보성, 양자를 보는 그의 눈) → 훗날 덴마크 코끼리 훈장을 받을 때 이 생각을 태극 방패로 그림 → 데이터 분석에서도 양자 AI와 기존 AI가 서로 채움",
+  "feature": [1, 2],
+  "verified": [
+    {"cut": 1, "sentence": "보어는 덴마크 코끼리 훈장을 받을 때(1947) 태극(음양)과 라틴어 표어가 든 자기 문장을 직접 만들었다. 문장 기술은 'Argent, a taijitu Gules and Sable'.", "source": "https://en.wikipedia.org/wiki/Niels_Bohr (기존 meta) ; https://www.numericana.com/arms/bohr.htm"},
+    {"cut": 2, "sentence": "빛이 파동인지 입자인지는 뉴턴·하위헌스 때부터 이어진 오랜 물음이며, 보어의 상보성(1927, 코모 강연)은 그 물음에 대한 그의 답이다.", "source": "https://en.wikipedia.org/wiki/Complementarity_(physics)"},
+    {"cut": 3, "sentence": "어떤 실험 장치를 쓰느냐에 따라 파동(간섭무늬)이나 입자의 성질이 드러나고, 두 성질은 한 실험에서 동시에 관측되지 않는다.", "source": "https://en.wikipedia.org/wiki/Complementarity_(physics) (기존 meta)"},
+    {"cut": 4, "sentence": "코모 강연판 글: 'we are not dealing with contradictory but with complementary pictures of the phenomena, which only together offer a natural generalisation of the classical mode of description' — 둘 중 하나를 고르지 않고 두 그림이 함께 전체를 이룬다고 봄.", "source": "https://www.gutenberg.org/ebooks/72800.html.images (기존 meta)"},
+    {"cut": 5, "sentence": "상보성은 보어 자신의 해석이며 코펜하겐 해석의 핵심 요소 가운데 하나로 꼽힌다(그래서 '양자역학의 기둥'이 아니라 '양자를 보는 그의 눈'으로 낮춤).", "source": "https://plato.stanford.edu/entries/qm-copenhagen/"},
+    {"cut": 6, "sentence": "코끼리 훈장은 덴마크의 훈장이고(자막은 '덴마크 훈장'으로 줄임), 보어는 태극을 상보성의 상징으로 썼으며 문장의 표어는 'Contraria sunt complementa'(반대는 서로를 채운다)이다. 훈장(1947)은 상보성 발표(1927)보다 스무 해 뒤라 '훗날'.", "source": "https://nbarchive.ku.dk/outreach/bohr-quotations/ ; https://www.numericana.com/arms/bohr.htm ; https://www.themarginalian.org/2016/05/02/complementarity-frank-wilczek-a-beautiful-question/ (기존 meta)"},
+    {"cut": 7, "sentence": "변분 양자 알고리즘 같은 양자·고전 하이브리드 방식은 양자 회로 계산과 고전 최적화를 번갈아 써서 서로의 몫을 나눠 맡는다(일반 원리).", "source": "https://arxiv.org/abs/2012.09265 (Cerezo 외, Variational quantum algorithms, Nat. Rev. Phys. 2021)"},
+    {"cut": 9, "sentence": "이동통신망 트래픽(쓰일 데이터 양) 예측에 통계·머신러닝·딥러닝 모델을 쓰는 연구가 정리되어 있다.", "source": "https://iris.polito.it/bitstream/11583/2974580/1/IEEE_Access_Survey.pdf (기존 meta)"}
+  ],
+  "to_confirm": [
+    {"cut": 2, "reason": "사실 확인 — '오랜 논쟁이 있었죠'는 뉴턴 이후 빛의 본성 논쟁을 줄인 말. 보어 시대(1920년대)엔 '어느 쪽이냐'보다 '두 모습을 어떻게 함께 설명하냐'가 문제였다는 점이 흐려지지 않는지"},
+    {"cut": 3, "reason": "사실 확인 — '알갱이 자국'은 빛이 검출기에 점(광자) 하나씩 찍히는 현상을 쉽게 줄인 말(광전 효과·광자 검출). 지나친 단순화가 아닌지"},
+    {"cut": 6, "reason": "사실 확인 — 방패가 코끼리 훈장 수훈 때 만든 문장이라는 점, '이 생각을 태극으로 그렸죠'(보어가 태극을 상보성의 상징으로 골랐다는 점). 자막엔 연도 없음, 훈장 이름은 '덴마크 훈장'으로 줄임(동물 코끼리로 들리지 않게)"},
+    {"cut": 7, "reason": "표현 확인 — 상보성(한 실험에서 함께 쓸 수 없는 두 그림)과 하이브리드 계산(양자·고전을 함께 씀)은 다른 이야기라, 상보성을 '빌린다'는 말을 빼고 컷 4 '서로를 채운다'를 받는 일반 원리로만 씀. '양자 AI'는 양자 회로로 된 AI 모델(양자 신경망 등)"},
+    {"cut": 8, "reason": "회사 확인 필요 — StatUpAi 가 양자·고전 하이브리드 AI 이고(기능 1), 양자 회로와 고전 모델이 함께 학습해(기능 2) 사용량 데이터의 오르내림(시간에 따른 변화)을 함께 읽는지. '두 눈'은 컷 7 의 양자 AI·기존 AI 를 가리키는 비유(컷 5 '양자를 보는 그의 눈'을 받음)이며, 양자 쪽이 더 낫다거나 한쪽이 못 보는 것을 본다는 뜻이 아님(12-14 교차 검수로 '하나론 못 본 무늬' 뺌)"},
+    {"cut": 9, "reason": "회사 확인 필요 — 통신망 솔루션의 AI 모델이 데이터 사용량(트래픽)을 더 정확히 내다볼 수 있다는 산업 결말과 이 예시 분야를 써도 되는지(실제 고객 사례 주장 아님, '내다볼 수 있죠'로 단정하지 않음)"}
+  ],
+  "change_note": "7컷에서 9컷으로. 스토리를 빛의 논쟁(컷 2)·두 모습의 실험(컷 3)·보어의 답(컷 4)·상보성 이름(컷 5)·훈장과 태극(컷 6)으로 늘렸고, StatUpAi 는 컷 4 → 컷 8 로 옮겼다. 12-14 검수 반영: 컷 7 상보성→하이브리드 비유를 빼고 '서로 채우죠' 일반 원리로 낮춤, 컷 8 을 다른 편과 다른 줄('하나론 못 본 무늬', 기능 2·3)로, 컷 9 단정형을 '내다볼 수 있죠'로, 컷 6 '코끼리 훈장'→'덴마크 훈장', 컷 5 '양자의 모습'→'양자를 보는 그의 눈'. 12-14 교차 검수 반영: 컷 8 '둘을 엮어 / 하나론 못 본 무늬를 찾아요'→'두 눈으로 / 사용량 오르내림을 봐요'(양자가 낫다는 인상과 q03 첫머리 겹침 해소, '숨은 ~ 패턴' 틀의 q22·q26 과도 다르게, 기능 3 뺌)."
+}

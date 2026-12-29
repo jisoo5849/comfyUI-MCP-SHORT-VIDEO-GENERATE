@@ -1,0 +1,122 @@
+{
+ "title": "EP.18 양자 얽힘과 지수의 마법",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "종이를 마흔두 번 접으면 / 달까지 닿는다는 사실 아시나요?",
+   "phrases": [
+    "종이를 42번 접으면",
+    "달까지 닿는다는 사실",
+    "아시나요?"
+   ],
+   "scene": "A quiet rooftop terrace at night. On a wooden table in the lower part lies a neatly folded thick square of plain white paper. From it rises a towering slender stack of thin white paper layers, climbing straight up into the deep navy sky until its top touches a huge bright full moon in the upper middle. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Soft moonlight glows along the tall paper stack and the full moon brightens gently, then everything holds still.",
+   "visual_hint": "맑은 밤하늘을 배경으로 책상 위 얇은 흰 종이 한 장이 빠르게 접힐 때마다 두께가 대기권을 뚫고 빛나는 보름달 표면까지 치솟는 3D 모션."
+  },
+  {
+   "subtitle": "두 배씩 커지는 / '지수의 마법'이 만드는 힘입니다",
+   "phrases": [
+    "두 배씩 커지는",
+    "'지수의 마법'이",
+    "만드는 힘입니다"
+   ],
+   "scene": "The same rooftop table at night under a huge bright full moon. Six stacks of folded white paper stand in a row from left to right, each twice as tall as the one before it, the last soaring high. A soft golden glow traces a steep rising curve over their tops. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. A warm golden glow travels along the tops of the paper stacks from left to right, brightening the steep curve, then everything holds still.",
+   "visual_hint": "어두운 남색 공간에서 1, 2, 4, 8, 16 숫자가 눈부신 금빛 상승 곡선을 그리며 화면 끝없이 하늘 높이 솟구쳐 오르는 역동적 그래픽."
+  },
+  {
+   "subtitle": "양자 얽힘도 큐비트가 / 하나 늘 때마다 계산 공간이 두 배가 됩니다",
+   "phrases": [
+    "양자 얽힘도 큐비트가",
+    "하나 늘 때마다",
+    "계산 공간이",
+    "두 배가 됩니다"
+   ],
+   "scene": "A deep navy space above a dark lab desk. In the upper middle three transparent glass spheres with small golden arrows inside float in a row, joined by thin glowing threads. Around them glow three nested glass cubes with fine blue grid lines, each twice as large as the one inside it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The nested glass cubes light up one after another from the smallest to the largest while the threads between the spheres shimmer, then everything holds still.",
+   "visual_hint": "깊은 우주 같은 배경 속 서로 연결된 빛 구슬이 하나씩 추가될 때마다, 주변의 반투명 입체 격자 공간이 두 배, 네 배로 광활하게 팽창하는 장면."
+  },
+  {
+   "subtitle": "덕분에 변수가 늘수록 / 막히는 '차원의 저주'를 풀 수 있죠",
+   "phrases": [
+    "덕분에 변수가 늘수록",
+    "막히는 '차원의 저주'를",
+    "풀 수 있죠"
+   ],
+   "scene": "A dark lab. In the upper middle stands a large transparent glass cube traced with fine glowing blue grid lines. In its lower corner a dense tangled knot of dull grey threads sits stuck, while across the upper part the same threads stretch neatly along the grid lines, glowing blue and gold. Beside the cube rest two matching glass spheres joined by a thin glowing thread. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The neat threads along the grid lines glow brighter blue and gold while the grey knot fades dimmer, then everything holds still.",
+   "visual_hint": "수백 개의 데이터 선과 점들이 거미줄처럼 엉켜 새까맣게 뭉쳐 있던 혼잡한 3D 점 그래프 위로 푸른 입체 격자가 펼쳐지며 질서가 잡히는 화면."
+  },
+  {
+   "subtitle": "그래서 기존 AI가 / 멈춰 서는 고차원 연구의 열쇠가 됩니다",
+   "phrases": [
+    "그래서 기존 AI가",
+    "멈춰 서는 고차원 연구의",
+    "열쇠가 됩니다"
+   ],
+   "scene": "A quiet research lab at night. On the left, a small desktop computer with a blank softly glowing screen sits in plain grey light, dim and still. In the upper middle stands a large transparent glass cube traced with fine glowing blue grid lines, and in front of it lies a large ornate golden key, glowing warm gold, with two matching glass spheres joined by a thin glowing thread resting beside it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden key glows brighter and the grid lines of the glass cube light up blue one after another, then everything holds still.",
+   "visual_hint": "변수가 늘어 추락하던 기존 연구 정확도 그래프 끝에서 새로운 푸른 곡선이 솟아오르며 고차원 패턴을 깔끔히 분리해 내는 데이터 시각화."
+  },
+  {
+   "subtitle": "다만 연구자가 / 고차원 양자 회로를 직접 짜긴 어렵죠",
+   "phrases": [
+    "다만 연구자가",
+    "고차원 양자 회로를",
+    "직접 짜긴 어렵죠"
+   ],
+   "scene": "A dim research desk late at night under one desk lamp. An empty chair is pushed back. In the upper middle a monitor glows with a dense knot of tangled grey lines tinted soft coral-red. Three crumpled balls of white paper lie on the desk beside two matching glass spheres joined by a thin glowing thread. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow on the monitor pulses slowly and the thread between the two glass spheres flickers faintly, then everything holds still.",
+   "visual_hint": "화이트보드 가득 복잡한 다차원 행렬식을 써 내려가다 막힌 채 모니터의 코드 오류 창을 바라보는 AI 연구원의 측면 샷."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 고차원 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "고차원 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright tidy research desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor displays neat colorful rounded blocks stacking into layered rows, with no writing. In front rest two matching glass spheres joined by a thin glowing thread. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "정돈된 연구 플랫폼 UI에 수백 개 변수가 담긴 실험 표를 불러오자, 자동 코딩 창이 복잡한 다차원 배치 코드를 손쉽게 자동 생성하는 장면."
+  },
+  {
+   "subtitle": "복잡한 변수를 푸는 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "복잡한 변수를 푸는",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "A white and navy scene. Above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it floats a large transparent glass cube traced with fine glowing blue grid lines. Inside the cube, blue and gold threads lie neatly along the grid lines, and only a small grey knot remains in one corner. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The small grey knot in the corner of the cube fades as the neat threads glow brighter, and the analysis box glows mint-green, then everything holds still.",
+   "visual_hint": "새까맣게 뭉쳐 있던 데이터 점들이 광활한 입체 공간 위로 쫙 펼쳐지며, 자동 학습 모델이 숨겨진 패턴 경계를 선명하게 분류해 내는 3D 화면."
+  },
+  {
+   "subtitle": "결국 차원의 벽을 넘어 / AI 연구 정확도를 끌어올립니다",
+   "phrases": [
+    "결국 차원의 벽을 넘어",
+    "AI 연구 정확도를",
+    "끌어올립니다"
+   ],
+   "scene": "A sunlit research lab. In the upper middle a slim monitor glows with one smooth mint-green curve rising steeply to a bright peak. On the desk below stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside two matching glass spheres joined by a thin glowing thread, both glowing mint-green. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve glows brighter at its peak and the thread between the glass spheres shimmers, then everything holds still.",
+   "visual_hint": "밝은 연구실 스크린에 기존 모델 대비 월등히 향상된 고차원 분석 정확도 곡선이 표시되고, 연구원들이 기쁘게 결과를 기록하는 모습."
+  },
+  {
+   "subtitle": "차원의 저주를 푸는 / 연구, StatUpAI로 시작하세요",
+   "phrases": [
+    "차원의 저주를 푸는",
+    "연구,",
+    "StatUpAI로",
+    "시작하세요"
+   ],
+   "scene": "The rooftop terrace at night under a huge bright full moon. On the table stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, with a neatly folded thick square of plain white paper beside it. Above the box floats a large transparent glass cube traced with fine glowing blue grid lines. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The moonlight brightens softly and the grid lines of the floating cube glow from blue to mint-green, then everything holds still.",
+   "visual_hint": "광활하게 펼쳐진 다차원 빛의 큐브가 질서 정연하게 정렬되며 화면 중앙의 StatUpAI 로고로 완성되는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP18.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e18.json",
+ "read_map": {
+  "42번": "마흔두 번"
+ }
+}

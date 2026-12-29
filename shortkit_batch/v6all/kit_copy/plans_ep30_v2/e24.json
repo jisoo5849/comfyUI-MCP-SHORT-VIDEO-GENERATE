@@ -1,0 +1,113 @@
+{
+ "title": "EP.24 양자 커널 (차원을 가르는 칼)",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "빨간 공과 파란 공이 뒤섞여 / 선 하나로 못 나눈다면요?",
+   "scene": "A flat dark navy tabletop in a quiet lab, lit softly from above. In the upper middle, four glossy red balls and four glossy blue balls lie mixed together in one tangled cluster, red and blue side by side. A thin straight golden thread lies across the table beside them, unable to keep the colors on separate sides. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glossy balls catch a soft highlight one after another while the straight golden thread glints faintly, then everything holds still.",
+   "phrases": [
+    "빨간 공과 파란 공이",
+    "뒤섞여 선 하나로",
+    "못 나눈다면요?"
+   ]
+  },
+  {
+   "subtitle": "이때 빨간 공만 위로 띄우면 / 종이 한 장으로 단칼에 가르죠.",
+   "scene": "The same flat dark navy tabletop. The four glossy red balls now float in a level row above the table, while the four glossy blue balls stay resting on it below. Between the two layers, a thin flat sheet of frosted glass hangs perfectly level in the air, sorting red above from blue below in one clean stroke. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The floating red balls bob very gently in place and the frosted glass sheet glows softly along its edge, then everything holds still.",
+   "phrases": [
+    "이때 빨간 공만",
+    "위로 띄우면",
+    "종이 한 장으로",
+    "단칼에 가르죠"
+   ]
+  },
+  {
+   "subtitle": "이처럼 데이터를 높은 차원에 띄워 / 나누는 게 '양자 커널'입니다.",
+   "scene": "A deep navy space above the flat dark navy tabletop. In the upper middle, a transparent glass sphere with a small golden arrow inside glows gold. Below it, a smooth dome of soft blue light rises from the table: the four glossy red balls rest high on top of the dome and the four glossy blue balls rest around its base, with a thin flat plane of golden light lying level between them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The dome of blue light glows softly brighter and the golden plane shimmers between the two groups, then everything holds still.",
+   "phrases": [
+    "이처럼 데이터를",
+    "높은 차원에",
+    "띄워 나누는 게",
+    "'양자 커널'입니다"
+   ]
+  },
+  {
+   "subtitle": "그래서 불량 판별, 조기 진단처럼 / 경계가 애매할 때 빛나죠.",
+   "scene": "A clean factory inspection bench under cool light. In the upper middle, six polished steel ball bearings rest in a neat row on a dark tray. Five gleam evenly, and one looks almost the same but glows with a faint coral-red outline. A small brass magnifier rests beside the tray. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The faint coral-red outline around one bearing pulses softly while the other five gleam steadily, then everything holds still.",
+   "phrases": [
+    "그래서 불량 판별·조기",
+    "진단처럼 경계가",
+    "애매할 때 빛나죠"
+   ],
+   "subtitle_shown": "그래서 불량 판별·조기 진단처럼 / 경계가 애매할 때 빛나죠."
+  },
+  {
+   "subtitle": "기존 AI가 헷갈리는 미세한 / 차이까지 갈라내니까요.",
+   "scene": "Macro close-up of two nearly identical polished steel ball bearings side by side on the dark tray. The left one sits in plain grey light; the right one carries a tiny dent no bigger than a grain of sand, outlined by a thin mint-green ring of light. Shallow focus softly blurs the rest. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The thin mint-green ring around the tiny dent glows brighter while the grey bearing stays dim, then everything holds still.",
+   "phrases": [
+    "기존 AI가 헷갈리는",
+    "미세한 차이까지",
+    "갈라내니까요"
+   ]
+  },
+  {
+   "subtitle": "하지만 양자 커널 코드를 / 개발자가 직접 짜긴 어렵습니다.",
+   "scene": "A dim office late at night, lit by one desk lamp. An empty office chair is pushed back from the desk. In the upper middle, a slim monitor displays a dense knot of tangled curves glowing soft coral-red, impossible to read. The four glossy red balls and four glossy blue balls lie scattered and mixed across the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red curves on the monitor flicker faintly and the lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "하지만 양자 커널 코드를",
+    "개발자가",
+    "직접 짜긴 어렵습니다"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 커널 / 코딩을 자동화합니다.",
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. In front, the red balls and blue balls rest in two tidy groups. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "커널 코딩을",
+    "자동화합니다"
+   ]
+  },
+  {
+   "subtitle": "이어서 정밀하게 분류하는 / 양자 AI 모델링까지 해 주죠.",
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it, the four glossy red balls float in a level row over a thin flat plane of mint-green light, and the four glossy blue balls rest below. To the right sits a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green plane shimmers softly between the red and blue balls and the analysis box glows a little brighter, then everything holds still.",
+   "phrases": [
+    "이어서 정밀하게",
+    "분류하는 양자 AI",
+    "모델링까지 해 주죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 판독 정확도를 높여 / AI 플랫폼을 고도화합니다.",
+   "scene": "A sunlit factory office. In the upper middle, a wall monitor displays one smooth curve rising steeply to a bright mint-green peak, with no axes. Below it on the desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside the dark tray of six steel ball bearings, all gleaming. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the six bearings gleam with a soft mint-green sheen, then everything holds still.",
+   "phrases": [
+    "그 결과 판독 정확도를",
+    "높여 AI 플랫폼을",
+    "고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "차원을 가르는 정밀 판독, / StatUpAI로 완성하세요.",
+   "scene": "A dark polished surface. In the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it, the four glossy red balls float in a level row over a thin flat plane of mint-green light, and the four glossy blue balls rest below it, cleanly sorted. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green plane brightens in one gentle pulse and the analysis box glows with it, then everything holds still.",
+   "phrases": [
+    "차원을 가르는 정밀",
+    "판독, StatUpAI로",
+    "완성하세요"
+   ]
+  }
+ ],
+ "read_map": {
+  "·": ", "
+ },
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

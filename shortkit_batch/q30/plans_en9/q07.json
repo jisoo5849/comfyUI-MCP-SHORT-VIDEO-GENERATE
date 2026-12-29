@@ -1,0 +1,51 @@
+{
+  "title": "짝 돌이 하나만 남는 바둑",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "돌 두 개 중 하나만 남는 / 이상한 바둑을 아시나요?",
+      "scene": "A plain wooden Go board with only engraved lines sits in the upper middle. Two clear glass Go stones, one lavender-tinted and one sky-blue-tinted, rest on two far-apart points, joined by a thin glowing golden thread of light, and the rest of the board is empty. A closed round wooden bowl with a lid stands beside the board. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden thread between the lavender and sky-blue glass stones slowly brightens and dims once, then everything holds still."
+    },
+    {
+      "subtitle": "오래된 놀이 바둑에서 / 결국 AI가 사람을 이겼죠",
+      "scene": "A plain wooden Go board in the upper middle shows black stones surrounding a cluster of white stones. On the left stands a small clay neural network sculpture of golden beads in three stacked layers joined by short rods, with a few black stones in front of it. On the right, a plain closed folding fan with bare wooden ribs lies flat beside a closed wooden bowl of white stones. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden beads of the neural network sculpture light up layer by layer from bottom to top, then everything holds still."
+    },
+    {
+      "subtitle": "그 무렵 한 연구자는 바둑에 / 양자 규칙을 제안했죠",
+      "scene": "An empty wooden Go board holds the lavender-tinted and sky-blue-tinted clear glass stones on far-apart points. Above the center of the board floats a transparent glass qubit sphere with a small golden arrow inside, with a single golden thread hanging down from it. Plain soft background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden thread from the sphere splits into two strands and reaches down to touch both glass stones, then everything holds still."
+    },
+    {
+      "subtitle": "얽힌 돌 한 쌍은 / 옆 돌이 닿으면 하나만 남아요",
+      "scene": "A wooden Go board holds the lavender-tinted and sky-blue-tinted clear glass stones joined by a thin golden thread. A solid white stone sits on the point right next to the lavender stone, touching it, while the sky-blue stone stays far away with a faint dark shadow deep inside it. Plenty of empty board surrounds them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The lavender glass stone slowly fades away, then everything holds still."
+    },
+    {
+      "subtitle": "몇 해 뒤 중국 연구팀이 / 얽힌 빛 쌍으로 기계를 만들었죠",
+      "scene": "A light flow diagram on a plain background: on the left, a small clay lamp housing shines into a clear crystal block. From the crystal, two beams fan out in a V shape, one lavender and one sky blue, each reaching one of two round clay detector cups on the right. Nothing else stands nearby. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A bright pulse of light travels along both beams at the same time and both detector cups light up together, then everything holds still."
+    },
+    {
+      "subtitle": "빛 쌍을 재어 남을 돌을 정해 / 바둑 AI에 도전장을 냈죠",
+      "scene": "A wooden Go board in the middle holds the lavender-tinted and sky-blue-tinted glass stones joined by a golden thread; the lavender one is already faint. On the left, two round clay detector cups; the front one glows and sends a thin sky-blue line to the sky-blue stone. Across the board on the right, the clay neural network sculpture of golden beads stands opposite the cups like an opponent. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A pulse of light runs from the glowing cup along the sky-blue line into the sky-blue stone, which glows brighter, then everything holds still."
+    },
+    {
+      "subtitle": "짝 돌의 운명이 엮여 있듯 / 데이터 변수도 엮여 있어요",
+      "scene": "On the left, the lavender-tinted and sky-blue-tinted clear glass Go stones joined by a thin golden thread. On the right, an upright cream clay grid board holds a line chart with two raised clay lines, one lavender and one sky blue, rising and falling together in the same rhythm side by side. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along both lines together from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 양자 회로가 / 엮인 변수의 패턴을 배워요",
+      "scene": "Behind sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it; lavender and sky blue rails run into it. In front stand two bar charts of lavender and sky-blue paired bars: on a gray clay base each pair is mismatched, one tall and one short, and on a mint clay base each pair is equal in height. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The paired bars on the mint base grow together and stop at the same height within each pair, then everything holds still."
+    },
+    {
+      "subtitle": "자전거 대여소끼리 엮인 수요도 / AI가 더 정확히 읽어요",
+      "scene": "Three roofed clay bicycle docks in a row are linked by a golden thread. Each dock holds one chunky bike with solid disc wheels and one empty slot, with a flat mint clay tile shaped exactly like that empty slot hovering above it. Beside them sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint tiles settle into the empty slots one dock after another and glow softly, then everything holds still."
+    }
+  ]
+}

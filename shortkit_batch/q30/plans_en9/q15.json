@@ -1,0 +1,51 @@
+{
+  "title": "라플라스가 꿈꾼 완벽한 예측",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "모든 걸 다 안다면 / 미래도 맞힐 수 있을까요?",
+      "scene": "Against a deep navy backdrop, a brass-toned clay orrery stands in the upper middle on a smooth plain round pedestal: a golden clay sun in the center and three small clay planets on thin ring paths around it, one of the planets blue. The right end of the ring paths fades into a soft pale mist. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small planets slowly glide along their ring paths toward the pale mist on the right, then everything holds still."
+    },
+    {
+      "subtitle": "라플라스는 행성의 길을 / 수학으로 풀어낸 학자였죠",
+      "scene": "Against a deep navy backdrop stands the same brass-toned clay orrery with its golden sun and three small planets, one of them blue. Beside it stands an open two-legged brass drafting compass with pointed legs apart. A thin golden line runs only halfway around the blue planet's ring path, and the pale mist is thinning. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The thin golden line keeps tracing along the blue planet's ring path until it closes into a full circle, then everything holds still."
+    },
+    {
+      "subtitle": "모든 힘과 위치를 아는 존재는 / 미래도 훤히 본다고 썼죠",
+      "scene": "Above the brass-toned clay orrery, now free of mist, hovers a warm golden lantern with smooth plain glass panels, topped by two small smooth red horn-shaped finials; its light reaches every planet at once. Only the blue planet carries a tiny golden arrow pointing toward the sun, and ahead of it a dotted golden path ends at a translucent glass planet of the same size. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The blue planet slides along the dotted golden path and settles exactly into the place of the glass planet, then everything holds still."
+    },
+    {
+      "subtitle": "훗날 라플라스의 악마로 불린 / 이 존재를 양자역학이 흔들었죠",
+      "scene": "Against a deep navy backdrop, the same plain-paneled golden lantern with two small red horn-shaped finials hovers, tilted slightly, above the brass-toned clay orrery. Ahead of the blue planet, the dotted golden path ends at a translucent glass planet ringed by a few faint sky-blue dots. The sun and the other planets sit calmly in place. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The translucent glass planet loosens into a soft spreading cloud of faint sky-blue dots, then everything holds still."
+    },
+    {
+      "subtitle": "양자 세계에선 위치와 운동량을 / 함께 정확히 못 정해요",
+      "scene": "On a white pedestal in the upper middle, two smooth clay distribution hills stand side by side like bell curves, both of medium height and width. The light blue hill on the left is topped by a tiny blue planet, and the lavender hill on the right is topped by a tiny golden arrow. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The light blue hill gathers narrower and taller while the lavender hill sinks lower and spreads wider, then everything holds still."
+    },
+    {
+      "subtitle": "측정 결과도 확률로만 / 예측할 수 있어요",
+      "scene": "At the top floats a transparent glass qubit sphere with a small golden arrow inside. Below it, on a light grid board, stands a simple clay bar chart of just two short rounded light blue bars of equal low height, like the start of a probability chart. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two light blue bars grow one after the other, the left one rising taller than the right, then everything holds still."
+    },
+    {
+      "subtitle": "완벽한 예측이 어렵기에 / 데이터 예측은 실제와 견줘 봐요",
+      "scene": "An upright light grid board in the upper middle shows a clay line chart. Round blue clay dots like little planets sit across the board, and the cream clay prediction line misses several dots clearly, passing well above or below them, and each gap is bridged by a short, thick coral clay bar. The background is plain and soft. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The short coral bars glow one after another from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 지난 기록에 / 미리 맞혀 본 모델을 골라요",
+      "scene": "On the left, a heap of blue clay dots feeds an arrow rail into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Behind it, a light grid board with its left part softly shaded as the past holds blue dots; over the shaded part a gray line strays away while a mint line hugs the dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint line continues brightly past the shaded part to the right edge while the gray line fades, then everything holds still."
+    },
+    {
+      "subtitle": "항구의 AI 모델도 / 배가 언제 닿을지 더 잘 맞혀요",
+      "scene": "A small clay harbor with one short pier and no cranes. A dotted mint path across pale blue water carries a plain cargo ship with a smooth unmarked hull and no containers toward a mint ring on the pier. At the pier's end sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The cargo ship glides along the dotted mint path and comes to rest exactly at the mint ring on the pier, then everything holds still."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+기다리는 중 0분째 (prompt_id cbe25cb7-ac54-41dc-b356-26b5d2d19880)
+끝: success, 기다림 포함 45초, 실행 44초
+내려받음: output/elx_js/results/shorts_kit_00076_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00076.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00076.flac
+점검: {"총 길이": {"sec": 54.88, "ok": false}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 10, "plan": 10, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "해당 없음"}}
+완성본: C:\Users\shj04\Downloads\숏폼\StatUpAI_예시_EP08자막_EP13읽기수정_20261221\_자막없는_원본\08_EP.08_리처드_파인만의_예언.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\StatUpAI_예시_EP08자막_EP13읽기수정_20261221\\_자막없는_원본\\08_EP.08_리처드_파인만의_예언.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 1.003, 'bgm_used_sec': 1.125, 'in_sec': 54.875, 'out_sec': 56.875, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝 (점검 실패 항목 있음)

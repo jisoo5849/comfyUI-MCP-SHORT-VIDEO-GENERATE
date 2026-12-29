@@ -1,0 +1,46 @@
+{
+  "title": "함께 치솟는 극단, 얽힘으로 담다",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "큰비에 바닷물까지 겹친 홍수 / 얼마나 드물까요?",
+      "scene": "A small clay estuary diorama in the upper middle: a dark gray clay rain cloud pours heavy clay raindrops onto a winding river that meets the sea beside a low stone seawall on the right. The blue sea water has risen halfway up the seawall. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Rain keeps falling as the river and the sea rise together toward the top of the seawall, then everything holds still."
+    },
+    {
+      "subtitle": "비와 바다를 따로 셈하면 / 겹칠 확률이 낮아 보여요",
+      "scene": "A clay dot chart on a bright pale grid board. A large sky-blue raindrop piece sits at the top end of the left edge, and a large teal wave piece sits at the right end of the bottom edge. Gray clay dots gather only in one round cluster in the middle, and the upper right corner of the board is completely empty. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A few more gray dots drop into the middle cluster while the upper right corner stays empty, then everything holds still."
+    },
+    {
+      "subtitle": "실은 함께 치솟곤 해요 / 이 규칙을 담는 틀이 코퓰라예요",
+      "scene": "A clay dot chart on a bright pale grid board, with a large sky-blue raindrop piece at the top of the left edge and a large teal wave piece at the right end of the bottom edge. White clay dots form a slanted band rising from the lower left to the upper right, and slightly larger deep amber dots cluster tightly in the upper right corner. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the white slanted band from the lower left up to the deep amber dots in the upper right corner, then everything holds still."
+    },
+    {
+      "subtitle": "얽힌 큐비트도 따로는 몰라요 / 함께 봐야 짝이 보여요",
+      "scene": "A glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. On the chip rest two large transparent glass qubit spheres, each with a small golden arrow inside, joined by a single golden clay ring that loops around both. Far back on the left stands a tiny grid board showing the slanted band dot chart. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden ring joining the two spheres lights up and both spheres glow together as one piece, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 얽힌 양자 회로로 / 둘의 짝을 배워요",
+      "scene": "A clay flow diagram on a tabletop: on the left, a small grid board showing the slanted band dot chart with deep amber dots in its upper right corner. An arrow-shaped rail leads right into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Glowing beads rise from the slanted band and flow along the rail into the box, which glows brighter mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 둘 다 치솟는 드문 날도 / 확률에 담아요",
+      "scene": "In the back, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front, a bright grid board shows the slanted band dot chart. A smooth mint-green clay outline wraps the lower left half of the band, and the deep amber dots in the upper right corner are still outside it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green outline stretches along the band and wraps around the deep amber dots in the upper right corner, then everything holds still."
+    },
+    {
+      "subtitle": "짝을 배워 겹칠 확률이 / 따로 셀 때보다 실제에 가까워요",
+      "scene": "A clay comparison bar chart on a grid board. In the middle stands a column of stacked deep amber clay dots. Left: a short gray bar before a small raindrop piece and a wave piece set far apart. Right: a mint-green bar reaching just below the top of the column, before a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow rises up the mint-green bar and stops just below the top of the amber column, then everything holds still."
+    },
+    {
+      "subtitle": "더 정확한 홍수 분석으로 / SCI급 논문을 써요",
+      "scene": "A clean white research desk. On the left, a small clear glass tank of water holds a simple clay model of a river and a seawall. On the right lie a single blank white sheet showing only a simple dot chart with a mint-green outline around a slanted band, and an open plain cream-colored envelope with no pattern or writing on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white sheet slides smoothly into the open cream envelope, then everything holds still."
+    }
+  ]
+}

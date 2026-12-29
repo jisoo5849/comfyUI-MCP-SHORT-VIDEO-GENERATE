@@ -1,0 +1,41 @@
+{
+  "title": "보어의 방패에 그린 태극",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "물리학자 보어는 훈장 방패에 / 왜 태극을 골랐을까요?",
+      "scene": "A clay stone wall. In the upper center hangs a larger white shield bearing a round crimson-and-black yin-yang emblem, lit by a warm beam of light. Two small shields striped pale cream and sky blue hang on either side of it. Below the white shield hangs a small white clay elephant medal on a light blue ribbon. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The warm beam of light slowly brightens on the white yin-yang shield while the two side shields stay dim, then everything holds still."
+    },
+    {
+      "subtitle": "빛은 실험 장치에 따라 / 물결로도, 알갱이로도 보여요",
+      "scene": "A white clay lab table. In the center sits a small glowing clay lamp sphere on a short round stand. On its left and on its right stand two equal upright pale cream clay grid boards, thin flat panels with soft raised grid lines, both still blank and empty, facing the lamp. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Light spreads from the lamp sphere onto both boards, drawing a golden wave line on the left board and navy dots on the right board, then everything holds still."
+    },
+    {
+      "subtitle": "보어는 두 모습이 서로를 채운다며 / 태극을 상징으로 골랐죠",
+      "scene": "A round white clay pedestal in the upper middle. On it lie two separate comma-shaped clay halves, not yet joined, with a wide clear gap between them: on the left a crimson half with golden wave lines, its round head at the top; on the right a black half with small white dots, its round head at the bottom. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two halves slide toward the center until they fit together and form one round yin-yang circle, then everything holds still."
+    },
+    {
+      "subtitle": "이 표어처럼 StatUpAi도 / 양자 AI와 기존 AI를 함께 써요",
+      "scene": "A flow diagram: upper left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it; lower left, a clay neural network sculpture. A golden rail and a black rail curve like commas and interlock before a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Small transparent glass qubit spheres, each with a small golden arrow inside, roll along the golden rail while gray clay beads roll along the black rail into the box, then everything holds still."
+    },
+    {
+      "subtitle": "기존 분석에 양자 계산을 더해 / 숨은 데이터 무늬를 함께 살펴요",
+      "scene": "In front of a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, a large wooden grid tray lies flat like a table, four cells by four cells, each holding a plain cream clay tile. Only the four tiles on the diagonal from the top-left corner to the bottom-right corner are faintly tinted pale gray. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A golden glow from the glass sphere on the lid shines onto the tray, and the four pale gray diagonal tiles turn clear bright mint one by one, then everything holds still."
+    },
+    {
+      "subtitle": "이렇게 나온 예측들을 실제와 견줘 / 더 가까운 쪽을 골라요",
+      "scene": "Two cream clay pie charts side by side, each with a sky-blue slice. Left, over a gray clay computer with a blank screen, a gray wedge floats far off the slice edge, leaving a wide coral gap. Right, over a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, a mint wedge floats slightly off the slice edge. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The right mint wedge turns slightly until its edge nearly meets the sky-blue slice edge, leaving only a hairline gap, then everything holds still."
+    },
+    {
+      "subtitle": "덕분에 통신망 AI 모델이 / 데이터 사용량을 더 정확히 내다봐요",
+      "scene": "Three simple chunky clay telecom towers stand on a soft sand-beige clay hill. Above each tower floats a flat translucent pale-blue ring lying horizontally, each a different size. On the left sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, and mint rails run from it to the towers. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One by one, a mint ring rises above each tower and settles over that tower's pale-blue ring at nearly the same size, then everything holds still."
+    }
+  ]
+}

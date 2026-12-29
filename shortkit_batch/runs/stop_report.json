@@ -1,0 +1,20 @@
+{
+ "at": "2026-12-08 22:20:00",
+ "killed_local": [
+  "20968 C:\\Users\\shj04\\miniconda3\\envs\\sec_env\\python.exe -X utf8 cutlist_driver.py --ids 28-67 --no-llm --plans-dir C:/Users/sh",
+  "26860 C:\\Python314\\python.exe -X utf8 C:\\Users\\shj04\\Downloads\\��������ŰƮ_v0.1\\preprod\\to_cutlist.py C:\\Users\\shj04\\Downloads\\��������",
+  "31208 C:\\Users\\shj04\\miniconda3\\envs\\sec_env\\python.exe -X utf8 gen_driver.py --ids 28-67 --plans-dir C:/Users/shj04/Downloads"
+ ],
+ "held": [],
+ "hub_deleted_pending": [],
+ "hub_interrupted": [
+  "19a2f261-0875-4afa-82c2-6cda5866cd69"
+ ],
+ "hub_after": {
+  "running": [
+   "19a2f261-0875-4afa-82c2-6cda5866cd69"
+  ],
+  "pending": []
+ },
+ "killed_local_2": []
+}

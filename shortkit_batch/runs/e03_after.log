@@ -1,0 +1,11 @@
+기다리는 중 0분째 (prompt_id 3db72230-4cb1-4357-8708-19f23d8868d3)
+기다리는 중 5분째 (prompt_id 3db72230-4cb1-4357-8708-19f23d8868d3)
+기다리는 중 10분째 (prompt_id 3db72230-4cb1-4357-8708-19f23d8868d3)
+끝: success, 기다림 포함 786초, 실행 781초
+내려받음: output/elx_js/results/shorts_kit_00073_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00073.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00073.flac
+점검: {"총 길이": {"sec": 53.62, "ok": false}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 10, "plan": 10, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "해당 없음"}}
+완성본: C:\Users\shj04\Downloads\숏폼\StatUpAI_홍보_보완본_EP02-30_20261221\03_EP.03_도깨비_같은_원격_작용.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\StatUpAI_홍보_보완본_EP02-30_20261221\\03_EP.03_도깨비_같은_원격_작용.mp4', 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.947, 'bgm_used_sec': 1.375, 'in_sec': 53.625, 'out_sec': 55.625, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝 (점검 실패 항목 있음)

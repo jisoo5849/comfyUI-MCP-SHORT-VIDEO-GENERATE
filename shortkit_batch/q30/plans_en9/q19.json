@@ -1,0 +1,51 @@
+{
+  "title": "변수끼리의 궁합, 짝 효과를 담는 분석",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "물 효과와 거름 효과의 합, / 함께 준 효과와 같을까요?",
+      "scene": "A clay balance scale stands on a bright tabletop in the upper middle. Its left plate holds two plain terracotta pots, one with a large sky-blue clay water drop leaning on it and one with a big heap of brown clay fertilizer pellets; its right plate holds a single pot with a pink flower bud and both the large drop and the big heap. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The balance beam teeters slowly up and down as if undecided, then everything holds still."
+    },
+    {
+      "subtitle": "백 년쯤 전 영국 농업 시험장에 / 통계학자 피셔가 왔어요",
+      "scene": "Early morning at a quiet farm research station: behind a low wooden fence, a wheat field is divided into neat rectangular plots like a grid. On a wooden post in front lie a pair of folded round wire-rimmed spectacles resting flat and a small brown leather satchel, with a red brick barn in the back. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The wheat ears ripple once in a gentle breeze, then everything holds still."
+    },
+    {
+      "subtitle": "그 무렵엔 실험에서 한 번에 / 한 가지만 바꾸라 했죠",
+      "scene": "A long wooden grid tray with four cells in a single row sits in the upper middle, each cell holding a terracotta pot with a pink flower bud. Only the second pot has a sky-blue clay water drop in front of it, while a small dish of unused brown clay fertilizer pellets waits beside the tray. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue water drop hops from the second pot to the third pot only, then everything holds still."
+    },
+    {
+      "subtitle": "피셔는 그 생각이 틀렸다며 / 조건을 함께 바꾸자고 했죠",
+      "scene": "A square wooden grid tray divided into a two-by-two table, each cell holding a terracotta pot with a pink flower bud: one pot alone, one with a sky-blue water drop, one with brown fertilizer pellets, and the bottom-right pot still bare. A spare sky-blue water drop with a few brown pellets waits on the tray's rim just outside the bottom-right cell. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The spare water drop and pellets slide together from the rim into the bottom-right cell, then everything holds still."
+    },
+    {
+      "subtitle": "만나야 생기는 짝 효과, / 교호작용도 보이죠",
+      "scene": "A clay bar chart stands on a bright pale grid board in the upper middle. On the left is a short sky-blue bar, in the middle a short brown bar, and on the right a stacked bar made of a sky-blue block, a brown block, and a small pink block on top with a tiny pink clay flower on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the pink block on top of the right bar grows upward until that bar is much taller than the two short bars combined, then everything holds still."
+    },
+    {
+      "subtitle": "이 짝 효과를 어떤 양자 모델은 / 큐비트 둘을 얽어 담아요",
+      "scene": "A clay circuit flow diagram on a tabletop: on the left, two transparent glass qubit spheres with a small golden arrow inside, the upper one glowing sky-blue and the lower one glowing brown. Two parallel clay rails run from them to the right toward a tiny pink clay flower, and a loose golden thread is draped from one sphere to the other. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The loose golden thread between the two spheres pulls taut and glows softly, each sphere keeping its own color, then everything holds still."
+    },
+    {
+      "subtitle": "변수도 짝지어 봐야 / 데이터 속 숨은 효과가 보여요",
+      "scene": "On the left, a pair of data cylinders made of stacked clay discs, one sky-blue and one brown, bound together by a thick golden cord. On the right stands an upright heatmap grid board of pale cream clay tiles with one sky-blue row and one brown column; the cell where they cross is empty, and a deep mint clay tile rests just below it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The deep mint tile slides up into the empty crossing cell and glows softly, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 양자 모델도 / 변수를 짝지어 예측해요",
+      "scene": "Above, a clay rail carries the small gold-corded pair of data cylinders half into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Below, a bar chart fills the lower half: a short gray bar topped by a coral clay X-shaped piece, a tall pink bar topped by a pink flower, and a short mint bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the mint bar grows upward until it nearly reaches the height of the pink bar, then everything holds still."
+    },
+    {
+      "subtitle": "짝 효과를 놓치지 않아 / SCI급 논문 결과가 더 정확해요",
+      "scene": "At harvest time on the farm research station, the wheat field behind the low wooden fence is divided into a two-by-two block of plots, and only the bottom-right plot stands tall and golden-heavy while the other three stay short. On a wooden post in front stands a small upright chart board with pairs of pink and mint bars of matching height. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The wheat in the bottom-right plot ripples once in a breeze, then everything holds still."
+    }
+  ]
+}

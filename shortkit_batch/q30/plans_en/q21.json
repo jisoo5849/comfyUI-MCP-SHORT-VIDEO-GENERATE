@@ -1,0 +1,41 @@
+{
+  "title": "적은 표본, 외운 결과 가려내기",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "표본이 적으면 AI는 / 답을 통째로 외우기 쉬워요",
+      "scene": "A bright cream clay grid board stands upright in the upper middle like a dot chart. Only five small beige clay dots sit scattered across it, and a thick coral-red clay line loops sharply up and down, passing through each beige dot. Beside the board stands a small cream control panel crowded with many plain round knobs with no markings. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral-red line wiggles into even tighter zigzags, hugging each beige dot more closely, then everything holds still."
+    },
+    {
+      "subtitle": "외운 AI는 새 데이터에서 / 배울 때보다 성적이 낮아요",
+      "scene": "On the left, the same cream grid chart with the wildly zigzagging coral-red line; three new sky-blue clay dots sit far away from the line. On the right, a small wooden base holds two rounded clay bars of the same height, one beige and one sky-blue, with a small red clay cross made of two crossed clay sticks lying at the foot of the sky-blue bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue bar shrinks downward, growing shorter until it is far shorter than the beige bar, then everything holds still."
+    },
+    {
+      "subtitle": "양자 AI도 조절 손잡이가 적으면 / 그 차이가 덜 벌어지기 쉬워요",
+      "scene": "In the center stands one small clay circuit board with thin golden lines and a mint-green frame, holding a single transparent glass qubit sphere with a small golden arrow inside, and only three plain round knobs. On a small base in front of it stand a beige bar and a clearly shorter sky-blue bar, with a small green clay check mark beside them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue bar grows up until it nearly matches the height of the beige bar, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 양자 AI를 / 기존 AI와 함께 학습해요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, with a small open slot on its left side. On the left, a short clay rail carries a small clay circuit board holding a transparent glass qubit sphere with a small golden arrow inside, and a small cream clay neural network of round beads linked by thin rods. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The circuit board and the neural network slide together along the rail and disappear into the slot on the box's side, then everything holds still."
+    },
+    {
+      "subtitle": "새 데이터로 그 차이를 재서 / 덜 외운 모델을 골라요",
+      "scene": "On the left sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. To its right, a wooden grid tray has two compartments: beige clay tiles on the left, sky-blue clay tiles on the right. In front stand two bars of almost equal height, beige and sky-blue, beside a small green clay check mark. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue tiles light up one after another from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 외운 결과를 걸러내 / 새 데이터에서 덜 빗나가요",
+      "scene": "Two upright grid chart boards stand side by side. The left board has a gray clay frame: a wildly zigzagging coral-red line twists past the sky-blue dots and misses them. The right board has a mint-green frame with a smooth, gently curving mint-green line, a few sky-blue dots floating near its top edge, and a small green clay check mark in its corner. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue dots drift down and settle onto the smooth mint-green line, then everything holds still."
+    },
+    {
+      "subtitle": "표본이 적은 연구도 / 검증한 결과로 논문을 써요",
+      "scene": "On the left, a small wooden rack holds five small glass test tubes filled with beige liquid. On the right, a small wooden easel holds a rounded-corner clay screen showing only one smooth, gently curving mint-green line through a few sky-blue dots, with no grid marks. Beside the screen lies a short stack of blank cream paper sheets. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green curve on the screen softly brightens from left to right, then everything holds still."
+    }
+  ]
+}

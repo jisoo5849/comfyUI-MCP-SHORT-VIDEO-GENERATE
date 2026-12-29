@@ -1,0 +1,10 @@
+{"s01_k3": {"pick": "j8", "note": "j7 blank gate box on q1, j6 garbled axis 'VLIUBTRCY', j5 missing q2"},
+ "s02_k4": {"pick": null, "note": "all misspell ACCURACY: j9/j7 'ACCURACITY', j8/j6 'ACCURACTY'"},
+ "s03_k1": {"pick": null, "note": "j1 missing 'QUANTUM SPACE', has 'HIGH-DIMENSIONAL SPACE' twice + extra 3rd panel"},
+ "s04_k5": {"pick": "j6", "note": "j10/j9 also OK (white tiles), j7 extra empty box into bottom"},
+ "s05_k1": {"pick": "j9", "note": "grid 3x3 not 3x2 (minor); j8 also OK; j10/j6 duplicate q1 wire label"},
+ "s09_k4": {"pick": "j7", "note": "j10/j9 duplicate q1 label; j6 OK but bars unequal"},
+ "s11_k1": {"pick": "j8", "note": "j7 also OK; j10 extra shield icon; j6 extra empty box in bottom"},
+ "s11_k5": {"pick": "j8", "note": "all spelled right; j10 white window"},
+ "s12_k1": {"pick": "j10", "note": "j6 OK but funnel touches CLEAN; j5 'PRECRESS'/'I MODEL'; j4 'PRECRESS'"},
+ "s12_k2": {"pick": "j10", "note": "all spelled right; j8 frame, j7 line, j6 axes reach bottom area"}}

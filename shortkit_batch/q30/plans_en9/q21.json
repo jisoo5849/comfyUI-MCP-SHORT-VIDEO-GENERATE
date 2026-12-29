@@ -1,0 +1,51 @@
+{
+  "title": "적은 표본, 외운 결과 가려내기",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "적은 데이터로 높은 점수 낸 AI, / 믿어도 되나요?",
+      "scene": "An upright bright cream clay grid board stands in the upper middle like a dot chart, holding only five small beige clay dots, and a thick cocoa-brown clay line loops sharply up and down through every dot. Beside it stand a small cream control panel crowded with many smooth round knobs with no tick marks, scales, or markings around them, and one short beige clay bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beige bar shoots upward until it stands very tall, then everything holds still."
+    },
+    {
+      "subtitle": "물리학자 다이슨이 맞는 계산을 / 들고 페르미를 찾았죠",
+      "scene": "A small clay cart on a wooden hallway floor carries a small upright cream clay grid board showing one smooth curve through beige dots. On the right, a plain wooden door with no sign stands half open; inside, on the floor, lies a small pile of stacked black graphite blocks. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The cart rolls slowly forward and stops at the open doorway, then everything holds still."
+    },
+    {
+      "subtitle": "페르미는 조절한 값이 몇 개냐 / 물었고 답은 넷이었죠",
+      "scene": "On a wooden desk, beside the small pile of stacked black graphite blocks, stands the small upright grid board with the smooth curve through beige dots. Next to it stands a small cream control panel with exactly four smooth round knobs with no tick marks, scales, or markings around them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The four knobs glow softly one after another, then everything holds still."
+    },
+    {
+      "subtitle": "넷이면 코끼리도 그린다는 / 폰 노이만 말을 꺼냈죠",
+      "scene": "An upright bright cream clay grid board holds one continuous flat cocoa-brown clay line pressed onto the board, outlining a single elephant with its trunk hanging down. Below the board, a small cream control panel with four smooth round knobs with no tick marks, scales, or markings around them is linked to the line by a thin cord. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The trunk part of the line swings upward into a raised curl, then everything holds still."
+    },
+    {
+      "subtitle": "조절할 값이 넷만 돼도 / 뭐든 맞출 수 있단 뜻이죠",
+      "scene": "Three upright cream clay grid boards stand side by side, each holding beige dots scattered in a completely different pattern. On every board a straight flat cocoa-brown clay line lies along the bottom edge, away from its dots. In front stands one small cream control panel with four smooth round knobs with no tick marks, scales, or markings around them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three straight lines rise and bend at once until each one weaves through every dot on its board, then everything holds still."
+    },
+    {
+      "subtitle": "양자 AI도 조절할 값을 줄이면 / 덜 외우는 편이에요",
+      "scene": "On the left stands a dim cream control panel crowded with many smooth round knobs with no tick marks, scales, or markings around them. In the center stands one small golden-lined clay circuit board holding a transparent glass qubit sphere with a small golden arrow inside and only two of the same plain knobs. In front stand a beige bar beside a beige tile and a shorter sky-blue bar beside a sky-blue tile. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue bar grows up until it nearly matches the beige bar's height, then everything holds still."
+    },
+    {
+      "subtitle": "양자든 기존 AI든 / 새 데이터로 다시 재 봐야 해요",
+      "scene": "On the left, a small clay circuit board holding a transparent glass qubit sphere with a small golden arrow inside stands beside a cream clay neural network of round beads linked by thin rods. In front lies a wooden grid tray with two compartments: beige clay tiles on the left, sky-blue clay tiles on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue tiles light up one after another from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 외운 점수 말고 / 새 데이터 점수를 믿어요",
+      "scene": "A short rail carries sky-blue tiles into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the right stand two grid boards: on the gray-framed one, a cocoa-brown zigzag line misses three sky-blue dots; on the mint-framed one, a smooth mint line runs right through them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The sky-blue dots on the mint-framed board light up one by one along the mint line, then everything holds still."
+    },
+    {
+      "subtitle": "적은 표본도 검증을 거쳐 / SCI급 논문에 담아요",
+      "scene": "On a pale wooden table, a small clay microscope stands beside a tray of five plain glass sample slides, each holding a single beige drop. Next to them stands an upright light clay grid board showing a smooth mint-green curve passing right through a few sky-blue dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green curve on the grid board softly brightens from left to right, then everything holds still."
+    }
+  ]
+}

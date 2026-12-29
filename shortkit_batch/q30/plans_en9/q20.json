@@ -1,0 +1,51 @@
+{
+  "title": "간섭으로 어림하는 드문 위험 확률",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "발전기의 드문 고장 확률, / 어떻게 정확히 잴까요?",
+      "scene": "A white clay wind turbine stands on a soft green clay hill in the upper middle. A clear glass jar packed with cream-white clay marbles sits right at the foot of the turbine's tower, pressed against its base, with just one golden marble hidden among them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the single golden marble in the jar glints softly once, then everything holds still."
+    },
+    {
+      "subtitle": "병에서 회복하던 수학자 울람은 / 카드 놀이를 했죠",
+      "scene": "A small wooden bed tray rests on a neatly made, empty quilted bed with soft pale covers. On the tray, three short rows of cards lie back-up in a tidy layout, every card showing only a plain solid mint-green back with no pattern, with a small back-up draw pile at one end. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The top card of the draw pile slides out still back-up and settles at the end of one row, then everything holds still."
+    },
+    {
+      "subtitle": "이길 확률 계산이 막히자 / 여러 판 해 보고 세려 했죠",
+      "scene": "On the left, a row of small card piles lying back-up, showing only plain solid mint-green backs, and one more golden bead rests at the end of the card row. On the right, a wooden tray with two compartments: the left compartment holds only a few golden clay beads for won games, while the right compartment is heaped with cream-white clay beads for lost games. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The single golden bead rolls off the end of the card row into the left compartment, then everything holds still."
+    },
+    {
+      "subtitle": "이 방법은 널리 쓰였지만 / 드문 일엔 오차가 커요",
+      "scene": "On the left, a clear glass jar of cream-white clay marbles with only a few golden marbles mixed in. An arrow-shaped clay rail leads right to an upright light clay grid board showing a dot chart: one straight horizontal clay bar across the middle, with gray clay dots scattered widely above and below it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gray dots jitter and drift farther away above and below the horizontal bar, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 양자 계산은 물결 같은 / 진폭의 간섭을 써요",
+      "scene": "In the upper middle, a transparent glass qubit sphere with a small golden arrow inside rests on a bright round pedestal. Below it stand two short stacks: on the left, two sky-blue clay wave ribbons stacked above one tall golden wave; on the right, two sky-blue ribbons stacked above a flat, nearly straight pale ribbon. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tall golden wave on the left glows brightly, then everything holds still."
+    },
+    {
+      "subtitle": "간섭을 알맞게 되풀이해 / 커진 정도로 확률을 알아내요",
+      "scene": "An upright light clay grid board shows five golden clay bars growing taller step by step from left to right, a smooth golden curve linking their tops. A small golden marble sits beside the shortest bar, a glowing bead rests at the low end of the curve, and a transparent glass qubit sphere with a small golden arrow inside sits on the board's corner. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The five golden bars light up one after another from left to right as the glowing bead climbs the curve to the peak, then everything holds still."
+    },
+    {
+      "subtitle": "이론상 드문 위험도 / 오차를 더 줄일 길이 열렸죠",
+      "scene": "On the left stands the glass jar of cream-white marbles with a few golden ones. An arrow-shaped clay rail runs right to an upright light clay grid board with one straight horizontal bar wrapped in a wide band of pale coral clay, a few gray dots scattered inside the band. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The pale coral band and the gray dots inside it squeeze in together toward the horizontal bar until the band becomes a thin strip, then everything holds still."
+    },
+    {
+      "subtitle": "이 생각을 살린 StatUpAi가 / 드문 고장 확률을 어림해요",
+      "scene": "On the left, a few golden marbles wait on a clay rail leading into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the right, an upright light clay grid board with one straight horizontal bar and a few golden dots resting near it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden marbles roll along the rail into the box and its mint glow brightens once, then everything holds still."
+    },
+    {
+      "subtitle": "그 확률로 고장 예측 AI가 / 점검할 곳을 더 정확히 골라요",
+      "scene": "Three white clay wind turbines stand in a row along a green clay hill, and only the middle turbine's hub glows golden. At the foot of the hill, a plain gray clay computer with a blank screen sends a thin gray beam to the left turbine's hub, and beside it a small cream clay neural network sculpture of beads linked by thin rods sends a faint mint-green beam to the golden hub. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. With all the blades still, the mint-green beam to the golden hub brightens while the gray beam stays dim, then everything holds still."
+    }
+  ]
+}

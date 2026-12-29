@@ -1,0 +1,51 @@
+{
+  "title": "세종이 짚어 낸 경돌 하나",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "세종은 돌 하나의 어긋난 음을 / 어떻게 알았을까요?",
+      "scene": "In the upper middle, a simple wooden frame holds two rows of flat jade-green clay stone chimes, eight in the upper row and eight in the lower row, each bent at a wide angle like a boomerang. Only one chime in the upper row has a faint coral glow. A small wooden mallet with a rounded horn tip leans against the frame. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small ring-shaped sound wave spreads once from the coral-glowing chime only, then everything holds still."
+    },
+    {
+      "subtitle": "박연은 율관에 음을 맞춰 / 새 편경을 만들어 올렸어요",
+      "scene": "On the left, twelve upright bamboo pitch pipes stand in a row on a low wooden stand, each a little shorter than the one before, like a bar chart. On the right, a new set of stone chimes: a wooden frame with two rows of eight wide-angled jade-green clay chimes. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Soft mint sound ripples rise from the pipe tops one after another and drift across to the stone chimes, then everything holds still."
+    },
+    {
+      "subtitle": "새 편경을 들어 본 세종은 / 돌 하나 음이 살짝 높다 했죠",
+      "scene": "Behind, a small red clay sun disc and a white clay moon disc stand on two short wooden posts. In front, the new jade-green stone chimes on their wooden frame. Above the upper row, a short row of six thin mint pins each holds a mint bead at one even height like a dot chart, and one coral bead above one chime sits clearly twice as high as the rest. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral bead bobs up a little higher on its pin, then everything holds still."
+    },
+    {
+      "subtitle": "박연이 살피니 가늠한 먹이 / 남아 덜 갈린 돌이었죠",
+      "scene": "On a wooden workbench lies one jade-green clay stone chime seen from the side. A thin black ink line runs along its side, and above the line a clearly raised, chunky coral ridge of stone still sticks out, not yet ground away. Beside it rest a gray clay whetstone and a small round magnifying lens on a short wooden stand. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The magnifying lens on its stand slides over and stops in front of the coral ridge above the ink line, then everything holds still."
+    },
+    {
+      "subtitle": "음마다 정해진 자리가 있어 / 마저 갈자 제자리를 찾았죠",
+      "scene": "The same jade-green chime on the workbench, its coral ridge now ground down to a faint thin sliver beside the gray whetstone. Behind it, a dot chart of six thin mint pins each holds a mint bead at one even height, and one coral bead hovers clearly above the others. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral bead slides down its pin to the same height as the others and turns mint, then everything holds still."
+    },
+    {
+      "subtitle": "원자 속 에너지는 양자화돼 / 정해진 칸에만 놓여요",
+      "scene": "On the left, a clay energy staircase diagram built from stacked jade-green stone slabs with steps of unequal heights, a glowing golden bead on the top step and a tiny clay atom with a nucleus and orbit rings floating above it. On the right, a dark upright board shows a few thin glowing vertical lines in teal, blue, and violet, spaced apart. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead drops down one step, and the teal line on the right board lights up brightly in its fixed place, then everything holds still."
+    },
+    {
+      "subtitle": "설비 소리도 제 음을 알면 / 어긋난 떨림이 들려요",
+      "scene": "On the left, a round clay pump machine with a short pipe. On the right, a light clay grid board shows a vibration chart: thin mint bars stand at fixed, evenly spaced places, and between two of them one short coral bar pokes up out of place. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The pump trembles slightly and the coral bar grows a little taller, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 그 떨림을 / 양자 커널로 정상과 견줘요",
+      "scene": "At the top sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A short pale rail joins it to a cream grid board in front, which shows a row of thin mint bars with one short coral bar standing out of place between two of them, and a mint clay ring hovers just above the coral bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint ring drops down and settles around the coral bar, then everything holds still."
+    },
+    {
+      "subtitle": "진단 AI가 탈 난 설비를 / 더 정확히 짚을 수 있어요",
+      "scene": "In a tidy machine room, a plain wooden frame holds one row of eight round metal pipe segments hanging side by side, each a little longer than the one before. Only one segment on the right trembles with a faint coral glow. A gray clay ring already hangs around a different segment on the left, and a mint clay ring hovers just above the coral-glowing segment. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering mint ring drops down and settles around the coral-glowing pipe segment, then everything holds still."
+    }
+  ]
+}

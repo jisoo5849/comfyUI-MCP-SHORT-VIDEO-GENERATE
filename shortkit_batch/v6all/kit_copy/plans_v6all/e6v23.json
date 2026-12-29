@@ -1,0 +1,121 @@
+{
+ "title": "EP.23 양자머신러닝 (QML)",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "AI는 데이터가 많아야만 / 똑똑해질까요?",
+   "phrases": [
+    "AI는 데이터가 많아야만",
+    "똑똑해질까요?"
+   ],
+   "scene": "A bright modern research lab with a long white table. On the left of the upper middle towers a tall stack of six large plain grey storage boxes, heavy and dull. On the right sits a small round white plate holding just five small glowing glass beads, three blue and two gold, bright and clear in soft light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five small beads glow brighter one by one while the grey stack of boxes stays dull, then everything holds still.",
+   "visual_hint": "밝은 스튜디오 배경, 왼쪽의 거대한 데이터 상자 산더미와 오른쪽의 작고 단출한 투명 표본 상자가 선명하게 대비되며 카메라가 천천히 이동하는 첫 컷."
+  },
+  {
+   "subtitle": "그런데 현장엔 / 데이터가 적고 복잡한 경우가 더 많습니다",
+   "phrases": [
+    "그런데 현장엔",
+    "데이터가 적고 복잡한",
+    "경우가 더 많습니다"
+   ],
+   "scene": "Close view of the long white table in the bright research lab. In the upper middle the five small glowing glass beads, three blue and two gold, lie scattered and caught in a loose messy tangle of fine silver wire, their colors mixed up and hard to tell apart. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled silver wire glints softly and the trapped beads flicker faintly, then everything holds still.",
+   "visual_hint": "연구실 모니터 화면 위, 불과 몇십 개뿐인 희귀 데이터 점들이 나선형으로 복잡하게 꼬여 있어 기존 직선 분류기가 헤매는 장면."
+  },
+  {
+   "subtitle": "이럴 때 빛나는 게 / '양자머신러닝' 큐엠엘이죠",
+   "phrases": [
+    "이럴 때 빛나는 게",
+    "'양자머신러닝'",
+    "QML이죠"
+   ],
+   "scene": "The long white table in the research lab, dimmed to soft navy light. In the upper middle a transparent glass sphere with a small golden arrow inside glows warm gold above the five small glowing glass beads in their tangle of fine silver wire, and its light spreads down over them as a delicate glowing net. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden glow of the sphere brightens and the delicate light net spreads softly over the beads, then everything holds still.",
+   "visual_hint": "복잡하게 꼬여 있던 소량 데이터 점들 위로 반짝이는 입체 빛 그물망이 부드럽게 펼쳐지며 숨겨진 구조를 환하게 비추는 3D 장면."
+  },
+  {
+   "subtitle": "적은 데이터에서도 / 고차원 패턴을 찾아냅니다",
+   "phrases": [
+    "적은 데이터에서도",
+    "고차원 패턴을",
+    "찾아냅니다"
+   ],
+   "scene": "A dark navy space above the long white table. In the upper middle the five small glowing glass beads float freely at different heights, three blue on one side and two gold on the other, and one smooth curved sheet of soft light weaves cleanly between the two colors in three dimensions. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The curved sheet of light shimmers and the five beads turn slowly in place, then everything holds still.",
+   "visual_hint": "불과 몇 개의 표본 점 사이를 정교한 곡면 경계선이 한 치의 오차 없이 깔끔하게 가르는 선명한 분석 화면 클로즈업."
+  },
+  {
+   "subtitle": "그래서 데이터가 귀한 / 의료, 제조, 금융 연구에 꼭 필요하죠",
+   "phrases": [
+    "그래서 데이터가 귀한",
+    "의료, 제조, 금융",
+    "연구에 꼭 필요하죠"
+   ],
+   "scene": "The long white table in the bright research lab. In the upper middle three items rest side by side, each softly lit: a small white medical monitor displaying one smooth heartbeat line, a polished round silicon wafer with a rainbow sheen, and a short stack of gold coins. One small glowing glass bead rests in front of each. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The heartbeat line pulses softly, the wafer gleams and the three small beads glow in turn, then everything holds still.",
+   "visual_hint": "병원 정밀 영상 판독실, 첨단 반도체 검사 라인, 금융 이상 거래 연구실이 3분할로 교차하며 희귀 사례 분석의 중요성을 보여 주는 컷."
+  },
+  {
+   "subtitle": "하지만 연구자가 / 큐엠엘 알고리즘을 직접 짜긴 어렵습니다",
+   "phrases": [
+    "하지만 연구자가",
+    "QML 알고리즘을",
+    "직접 짜긴 어렵습니다"
+   ],
+   "scene": "The research lab late at night, lit only by a small desk lamp. In the upper middle a slim monitor displays dense tangled wavy shapes glowing soft coral-red that cannot be read. On the white table below lie the five small glowing glass beads, still caught in the loose tangle of fine silver wire. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red shapes on the monitor flicker faintly and the lamp glow dims slightly, then everything holds still.",
+   "visual_hint": "특수 분야 연구실 책상, 복잡한 다층 모델 설계도와 낯선 프로그래밍 코드 앞에서 머리를 싸매고 고민하는 AI 연구원의 모습."
+  },
+  {
+   "subtitle": "이때 StatUpAI가 / 큐엠엘 코딩을 자동화합니다",
+   "phrases": [
+    "이때 StatUpAI가",
+    "QML 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "The long white table in the research lab in morning light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor displays neat colorful rounded blocks lining up into tidy rows, the small white plate of five beads nearby. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "직관적인 연구 플랫폼 UI에 소량 희귀 데이터셋을 업로드하자, 자동 코딩 창이 최적의 학습 코드를 몇 초 만에 작성해 내는 장면."
+  },
+  {
+   "subtitle": "적은 데이터에 맞춘 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "적은 데이터에 맞춘",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "Close view of the white table in morning light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, and above it the five small glowing glass beads float in a calm neat arc, three blue and two gold, a smooth curved sheet of soft light between the colors. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five floating beads glow brighter and the curved sheet of light shimmers softly, then everything holds still.",
+   "visual_hint": "적은 표본만으로도 입체 특징 학습 흐름이 정교하게 튜닝되며, 기존 모델에서 꺾이던 정확도 곡선이 힘차게 올라가는 대시보드."
+  },
+  {
+   "subtitle": "그 결과 / 더 정확한 AI 모델로 데이터 부족의 벽을 넘습니다",
+   "phrases": [
+    "그 결과",
+    "더 정확한 AI 모델로",
+    "데이터 부족의 벽을",
+    "넘습니다"
+   ],
+   "scene": "The bright research lab in daylight. On the white table in the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a slim monitor that displays one smooth mint-green curve rising steadily to a bright peak. The tall stack of plain grey storage boxes stands dim far behind. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve on the monitor glows brighter at its peak and the analysis box pulses softly once, then everything holds still.",
+   "visual_hint": "의료·제조·금융 연구원들이 소량 데이터로 달성한 최고 정확도 리포트를 화면에 띄우고 뿌듯하게 토론하는 밝은 연구실 풍경."
+  },
+  {
+   "subtitle": "데이터의 한계를 넘는 / 연구, StatUpAI로 시작하세요",
+   "phrases": [
+    "데이터의 한계를 넘는",
+    "연구,",
+    "StatUpAI로",
+    "시작하세요"
+   ],
+   "scene": "The bright research lab at golden hour. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a blank softly glowing slim monitor. In front of it the small round white plate holds the five small glowing glass beads, shining bright. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five beads sparkle softly and the analysis box brightens mint-green once, then everything holds still.",
+   "visual_hint": "몇 개의 작은 빛 입자가 눈부신 연구 돌파구 광선으로 확장되면서 화면 중앙의 StatUpAI 로고로 완성되는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP23.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e23.json",
+ "read_map": {
+  "QML": "큐엠엘"
+ }
+}

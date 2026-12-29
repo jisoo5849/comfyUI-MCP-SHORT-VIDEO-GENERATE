@@ -1,0 +1,51 @@
+{
+  "title": "루크레티우스의 빗방울",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "원자는 빗방울처럼 언제나 / 곧게만 떨어질까요?",
+      "scene": "A plain cream background. In the upper middle, four neat vertical columns of small sky-blue clay beads shaped like raindrops fall through the air, evenly spaced and never touching each other. A wide, smooth, completely empty clay floor fills the lower third of the frame. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The raindrop-shaped beads slide straight down without touching each other and land softly in four separate small piles on the floor, then everything holds still."
+    },
+    {
+      "subtitle": "로마 시인 루크레티우스는 / 원자 세상을 시로 썼죠",
+      "scene": "In the upper middle, a short white clay column pedestal with fluted sides holds a green clay laurel wreath and a small plain clay lyre with smooth strings. Just above it, a few small sky-blue raindrop-shaped clay beads float together like a tiny cloud against a plain cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The floating sky-blue beads drift down and settle in a neat line along the top of the lyre, then everything holds still."
+    },
+    {
+      "subtitle": "곧게만 떨어지면 서로 못 부딪쳐 / 세상이 안 생긴대요",
+      "scene": "A pale clay grid board lies flat as the floor in the lower half, and a small empty clay mold shaped like a tiny house sits in the middle of the grid, left completely empty. Above it, four vertical columns of sky-blue raindrop-shaped clay beads fall straight down, landing in four separate small piles outside the mold. Plain cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beads keep falling straight in their own columns onto the four separate piles while the little house mold stays empty, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 원자가 정해진 때 없이 / 살짝 비껴간다고 했죠",
+      "scene": "The same four columns of sky-blue raindrop-shaped clay beads fall above the pale grid board floor, but one bead in the second column is slightly larger and glows brighter, already curving sideways with a faint curved clay trail behind it. Inside the little house-shaped mold on the grid, a few beads have stuck together into a small round clump. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing bead curves sideways into the next column and sticks to a bead there, forming one clump, then everything holds still."
+    },
+    {
+      "subtitle": "양자 측정도 닮았어요 / 한 번의 결과는 미리 모르죠",
+      "scene": "At the top center floats a transparent glass qubit sphere with a small golden arrow inside. Below it, a clay chute flow diagram splits into two branches, left and right, each ending in a small empty clay cup. A single sky-blue clay bead rests at the top of the fork against a plain cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The single bead wobbles back and forth at the top of the fork, then drops into the left cup, then everything holds still."
+    },
+    {
+      "subtitle": "같은 양자 상태를 거듭 재면 / 결과의 비율이 드러나요",
+      "scene": "At the top floats the same transparent glass qubit sphere with a small golden arrow inside, with a short clay chute below it holding a line of waiting sky-blue beads. Below stands an upright light clay bar chart board with two slots, each holding a low column of sky-blue beads of nearly equal height. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The waiting beads drop from the chute one by one into the slots and the left column grows clearly taller than the right, then everything holds still."
+    },
+    {
+      "subtitle": "데이터도 낱낱의 흔들림 뒤에 / 큰 흐름이 숨어 있어요",
+      "scene": "On the right, a large upright light clay chart board with a faint grid shows many sky-blue clay dots jumping up and down unevenly, yet overall drifting from lower left to upper right, and a very faint pale band already lies behind the dots along their upward drift. A few coral-red dots sit far off. On the left stands the small two-slot bead bar chart from before. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The faint pale band behind the dots slowly brightens, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 잡음을 가려 / 큰 흐름을 또렷이 드러내요",
+      "scene": "At the top sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A clay rail runs from the box down to the chart board in front, where a thin pale line already runs through the sky-blue dots and the coral-red dots are set aside in a small coral dish. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The thin pale line through the dots turns bright mint-green from lower left to upper right, then everything holds still."
+    },
+    {
+      "subtitle": "잡음에 덜 흔들린 추세선이 / 논문 결론을 받쳐요",
+      "scene": "Two upright chart boards stand behind a green clay laurel wreath lying flat. Left: a gray line is pulled far below most sky-blue dots toward a few coral-red dots, under a crooked golden roof piece. Right: a mint-green line runs right through the middle of the sky-blue dots, and a second small golden triangular roof piece hovers just above the right board. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering golden roof piece settles perfectly level on top of the mint-green chart board, then everything holds still."
+    }
+  ]
+}

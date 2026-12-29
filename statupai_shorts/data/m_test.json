@@ -1,0 +1,105 @@
+{
+ "s01_k1": {
+  "layout": "two stopwatches with labels, green check under the right one",
+  "expected_text": [
+   "RAW DATA TO REPORT",
+   "WEEKS",
+   "3 MIN"
+  ],
+  "auto": {}
+ },
+ "s01_k2": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s01_k3": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUBIT COMPUTATION",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {}
+ },
+ "s01_k4": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "AUTOMATED PIPELINE",
+   "RAW DATA",
+   "CLEAN DATA",
+   "AI MODEL",
+   "REPORT"
+  ],
+  "auto": {}
+ },
+ "s01_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "INSIGHT",
+   "AUTO REPORT"
+  ],
+  "auto": {}
+ },
+ "s02_k1": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s02_k2": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM ALGORITHM",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {}
+ },
+ "s02_k3": {
+  "layout": "two boxes in a loop + a falling curve chart",
+  "expected_text": [
+   "HYBRID TRAINING",
+   "CLASSICAL NN",
+   "QNN",
+   "ERROR",
+   "LOOP"
+  ],
+  "auto": {}
+ },
+ "s02_k4": {
+  "layout": "semicircle gauge with needle, label under it",
+  "expected_text": [
+   "PREDICTION",
+   "ACCURACY"
+  ],
+  "auto": {}
+ },
+ "s02_k5": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "STATUPAI ENGINE",
+   "DATA",
+   "HYBRID MODEL",
+   "RESULTS"
+  ],
+  "auto": {}
+ }
+}

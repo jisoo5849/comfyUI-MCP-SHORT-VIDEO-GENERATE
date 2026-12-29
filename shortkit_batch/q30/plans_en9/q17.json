@@ -1,0 +1,51 @@
+{
+  "title": "맨해튼 길찾기와 양자 알고리즘",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "바둑판 맨해튼 길찾기, / 양자로 어떻게 풀까요?",
+      "scene": "A small clay street grid on a white tabletop, five blocks by five, lined with low, long rectangular pastel clay block buildings. A mint clay marble sits at the bottom-left corner and a golden clay star at the top-right corner. Above the middle of the grid floats a transparent glass qubit sphere with a small golden arrow inside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden arrow inside the glass sphere slowly turns one full circle, then everything holds still."
+    },
+    {
+      "subtitle": "이백여 년 전 계획으로 / 섬에 바둑판 길이 그려졌죠",
+      "scene": "Seen at a low angle, a thick, long pale green clay island lies in smooth pale blue clay water, stretching from the bottom to the top of the frame. Its bottom tip has a few short winding white clay lanes; above them, raised white clay street lines already form a neat grid over most of the island, and only its top end is still blank. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The last few white street lines extend up into the blank top of the island, then everything holds still."
+    },
+    {
+      "subtitle": "칸 수가 같은 / 가장 짧은 길이 여러 갈래예요",
+      "scene": "The same clay street grid of pastel block buildings. Three raised white clay ribbon routes join the mint marble at the bottom-left to the golden star at the top-right, each crossing the same number of blocks and meeting only at the start and end: one turns right first, one goes up first, and one zigzags in an even staircase. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three white ribbon routes softly light up one after another, then everything holds still."
+    },
+    {
+      "subtitle": "그런데 차들이 한 길로 몰리면 / 금세 막혀 버리죠",
+      "scene": "The same clay street grid with the three white ribbon routes from the mint marble to the golden star. A long line of small, smooth, windowless coral clay cars shaped like rounded toy pebbles fills just one route, while the other two routes stay completely empty. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral cars on the crowded route slowly roll closer together into a tight jam, then everything holds still."
+    },
+    {
+      "subtitle": "차마다 길을 나눠 주는 조합은 / 차가 늘수록 불어나요",
+      "scene": "A clay bar chart on a bright board: four bars, each built from small stacked white ribbon-route tiles, rise in a steep curve from left to right, the rightmost towering far above the rest. At the foot of each bar wait small windowless pebble-shaped coral clay cars, one, two, three, and four of them from left to right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The rightmost bar stretches even taller, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘은 간섭으로 / 막힘 적은 조합의 확률을 키워요",
+      "scene": "At the top floats one large transparent glass qubit sphere with a small golden arrow inside. Below on a bright board stand three clay bars of about the same height, two coral and one mint-green. At the foot of each coral bar the small pebble-shaped cars are piled in one tight clump; at the foot of the mint bar they stand in three neat separate rows. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two coral bars sink low while the mint-green bar rises tall, then everything holds still."
+    },
+    {
+      "subtitle": "데이터 항목 고르기도 / 이런 조합 찾기 문제예요",
+      "scene": "The same clay street grid, now without cars: six small data cylinders of stacked discs stand at its crossings in pale blue, lavender, butter yellow, peach, lilac, and sky blue. Two thin white ribbon routes weave among them, each route passing its own set of three cylinders. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two ribbon routes light up one after another, each making the three cylinders it passes glow, then everything holds still."
+    },
+    {
+      "subtitle": "항목 조합도 양자 알고리즘으로 / StatUpAi가 골라요",
+      "scene": "Up top, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A short mint rail runs from the box down to a wooden grid tray of six cells: three hold mint data cylinders beside small green check tiles, three hold coral data cylinders beside small red cross tiles. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three coral cylinders slowly tip over and lie flat in their cells, then everything holds still."
+    },
+    {
+      "subtitle": "겹치지 않는 항목들로 / SCI급 논문 근거가 단단해져요",
+      "scene": "Two clay stands on a long seminar table. On the left, a lumpy pile of squashed gray clay cylinders holds a smooth white clay slab with a raised gray clay line, tilted. On the right, three separate mint-green cylinder pillars hold a smooth white clay slab with a raised mint-green clay line, perfectly level, while the small clay street grid of pastel blocks rests softly out of focus behind them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gray pile slumps a little and its slab tips further, while the slab on the mint pillars stays level, then everything holds still."
+    }
+  ]
+}

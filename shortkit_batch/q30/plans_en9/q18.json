@@ -1,0 +1,51 @@
+{
+  "title": "엉킨 데이터를 굽은 경계로 가르는 양자 커널",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "불량이 정상에 둘러싸이면 / 직선으로 가를 수 있을까요?",
+      "scene": "A clay scatter plot on a bright square grid board on a tabletop: in the center, a tight cluster of small coral clay beads, surrounded by a loose ring of mint-green clay beads. Beside the board lies one smooth, plain, straight gray clay stick. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The straight gray stick rises and hovers at a slant over the middle of the board, then everything holds still."
+    },
+    {
+      "subtitle": "어떤 직선을 그어도 / 정상과 불량이 섞여 남아요",
+      "scene": "The same grid board scatter plot with the coral cluster in the middle and the mint ring around it. Two straight gray clay sticks already lie across the board at different angles, and on every side of each stick, coral and mint beads remain mixed together. A third straight gray stick hovers just above the board. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering third stick settles across the coral cluster, and both colors still stay mixed on each side, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 커널 기법으로 / 점들을 넓은 공간에 옮겼죠",
+      "scene": "At the bottom, the bright grid board scatter plot with the coral bead cluster in the center and the mint bead ring around it. Floating above it, a large empty open cube frame made of thin white clay rods marks out a much bigger space. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The whole bead pattern lifts off the board as one flat layer and rises into the cube frame, then everything holds still."
+    },
+    {
+      "subtitle": "가운데 불량을 위로 올리면 / 평평한 판 하나로 갈려요",
+      "scene": "A clay diagram inside an open cube frame of thin white rods: the mint bead ring rests low near the floor of the frame, while the coral bead cluster from its center floats high above it. Beside the frame stands one thin, flat, translucent golden sheet. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The flat golden sheet slides in sideways and stops level between the high coral cluster and the low mint ring, then everything holds still."
+    },
+    {
+      "subtitle": "양자 커널은 큐비트 상태를 / 그 넓은 공간으로 써요",
+      "scene": "A clay flow diagram: on the left, a small open cube frame of thin white rods holding coral and mint beads. An arrow-shaped rail runs right to a large transparent glass qubit sphere with a small golden arrow inside, and a faint ring of tiny coral and mint beads already circles outside the sphere. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the rail from the cube frame to the glass sphere and the golden arrow inside tilts, then everything holds still."
+    },
+    {
+      "subtitle": "점마다 큐비트 각도로 담아 / 두 상태의 겹침을 재요",
+      "scene": "Two transparent glass qubit spheres, each with a small golden arrow inside, sit side by side on small stands with one mint bead beneath each; the two arrows point in clearly different directions. In front, between them, stands one smooth upright white clay holder, open at the front, with a short mint clay column inside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. As the right golden arrow slowly turns to match the left one, the mint clay column rises high in the holder, then everything holds still."
+    },
+    {
+      "subtitle": "겹칠수록 닮았다고 보면 / 굽은 경계를 그을 수 있죠",
+      "scene": "The bright grid board scatter plot again: a coral bead cluster in the center and a mint bead ring around it. A golden clay cord already curves halfway around the coral cluster, and beside the board stands the same small upright white clay holder with its mint clay column standing high. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden cord closes into a full smooth loop around the coral cluster, separating it from the mint ring, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 이 겹침으로 / 곧은 선이 놓친 불량을 가려요",
+      "scene": "At the back center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front, a bar chart of two stacked coral bead columns: a short one on a gray base behind a straight gray stick, and a tall one on a mint base behind a curved golden cord loop, with one coral bead hovering just above it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering coral bead settles onto the tall mint-based column, then everything holds still."
+    },
+    {
+      "subtitle": "공장 검사 AI 모델이 / 곧은 경계보다 정확해져요",
+      "scene": "A clay parts sorting station: one short smooth coral clay cylinder part rests on a wooden rail just before a fork. The left branch ends in a basket of mint cylinder parts, the right in a basket of coral cylinder parts. Beside the rail sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral part rolls down the right branch of the rail and drops into the coral basket, then everything holds still."
+    }
+  ]
+}

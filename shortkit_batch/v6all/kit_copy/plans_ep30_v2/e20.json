@@ -1,0 +1,106 @@
+{
+ "title": "EP.20 -273℃ 극저온 샹들리에",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "황금빛 샹들리에처럼 생긴 / 기계를 본 적 있으신가요?",
+   "scene": "A clean, dim quantum lab with steel walls in deep navy light. In the upper middle hangs a golden chandelier-shaped quantum machine of stacked round gold-plated discs and thin coiled copper wires, suspended from a sturdy steel frame, its gold tiers glinting warmly like a grand chandelier. Small blue status lights glow on dark equipment racks in the background. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Warm golden glints travel slowly down the tiers of the machine and the blue status lights blink softly, then everything holds still.",
+   "phrases": [
+    "황금빛 샹들리에처럼",
+    "생긴 기계를",
+    "본 적 있으신가요?"
+   ]
+  },
+  {
+   "subtitle": "영하 273도 극저온에서 / 돌아가는 양자컴퓨터입니다.",
+   "scene": "Close view of the lowest tier of the same golden chandelier-shaped quantum machine of stacked round gold-plated discs and thin coiled copper wires. Its gold-plated discs are dusted with fine white frost and lit in icy blue, and at the very bottom sits one small square dark chip, glowing faintly blue. Tiny frost crystals sparkle around it in the deep cold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The fine frost sparkles softly and the small chip at the bottom glows with a faint pulse of icy blue, then everything holds still.",
+   "phrases": [
+    "영하 273도 극저온에서",
+    "돌아가는 양자컴퓨터입니다"
+   ]
+  },
+  {
+   "subtitle": "우주보다 차가운 환경과 / 수백억 원대 장비가 필요하죠.",
+   "scene": "Wide view of the frosty lab. In the upper middle, the golden chandelier-shaped quantum machine of stacked round gold-plated discs and thin coiled copper wires glows icy blue in front of a tall window onto a deep starry night sky. Heavy steel equipment racks with blue status lights stand below it, and four tall stacks of gold coins rest on the steel floor in front. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The stars beyond the window twinkle faintly and the gold coin stacks glint in the cold blue light, then everything holds still.",
+   "phrases": [
+    "우주보다 차가운 환경과",
+    "수백억 원대 장비가",
+    "필요하죠"
+   ]
+  },
+  {
+   "subtitle": "그래서 비싼 장비와 인력 탓에 / 기업 도입이 막막했습니다.",
+   "scene": "A small company office at night. An empty desk with a small desktop computer with a blank softly glowing screen sits in the foreground. In the upper middle, beyond a glass wall, a heavy steel lab door stays shut under a soft coral-red light, and through its small round window the golden chandelier-shaped quantum machine of stacked round gold-plated discs and thin coiled copper wires glows faintly far away. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red light above the steel door pulses slowly while the distant golden machine glimmers faintly, then everything holds still.",
+   "phrases": [
+    "그래서 비싼 장비와",
+    "인력 탓에 기업 도입이",
+    "막막했습니다"
+   ]
+  },
+  {
+   "subtitle": "하지만 이젠 클라우드로 연결해 / 장비를 살 필요가 없습니다.",
+   "scene": "A bright modern office desk in daylight. In the upper middle floats a soft rounded cloud of white light. A thin shimmering thread of light runs down from the cloud into a slim monitor on the desk, whose screen displays a small simple golden chandelier shape on a blank blue background. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The thin thread of light shimmers from the cloud down to the monitor and the small golden shape on the screen glows softly, then everything holds still.",
+   "phrases": [
+    "하지만 이젠",
+    "클라우드로 연결해",
+    "장비를 살 필요가",
+    "없습니다"
+   ]
+  },
+  {
+   "subtitle": "그래도 양자 코딩은 여전히 / 마지막 벽으로 남죠.",
+   "scene": "The same bright office at dusk. In the upper middle, a slim monitor displays a tall wall of tangled, knotted wavy lines glowing soft coral-red, impossible to read. The soft rounded cloud of white light floats dimly above it, and an empty office chair is pushed back from the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red lines on the monitor flicker faintly and the white cloud of light dims a little, then everything holds still.",
+   "phrases": [
+    "그래도 양자 코딩은",
+    "여전히 마지막 벽으로",
+    "남죠"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 웹에서 / 이를 자동 코딩합니다.",
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. Above both floats the soft rounded cloud of white light, linked to the box by a thin thread. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "웹에서 이를",
+    "자동 코딩합니다"
+   ]
+  },
+  {
+   "subtitle": "이어서 클라우드 양자 AI / 모델링까지 알아서 수행하죠.",
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it floats the soft rounded cloud of white light, holding a glowing network of small glass spheres joined by thin threads of light. A thin shimmering thread links the cloud down to the box. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glass spheres inside the cloud glow brighter one after another and the thread to the box shimmers, then everything holds still.",
+   "phrases": [
+    "이어서 클라우드",
+    "양자 AI 모델링까지",
+    "알아서 수행하죠"
+   ]
+  },
+  {
+   "subtitle": "덕분에 장비 없이도 더 정확한 / AI로 플랫폼을 고도화합니다.",
+   "scene": "A sunlit startup office. In the upper middle, a wall monitor displays one smooth curve rising steeply to a bright mint-green peak, with no axes or writing. Below it on the tidy desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a smartphone displaying neat colorful rounded cards. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the cards on the phone shift into a neater order, then everything holds still.",
+   "phrases": [
+    "덕분에 장비 없이도",
+    "더 정확한 AI로",
+    "플랫폼을 고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "샹들리에 없이 양자 AI, / StatUpAI로 누리세요.",
+   "scene": "A dark polished surface in deep navy light. In the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Far behind it, in soft focus, the golden chandelier-shaped quantum machine of stacked round gold-plated discs and thin coiled copper wires glimmers faintly gold, distant and small. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The analysis box glows brighter mint-green while the distant golden machine behind it dims softly, then everything holds still.",
+   "phrases": [
+    "샹들리에 없이 양자 AI,",
+    "StatUpAI로 누리세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

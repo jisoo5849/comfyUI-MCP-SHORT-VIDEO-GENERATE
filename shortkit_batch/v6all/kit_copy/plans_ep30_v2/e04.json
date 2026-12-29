@@ -1,0 +1,106 @@
+{
+ "title": "EP.04 이중 슬릿 실험",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "지켜보기만 해도 결과가 / 바뀌는 실험을 아시나요?",
+   "scene": "A dark optics lab at night. On a dark optics bench in the upper middle stands a plain dark metal plate with two narrow vertical openings, with a small round lamp glowing soft blue in front of it. Behind the plate, a back screen holds a soft striped glow of several bright and dark blue bands. A small brass magnifier rests at the near edge of the bench, waiting. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The striped glow on the back screen pulses softly and the small round lamp shimmers, then everything holds still.",
+   "phrases": [
+    "지켜보기만 해도",
+    "결과가 바뀌는 실험을",
+    "아시나요?"
+   ]
+  },
+  {
+   "subtitle": "물리학계 최대 수수께끼인 / '이중 슬릿 실험'입니다.",
+   "scene": "Closer view of a plain dark metal plate with two narrow vertical openings on a dark optics bench. The soft blue light of the small round lamp glows through the two narrow vertical openings and paints a soft striped glow of several bright and dark blue bands across the back screen behind it, like ripples meeting on a calm lake. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The bright and dark bands on the back screen ripple gently like waves on a lake, then everything holds still.",
+   "phrases": [
+    "물리학계 최대",
+    "수수께끼인",
+    "'이중 슬릿 실험'입니다"
+   ]
+  },
+  {
+   "subtitle": "관찰 조건 하나만 달라도 입자 / 행동이 완전히 바뀝니다.",
+   "scene": "The same dark optics bench in the dark optics lab. A small brass magnifier now rests right beside a plain dark metal plate with two narrow vertical openings. On the back screen glow only two simple bright blue bands, one behind each opening, with plain calm darkness around them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The two bright bands on the back screen glow steadily brighter and the brass magnifier catches a soft glint, then everything holds still.",
+   "phrases": [
+    "관찰 조건 하나만",
+    "달라도 입자 행동이",
+    "완전히 바뀝니다"
+   ]
+  },
+  {
+   "subtitle": "마찬가지로 복합 실험도 작은 / 변수에 결과가 흔들리죠.",
+   "scene": "A modern research lab bench in soft blue light. In the upper middle sits a grey instrument console with three smooth brass dials without markings. Above it, a slim monitor glows with one jagged wavy line in soft coral-red that wobbles unevenly across the dark screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red wavy line on the monitor trembles while the brass dials catch faint glints, then everything holds still.",
+   "phrases": [
+    "마찬가지로 복합 실험도",
+    "작은 변수에",
+    "결과가 흔들리죠"
+   ]
+  },
+  {
+   "subtitle": "하지만 양자 계산은 그 미세한 / 변수 변화까지 읽어 냅니다.",
+   "scene": "The same grey instrument console with three smooth brass dials without markings. On the slim monitor above it, a smooth blue curve now traces the wavy line exactly, and the whole screen glows calm mint-green. A transparent glass sphere with a small golden arrow inside rests on the console beside the dials. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The smooth blue curve settles over the wavy line and the monitor glows brighter mint-green, then everything holds still.",
+   "phrases": [
+    "하지만 양자 계산은",
+    "그 미세한 변수 변화까지",
+    "읽어 냅니다"
+   ]
+  },
+  {
+   "subtitle": "다만 연구자가 양자 / 시뮬레이션을 직접 짜긴 버겁죠.",
+   "scene": "A research lab desk late at night, lit by one small desk lamp. In the upper middle a slim monitor glows soft coral-red with dense tangled abstract wavy shapes that cannot be read. Beside it rests a small model of a plain dark metal plate with two narrow vertical openings, and an empty lab chair is pushed back from the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled shapes on the monitor flicker faintly in coral-red and the desk lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "다만 연구자가",
+    "양자 시뮬레이션을",
+    "직접 짜긴 버겁죠"
+   ]
+  },
+  {
+   "subtitle": "그래서 StatUpAI가 / 이 코딩을 자동화합니다.",
+   "scene": "A bright tidy white lab desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart. In front rests a small brass magnifier. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "그래서 StatUpAI가",
+    "이 코딩을 자동화합니다"
+   ]
+  },
+  {
+   "subtitle": "이어서 민감한 실험에 맞춘 / 양자 AI 모델링까지 수행하죠.",
+   "scene": "A calm white and navy lab. A glowing 3D network of layered spheres floats above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it sits a grey instrument console with three smooth brass dials without markings, and a ring of light is almost full. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows and the ring fills completely with mint-green light, then everything holds still.",
+   "phrases": [
+    "이어서 민감한 실험에",
+    "맞춘 양자 AI",
+    "모델링까지 수행하죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 예측 정확도를 높여 / 복합 실험 연구를 고도화합니다.",
+   "scene": "A bright modern research lab in daylight. In the upper middle a slim monitor glows with two smooth curves, one blue and one gold, lying exactly on top of each other in mint-green light. Below it on the white bench sits a grey instrument console with three smooth brass dials without markings, all calm. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The two curves glow brighter together in mint-green and the brass dials catch a calm glint, then everything holds still.",
+   "phrases": [
+    "그 결과 예측 정확도를",
+    "높여 복합 실험 연구를",
+    "고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "변수 너머의 정답, 이제 / StatUpAI로 관측하세요.",
+   "scene": "The dark optics lab. On a dark optics bench in the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, in front of a plain dark metal plate with two narrow vertical openings. The back screen behind glows with soft mint-green stripes, and a small brass magnifier rests beside the box. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green stripes on the back screen brighten and the analysis box glows softly once, then everything holds still.",
+   "phrases": [
+    "변수 너머의 정답,",
+    "이제 StatUpAI로",
+    "관측하세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "라플라스가 꿈꾼 완벽한 예측",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "모든 걸 다 안다면 / 미래도 맞힐 수 있을까요?",
+      "scene": "Against a deep navy backdrop, a brass-toned clay orrery stands on a round pedestal in the upper middle: a golden clay sun in the center and three small clay planets on thin ring orbits around it, one of the planets blue. The right end of the orbits fades into a soft pale mist. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small planets slowly glide along their ring orbits toward the pale mist on the right, then everything holds still."
+    },
+    {
+      "subtitle": "라플라스는 다 아는 존재라면 / 미래도 훤히 본다고 했죠",
+      "scene": "Against a deep navy backdrop, a brass-toned clay orrery on a round pedestal: a golden clay sun in the center and three small planets on thin ring orbits, one of them blue. The mist is gone. On the ring ahead of the blue planet lies a dotted golden path ending at a translucent glass planet of exactly the same size. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The blue planet slides along the dotted golden path and settles exactly into the place of the translucent glass planet, then everything holds still."
+    },
+    {
+      "subtitle": "하지만 양자에선 위치와 / 운동량을 함께 정확히 못 정해요",
+      "scene": "On a white pedestal in the upper middle, two smooth clay distribution hills stand side by side like bell curves: a light blue hill on the left and a lavender hill on the right, both of medium height and medium width. The background is plain and soft. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The light blue hill on the left gathers narrower and taller while the lavender hill on the right sinks lower and spreads wider, then everything holds still."
+    },
+    {
+      "subtitle": "측정 결과도 양자역학에선 / 확률로만 예측돼요",
+      "scene": "At the top floats a transparent glass qubit sphere with a small golden arrow inside. Below it, on a light grid board, stands a simple clay bar chart of just two short rounded light blue stubs of equal low height, like the start of a probability chart. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two light blue bars grow one after the other, the left one rising taller than the right, then everything holds still."
+    },
+    {
+      "subtitle": "예측은 빗나갈 수 있어 / StatUpAi는 따로 둔 답과 견줘요",
+      "scene": "In the center sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Behind the box stands an upright light grid board showing a mint clay line chart. On the left, a small glass dish holds three golden clay dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three golden dots rise from the glass dish one by one and settle right on the mint line, then everything holds still."
+    },
+    {
+      "subtitle": "빗나간 만큼 설정을 고쳐 / 덜 빗나간 모델을 골라요",
+      "scene": "Behind sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front stand three small white clay neural network sculptures of round nodes joined by short rods. In front of each sculpture stands a coral clay error bar: left tall, middle medium, right shortest. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the right sculpture, behind the shortest coral bar, lights up with a soft mint glow, then everything holds still."
+    },
+    {
+      "subtitle": "고른 모델은 확인 없는 예측보다 / 실제에 가까워요",
+      "scene": "Two small brass clay orbit boards side by side, a blue planet at the same spot on each ring. Left: a gray glass planet sits far behind the blue planet. Right: a mint glass planet sits a short way behind the blue planet, with a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it behind that board. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint glass planet on the right board slides along its ring and stops just short of the blue planet, almost touching it, then everything holds still."
+    },
+    {
+      "subtitle": "항구의 AI 모델도 / 배가 언제 닿을지 더 잘 맞혀요",
+      "scene": "A clay harbor on pale blue water with one short pier and no cranes. A dotted mint path leads to a mint ring marker on the pier; a gray dotted path veers off past it. A plain cargo ship with no containers sits on the mint path. Beside the pier sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The cargo ship glides along the dotted mint path and comes to rest at the mint ring marker on the pier, then everything holds still."
+    }
+  ]
+}

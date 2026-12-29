@@ -1,0 +1,51 @@
+{
+  "title": "자개의 무지갯빛과 간섭",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "나전칠기 자개는 / 물감 없이 왜 무지갯빛일까요?",
+      "scene": "A low wooden stand in the upper middle holds one glossy black lacquer box. Its lid is densely inlaid with tiny mother-of-pearl chrysanthemums wrapped in thin golden vine lines. Beside it rest one abalone shell with a rainbow-colored inner surface and a small, clean, completely empty white paint dish. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mother-of-pearl chrysanthemums on the lid slowly shift between pink, green, and sky blue as they sparkle, then everything holds still."
+    },
+    {
+      "subtitle": "고려 장인은 조개껍데기를 갈아 / 옻칠에 붙였죠",
+      "scene": "A wooden workbench in the upper middle. On the left, a gray clay whetstone holds half a white seashell and a little pile of fine shell powder, with a few thin rainbow mother-of-pearl flakes beside it. In the center lies a black lacquer panel with a half-finished mother-of-pearl chrysanthemum and one empty petal space. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One thin mother-of-pearl flake lifts and settles neatly into the empty petal space on the lacquer panel, then everything holds still."
+    },
+    {
+      "subtitle": "송나라 사신은 그 솜씨가 / 세밀해 귀하다고 적었죠",
+      "scene": "In the upper middle, the finished black lacquer box with its mother-of-pearl chrysanthemum lid sits on a red silk cushion, ringed by soft golden sparkles. On the left, a small wooden sailing ship model with white sails rides on little clay waves, its bow turned toward the lacquer box. On the right lies one plain rolled scroll tied shut with red cord, its outside blank. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden sparkles around the lacquer box slowly grow brighter until the mother-of-pearl chrysanthemums glow, then everything holds still."
+    },
+    {
+      "subtitle": "훗날 현미경으로 본 진주층은 / 얇은 판이 겹겹이었죠",
+      "scene": "On the left stands a small white clay microscope with a tiny mother-of-pearl flake under its lens. On the right floats a large round magnified bubble showing a simple cross-section diagram: thin white plates stacked layer upon layer like neat bricks, with a faint rainbow sheen along their edges. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft rainbow shimmer runs upward along the edges of the stacked white plates inside the bubble, then everything holds still."
+    },
+    {
+      "subtitle": "판마다 되비친 빛이 겹쳐 / 어떤 색만 짙어지는 간섭이죠",
+      "scene": "A simple clay diagram. At the bottom, a large cross-section of mother-of-pearl made of five thin white plates stacked in layers. A slanted white light beam enters and reflects off the plates as three thin rays rising to a pale grid board above, where two large clay wave ribbons, one green and one coral-pink, lie over each other. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. On the grid board, the green wave ribbon swells tall while the coral-pink ribbon flattens out, then everything holds still."
+    },
+    {
+      "subtitle": "많은 양자 알고리즘도 간섭으로 / 정답의 확률을 키워요",
+      "scene": "On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. On the right, a pale grid board holds a bar chart of six pale cream clay bars of nearly equal height. The same green and coral-pink wave ribbons reach from the chip and arch over the bars. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One bar under the wave ribbons turns mint and rises tall while the other bars shrink low, then everything holds still."
+    },
+    {
+      "subtitle": "어긋난 빛이 지워지듯 / 데이터도 덜어 내면 또렷해요",
+      "scene": "On the left, the flattened coral-pink wave ribbon lies limp and pale. On the right, a wooden grid tray holds five rows of pearl-like clay beads: three rows of dull coral-pink beads, the same color as the ribbon, and two rows of glossy mint beads. The background is plain and soft. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three coral-pink rows of beads dim and turn hazy while the two mint rows shine bright and clear, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 진주 흠과 / 이어진 변수만 남겨요",
+      "scene": "On the left, the tray of coral-pink and mint bead rows links by an arrow rail to a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the right, beside one large pearl with a bold coral streak, a pale grid board holds a short gray bar and a clearly taller mint bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Glowing mint beads roll along the rail from the two mint rows into the box, then everything holds still."
+    },
+    {
+      "subtitle": "진주 양식장 AI가 / 흠 난 진주를 더 정확히 가려요",
+      "scene": "A calm pearl farm: a wooden raft on still pale blue water. Close and large on it, a short sloped chute splits into a mint-rimmed tray, already holding one glossy white pearl, and a coral-rimmed tray. One large pearl with a bold coral streak waits at the chute top, and a small clay neural-network sculpture of mint beads joined by thin rods glows above the split. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The streaked pearl rolls down the chute into the coral-rimmed tray, then everything holds still."
+    }
+  ]
+}

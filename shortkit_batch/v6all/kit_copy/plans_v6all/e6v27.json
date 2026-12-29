@@ -1,0 +1,119 @@
+{
+ "title": "EP.27 단백질 접힘과 분자 도킹",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "질병을 일으키는 / 단백질은 복잡한 자물쇠와 같습니다",
+   "phrases": [
+    "질병을 일으키는",
+    "단백질은",
+    "복잡한 자물쇠와",
+    "같습니다"
+   ],
+   "scene": "A dark bio studio in soft navy light. In the upper middle floats a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket, glowing softly. Below it on a dark polished surface rests an antique brass padlock with an ornate keyhole, catching warm gold light and echoing the shape of the pocket above. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The protein ribbon glows softly brighter and a warm glint slides across the brass padlock, then everything holds still.",
+   "visual_hint": "어두운 바이오 3D 스튜디오 공간, 복잡하게 접힌 리본 모양의 입체 단백질 구조가 정교한 홈이 파인 반투명 금속 자물쇠로 변하는 비유 컷."
+  },
+  {
+   "subtitle": "신약 개발은 / 이 자물쇠에 맞는 열쇠를 찾는 일이죠",
+   "phrases": [
+    "신약 개발은",
+    "이 자물쇠에 맞는 열쇠를",
+    "찾는 일이죠"
+   ],
+   "scene": "A dark bio studio in soft navy light. In the upper middle floats a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket. In front of it on the dark polished surface lie three small golden key-shaped molecule models of glossy spheres, each a different shape; only the middle one matches the pocket and glows warmer. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The middle golden key-shaped molecule glows brighter while the other two stay dim, then everything holds still.",
+   "visual_hint": "단백질 자물쇠 주위로 서로 다른 모양을 한 수십 개의 빛나는 작은 분자 열쇠들이 천천히 맴돌며 홈에 맞는 짝을 찾는 장면."
+  },
+  {
+   "subtitle": "단백질과 약물을 / 미리 맞춰 보는 게 '분자 도킹'입니다",
+   "phrases": [
+    "단백질과 약물을",
+    "미리 맞춰 보는 게",
+    "'분자 도킹'입니다"
+   ],
+   "scene": "Macro close view in the dark bio studio. A small golden key-shaped molecule model of glossy spheres sits snugly inside the pocket of a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket, fitting perfectly, with a soft blue and gold glow where they meet. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue and gold glow where the key-shaped molecule meets the pocket pulses softly, then everything holds still.",
+   "visual_hint": "접힌 단백질의 깊은 입체 홈 속으로 작은 약물 분자 하나가 정밀하게 다가가 각도를 맞추며 맞물리는 고해상도 3D 클로즈업."
+  },
+  {
+   "subtitle": "그런데 단백질이 / 복잡해서 기존 계산으로는 오차가 크죠",
+   "phrases": [
+    "그런데 단백질이",
+    "복잡해서",
+    "기존 계산으로는",
+    "오차가 크죠"
+   ],
+   "scene": "A plain grey desk under dull grey light. In the upper middle stands a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket, and a small golden key-shaped molecule model of glossy spheres sits crooked at the rim of its pocket, not fitting, with a soft coral-red glow where they touch. Beside them sits a small desktop computer whose blank screen glows plain grey. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow at the crooked contact flickers and the grey screen dims slightly, then everything holds still.",
+   "visual_hint": "기존 근사 계산 화면에서 약물 분자가 자물쇠 홈과 미세하게 어긋난 채 결합 점수가 흔들리며 붉은 오차 경고가 표시되는 모습."
+  },
+  {
+   "subtitle": "반면 양자컴퓨팅은 / 전자 결합까지 정밀하게 계산합니다",
+   "phrases": [
+    "반면 양자컴퓨팅은",
+    "전자 결합까지",
+    "정밀하게 계산합니다"
+   ],
+   "scene": "Macro shot in a deep navy space. A small golden key-shaped molecule model of glossy spheres rests fully seated in the pocket of a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket. Fine soft threads of blue light and a faint cloud of glow link every contact point, all glowing calm mint-green. A transparent glass sphere with a small golden arrow inside floats beside them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The fine threads of blue light shimmer and the mint-green glow brightens gently, then everything holds still.",
+   "visual_hint": "결합 부위를 초근접 확대한 화면, 분자 사이의 섬세한 빛의 인력선과 전자 구름 밀도가 투명한 3D 그래픽으로 정교하게 측정되는 장면."
+  },
+  {
+   "subtitle": "하지만 바이오 연구자가 / 양자 코딩까지 익히긴 어렵죠",
+   "phrases": [
+    "하지만 바이오 연구자가",
+    "양자 코딩까지",
+    "익히긴 어렵죠"
+   ],
+   "scene": "A bio lab desk late at night, lit by one small desk lamp. In the upper middle a slim monitor glows soft coral-red with dense tangled abstract wavy shapes that cannot be read. In front of it stand a white microscope and a small copy of a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket, and an empty lab chair is pushed back from the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled shapes on the monitor flicker faintly in coral-red and the desk lamp light dims a little, then everything holds still.",
+   "visual_hint": "바이오 랩 책상 위 3D 단백질 뷰어 모니터 옆에 낯선 프로그래밍 창이 열려 부담을 느끼며 고개를 젓는 연구원의 모습."
+  },
+  {
+   "subtitle": "그래서 StatUpAI가 / 결합 계산 코딩을 자동화합니다",
+   "phrases": [
+    "그래서 StatUpAI가",
+    "결합 계산 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright tidy white lab desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart. In front rests a small golden key-shaped molecule model of glossy spheres. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 StatUpAI 바이오 화면에서 질병 단백질과 후보 약물 파일을 선택하자, 자동 코딩 창이 분자 결합 계산 코드를 즉시 생성하는 UI 컷."
+  },
+  {
+   "subtitle": "정밀한 분자 도킹 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "정밀한 분자 도킹",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "A calm white and navy lab. Above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it floats a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket, with a small golden key-shaped molecule model of glossy spheres seated in its pocket, both glowing soft mint-green. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The protein model turns very slowly and its mint-green glow brightens together with the analysis box, then everything holds still.",
+   "visual_hint": "수많은 후보 열쇠 중 단 하나의 최적 분자가 자물쇠 홈에 딸깍 완벽히 맞물리며 결합 예측 모델이 높은 신뢰도로 완료되는 장면."
+  },
+  {
+   "subtitle": "그 결과 / 결합 예측 정확도를 높여 신약 연구를 앞당깁니다",
+   "phrases": [
+    "그 결과",
+    "결합 예측 정확도를 높여",
+    "신약 연구를 앞당깁니다"
+   ],
+   "scene": "A bright modern bio lab in daylight. On a white bench in the upper middle stands a twisted translucent blue ribbon model of a protein with a deep keyhole-shaped pocket, with a small golden key-shaped molecule model of glossy spheres seated in its pocket, glowing mint-green. Behind it a slim monitor glows with one smooth curve rising to a bright peak. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The seated molecule glows brighter mint-green and the peak of the curve on the monitor shines, then everything holds still.",
+   "visual_hint": "코딩 부담에서 벗어난 바이오 연구자가 정밀 결합 3D 결과 화면을 확대해 살피며 차분하고 자신감 있게 신약 설계에 몰입하는 모습."
+  },
+  {
+   "subtitle": "질병의 자물쇠를 / 여는 열쇠, StatUpAI로 찾으세요",
+   "phrases": [
+    "질병의 자물쇠를",
+    "여는 열쇠,",
+    "StatUpAI로 찾으세요"
+   ],
+   "scene": "A dark bio studio in soft navy light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it rests an antique brass padlock, with a small golden key-shaped molecule model of glossy spheres resting in its keyhole, both glowing warm gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden key-shaped molecule in the keyhole glows brighter and the analysis box glows mint-green once, then everything holds still.",
+   "visual_hint": "완벽하게 맞물린 황금빛 분자 열쇠가 밝은 빛을 뿜으며 화면 중앙의 StatUpAI 로고로 깔끔히 마무리되는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP27.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e27.json"
+}

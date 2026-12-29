@@ -1,0 +1,46 @@
+{
+  "title": "정확한 양자 모델, 근거까지 보여 준다",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "양자 모델이 잘 맞혀도 / 이유를 모르면 믿기 어렵죠",
+      "scene": "On the left, a small clay greenhouse with green tomato vines inside. In the center, a round opaque black clay dome on a low base, with a faint mint-green glow leaking from under its rim. On the right, a bright clay grid board chart with scattered white clay dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A raised mint-green clay line draws itself across the grid board from left to right, passing among the white dots, then everything holds still."
+    },
+    {
+      "subtitle": "여러 요인이 함께 낸 예측 / 각자 몫은 얼마일까요?",
+      "scene": "On one tabletop, at the same level: on the left, a low wooden stand holds a finished tower of three stacked clay blocks: a sky-blue block at the bottom, a yellow block in the middle, and a brown block on top. Right beside it, a bright clay grid board bar chart with one short mint-green clay stub at its base. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the mint-green bar grows upward until it is exactly as tall as the block tower, then everything holds still."
+    },
+    {
+      "subtitle": "요인 순서를 다 바꿔 보며 / 보탠 몫을 평균 내요",
+      "scene": "On the left, a wooden grid tray table with three wide rows of large clay tiles. Top row: sky-blue, yellow, brown; middle row: yellow, brown, sky-blue; bottom row: brown, sky-blue, yellow. One clay arrow leads from the tray to a round clay pie chart on the right, whose three slices in sky-blue, yellow, and brown sit slightly pulled apart. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three pie chart slices slide inward and join into one complete circle, then everything holds still."
+    },
+    {
+      "subtitle": "양자 회로에도 이 셈법을 써서 / 부품별 몫을 재요",
+      "scene": "On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. Across its top surface, a short clay rail links three small blocks in gold, purple, and navy blue, with a transparent glass qubit sphere with a small golden arrow inside resting on the rail. On the right, a bar chart board with three short stubs in the same gold, purple, and navy blue. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gold, purple, and navy blue bars grow upward one by one from left to right, each to a clearly different height, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 양자 모델에서 / 요인별 몫을 짚어요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a blue water drop, a smooth, plain, featureless yellow clay sun disc, a plain unprinted brown soil sack, and a lumpy coral blob, joined to the box by one bundled clay rail. On the right, four short sky-blue, yellow, brown, and coral bar stubs. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The four bars grow upward one by one, and the lumpy coral bar rises tallest of all, then everything holds still."
+    },
+    {
+      "subtitle": "엉뚱한 요인 몫이 크면 / 걸러 내고 새 데이터로 확인해요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a lumpy coral clay blob is linked to the box by a short rail. On the right, an upright grid board bar chart with sky-blue, yellow, and brown bars and one tall, lumpy coral bar above the rest. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the tall lumpy coral bar slowly shrinks down into a short flat stub, while the other bars stay as they are, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 새 데이터 예측도 / 과녁 가운데로 더 모여요",
+      "scene": "In the back center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front, two clay targets. Left: gray rim, a tall coral peg beside it, pale yellow beads scattered on the outer rings. Right: mint-green outer ring, a flat coral stub beside it, beads gathered in the center, one bead on the rim. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The pale yellow bead on the rim of the right target rolls inward and settles in the center with the others, then everything holds still."
+    },
+    {
+      "subtitle": "솔루션에 넣을 AI 모델이 / 더 정확하고 근거도 보여요",
+      "scene": "In the back, a small clay greenhouse. In front, a clear glass harvest crate with a bright mint-green band, filled with red clay tomatoes a little below the band, one more tomato resting on the rim. On the left, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, with three tiny sky-blue, yellow, and brown bars before it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The rim tomato rolls down onto the top of the pile and comes to rest just below the mint-green band, then everything holds still."
+    }
+  ]
+}

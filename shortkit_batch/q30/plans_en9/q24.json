@@ -1,0 +1,51 @@
+{
+  "title": "고객 무리를 가르는 양자 모델",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "흩어진 고객을 두 무리로, / 어디서 나눌까요?",
+      "scene": "On a bare, bright shop floor seen from a high three-quarter angle, six plain smooth white clay shopping baskets are loosely scattered: three in the upper half and three in the lower half. A thin wooden divider plank floats slanted just above the empty gap between the upper and lower groups. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The thin wooden divider plank tilts slowly left and right above the gap between the two groups, then everything holds still."
+    },
+    {
+      "subtitle": "가게는 고객 무리마다 / 다른 상품을 권하고 싶었죠",
+      "scene": "A plain smooth wooden shelf with bare rounded edges and two empty levels stands in the upper middle. On the tabletop in front, yellow and purple gift boxes are piled together, all mixed up, and six plain smooth white clay baskets are scattered around them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The six white baskets wobble gently in place, then everything holds still."
+    },
+    {
+      "subtitle": "고객은 점, 취향이 다를수록 / 굵은 선으로 이었죠",
+      "scene": "A clay scatter plot on a bright cream grid board lying flat on a tabletop, seen from a high three-quarter angle: six round white clay dots, three in the upper half and three in the lower half. Thin cream-white clay threads join the nearby dots inside each group. Three thick navy-blue threads already join each upper dot to the far lower dot facing it, lying slack and dim. A small white clay basket sits in a corner. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three thick navy-blue threads pull taut and darken one by one, then everything holds still."
+    },
+    {
+      "subtitle": "굵은 선을 많이 끊어야 / 다른 고객끼리 잘 갈라지죠",
+      "scene": "The same cream grid board lying flat with six white clay dots. Three thick navy-blue clay threads each join an upper dot to the far lower dot facing it, and thin cream-white threads join nearby dots inside each group. A thin upright wooden plank, standing on its edge, hovers just above the gap between the two groups. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The upright wooden plank lowers straight down into the gap, cutting through the three thick navy threads, then everything holds still."
+    },
+    {
+      "subtitle": "점이 늘수록 가짓수가 불어나 / 이름난 난제가 되죠",
+      "scene": "A clay branching flow diagram on a tabletop: on the left, a small grid board crowded with many white clay dots. From it, a wooden rail splits into two branches, then four, then eight, fanning out to the right like an open folding fan. Each branch tip is smooth and empty, and the background is clean and pastel. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow runs from the crowded board along the rail, splitting at every fork until all eight branch tips light up, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘은 좋은 나눔이 / 답으로 나올 확률을 키워요",
+      "scene": "At the top, a row of six transparent glass qubit spheres, each with a small golden arrow inside. Below, a clay bar chart: several coral-red bars and two mint-green bars all at the same medium height, each mint bar topped by a large ball half yellow, half purple. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two mint-green bars rise equally tall while the coral-red bars shrink low, then everything holds still."
+    },
+    {
+      "subtitle": "양자와 보통 계산이 번갈아 / 고객 데이터 경계를 다듬죠",
+      "scene": "Left: a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. Right: a small sand-beige clay computer with a blank front, joined to the chip by a short rail. In front lies a cream grid board with yellow dots above, purple dots below, and a slanted wooden plank. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The slanted plank tips level step by step into the gap between the dots, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 이 방식으로 / 고객 무리를 또렷이 갈라요",
+      "scene": "A clay comparison chart: two cream grid boards lying flat side by side. Left: a gray plank slants across, yellow and purple dots mixed on both sides. Right: yellow dots above, purple below, a mint-green plank over the gap, and beside it a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. On the right board the mint-green plank lowers straight into the gap between the yellow and purple dots, then everything holds still."
+    },
+    {
+      "subtitle": "무리마다 권할 상품을 / 추천 AI가 더 정확히 짝지어요",
+      "scene": "A plain smooth wooden shelf with bare rounded edges: the upper level holds only yellow gift boxes, the lower level only purple gift boxes. In front, three plain smooth yellow clay baskets wait below the yellow level and three purple ones below the purple level, with one purple gift box on the tabletop. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The purple gift box on the tabletop slides into the nearest purple basket, then everything holds still."
+    }
+  ]
+}

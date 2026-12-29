@@ -1,0 +1,51 @@
+{
+  "title": "관상감이 지켜본 손님 별",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "사백여 년 전 나타난 / 낯선 별은 무엇이었을까요?",
+      "scene": "A pastel navy night sky with one unusually bright yellow-red new star glowing in the upper middle. Below it, a small square stone observation platform stands on a low stone base, and the surroundings stay dark and simple. No other star stands out. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The yellow-red new star twinkles and slowly grows brighter, then everything holds still."
+    },
+    {
+      "subtitle": "조선 관상감은 이 손님 별을 / 반년 동안 적었어요",
+      "scene": "Under the same yellow-red star in a pastel navy night sky stands the small square stone observation platform. On top of it sits a small dark lacquered wooden tray holding a long neat row of golden clay beads, side by side from one end to the other. The surroundings stay dark and simple. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Starlight brightens the golden beads one by one along the row from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "목성보다 작은 황적색 별의 / 밝기 변화를 남겼죠",
+      "scene": "Against a pastel navy background, a large pale white Jupiter ball with soft cream bands sits on the left, and a smaller yellow-red star glows on the right. Below them, the dark lacquered tray holds five golden clay beads in a neat row, each one smaller than the last. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The yellow-red star on the right slowly dims and shrinks, then everything holds still."
+    },
+    {
+      "subtitle": "훗날 학자들이 유럽 기록과 모아 / 밝기 곡선을 다시 그렸죠",
+      "scene": "On the left, the dark lacquered tray of golden clay beads; on the right, a matching tray of sky-blue clay beads. In the middle, an upright cream clay grid board shows a dot chart where golden dots and sky-blue dots together form a curve that rises steeply and then slowly falls. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Golden light flows from the left tray and sky-blue light from the right tray into the dots of matching color, then everything holds still."
+    },
+    {
+      "subtitle": "곡선은 백색왜성이 터진 / 초신성 모양과 닮았어요",
+      "scene": "Two cream clay grid boards stand side by side. The left board shows the curve of golden and sky blue dots; the right board shows a smooth white curve of the same rise-and-fall shape, with a tiny white star ball wrapped in a shell of pink and orange cotton clouds above it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along both curves together from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "그 별은 양자 규칙으로 버티다 / 결국 터졌다고 봐요",
+      "scene": "A before-and-after diagram on a pastel navy background. On the left, a white star ball cut in half shows a honeycomb of cells that each hold exactly one lavender bead, with a heavy white clay lump pressing on top. A short arrow-shaped clay rail leads right to an expanding shell of pink and orange cotton clouds. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the rail from the star ball to the cloud shell, then everything holds still."
+    },
+    {
+      "subtitle": "데이터도 관상감 기록처럼 / 빈 날이 생기곤 해요",
+      "scene": "On the left, the dark lacquered tray of golden clay beads, with one stretch in the middle of the row left empty. On the right, an upright cream clay grid board shows golden dots following a rise-and-fall curve, but one stretch in the middle is broken, leaving only a few small empty round sockets where dots are missing. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A glow travels along the dots from left to right and passes over the empty sockets, which stay dark, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 띄엄띄엄한 / 기록의 빈칸을 메워요",
+      "scene": "In the back sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front, the same upright cream grid board shows the golden dot curve, and small mint dots hover just in front of the empty sockets in its middle. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering mint dots settle into the empty sockets one by one and the curve becomes whole, then everything holds still."
+    },
+    {
+      "subtitle": "SCI급 논문의 곡선을 / 양자·고전 AI가 더 정확히 그어요",
+      "scene": "In the back, a small white observatory dome with its slit open sits under the yellow-red star. In front, a grid board shows golden dots, a straight gray line that misses them, and a mint curve passing through them, beside a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the mint curve from left to right over the golden dots, then everything holds still."
+    }
+  ]
+}

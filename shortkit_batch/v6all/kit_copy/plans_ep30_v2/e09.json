@@ -1,0 +1,107 @@
+{
+ "title": "EP.09 미로 찾기 vs 분신술",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "거대한 미로에서 가장 빨리 / 탈출하는 법은 무엇일까요?",
+   "scene": "Seen from high above, a large tabletop maze of clear glass walls glowing soft blue on a dark navy floor, its winding corridors branching in every direction. At the entrance near the bottom rests a single small glowing gold glass marble, alone. Far away in the upper middle, the exit glows with a bright warm golden light. The room around it fades into deep navy darkness. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue glass walls shimmer softly and the golden glow at the exit pulses gently, then everything holds still.",
+   "phrases": [
+    "거대한 미로에서",
+    "가장 빨리 탈출하는 법은",
+    "무엇일까요?"
+   ]
+  },
+  {
+   "subtitle": "분신술을 써서 모든 갈림길을 / 한꺼번에 달리는 겁니다.",
+   "scene": "Seen from above, the same large tabletop maze of clear glass walls glowing soft blue on a dark navy floor. Six identical copies of the small glowing gold glass marble rest at the same moment in six different branching corridors, one at every fork, each with a short streak of golden light behind it, all heading toward the bright golden exit in the upper middle. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The short golden streaks behind all six marbles glow brighter together in one soft pulse, then everything holds still.",
+   "phrases": [
+    "분신술을 써서",
+    "모든 갈림길을",
+    "한꺼번에 달리는 겁니다"
+   ]
+  },
+  {
+   "subtitle": "기존 컴퓨터는 한 길씩 가다 / 막히면 다시 돌아오지만,",
+   "scene": "Close view inside the same large tabletop maze of clear glass walls glowing soft blue on a dark navy floor, now in plain grey light. A single small grey steel marble rests against a dead-end wall in the upper middle, and a faint grey trail loops behind it, back along the same corridor it came from. All the other corridors stay dark. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The faint grey trail behind the marble flickers dimly while the dead-end wall glows a dull grey, then everything holds still.",
+   "phrases": [
+    "기존 컴퓨터는",
+    "한 길씩 가다 막히면",
+    "다시 돌아오지만,"
+   ]
+  },
+  {
+   "subtitle": "양자컴퓨터는 분신처럼 / 모든 경로를 동시에 찾죠.",
+   "scene": "Seen from above, the same large tabletop maze of clear glass walls glowing soft blue on a dark navy floor. A wave of bright blue light fills every corridor at once, flowing through all the branches together and reaching the bright golden exit in the upper middle. At the entrance rests a transparent glass sphere with a small golden arrow inside, glowing gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue light in every corridor brightens together and the golden exit glows warmer, then everything holds still.",
+   "phrases": [
+    "양자컴퓨터는",
+    "분신처럼 모든 경로를",
+    "동시에 찾죠"
+   ]
+  },
+  {
+   "subtitle": "추천 AI도 매일 수백만 / 선택지라는 미로를 헤맵니다.",
+   "scene": "A cozy cafe table by a window at dusk. In the upper middle, a smartphone stands upright on a small stand, displaying six colorful rounded blank cards. Around it rise the clear glass walls of a small tabletop maze glowing soft blue, its corridors branching away in every direction toward blurred city lights. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The six colored cards on the phone brighten softly in turn and the maze walls shimmer blue, then everything holds still.",
+   "phrases": [
+    "추천 AI도 매일 수백만",
+    "선택지라는 미로를",
+    "헤맵니다"
+   ]
+  },
+  {
+   "subtitle": "그래서 양자 탐색이 유리하지만 / 직접 짜긴 막막하죠.",
+   "scene": "A dim office late at night, lit by one desk lamp. An empty office chair is pushed back from the desk. In the upper middle, a slim monitor displays a tangled knot of maze-like lines glowing soft coral-red, impossible to follow. A small clear glass maze model and scattered blank paper rest on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red lines on the monitor flicker faintly and the lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "그래서 양자 탐색이",
+    "유리하지만",
+    "직접 짜긴 막막하죠"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 양자 / 탐색 코딩을 자동화합니다.",
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. In front rests a small clear glass maze model with one golden path glowing through it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "양자 탐색 코딩을",
+    "자동화합니다"
+   ]
+  },
+  {
+   "subtitle": "이어서 고객 취향을 찾는 / 양자 AI 모델링까지 해 주죠.",
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it float six colorful rounded blank cards in three neat pairs, each pair joined by a thin glowing thread of mint-green light. To the right sits a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The thin threads between the card pairs brighten one after another and the analysis box glows softly, then everything holds still.",
+   "phrases": [
+    "이어서 고객 취향을",
+    "찾는 양자 AI",
+    "모델링까지 해 주죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 매칭 정확도를 높여 / 추천 플랫폼을 고도화합니다.",
+   "scene": "A sunlit startup office. In the upper middle, a wall monitor displays one smooth curve rising steeply to a bright mint-green peak, with no axes or writing. Below it on the desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a smartphone displaying three rounded mint-green cards. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the mint-green cards on the phone pulse softly, then everything holds still.",
+   "phrases": [
+    "그 결과 매칭 정확도를",
+    "높여 추천 플랫폼을",
+    "고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "데이터 미로의 지름길, / 이제 StatUpAI로 찾으세요.",
+   "scene": "Seen from above, the same large tabletop maze of clear glass walls glowing soft blue on a dark navy floor. One single bright golden path runs cleanly through it from the entrance to the exit. At the exit in the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden path brightens from the entrance toward the exit and the analysis box glows brighter mint-green, then everything holds still.",
+   "phrases": [
+    "데이터 미로의 지름길,",
+    "이제 StatUpAI로",
+    "찾으세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

@@ -1,0 +1,51 @@
+{
+  "title": "함께 치솟는 극단, 얽힘으로 담다",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "큰비에 해일까지 겹친 홍수 / 얼마나 드물까요?",
+      "scene": "A small clay estuary diorama on a tabletop in the upper middle: a dark gray clay rain cloud pours heavy clay raindrops onto a winding river that meets the sea beside a low stone seawall on the right. The blue sea water has already risen halfway up the seawall. Pale gray-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Rain keeps falling as the river and the sea rise side by side toward the top of the seawall, then everything holds still."
+    },
+    {
+      "subtitle": "비와 바다를 따로 셈하면 / 겹칠 확률이 낮아 보여요",
+      "scene": "Clay dots scattered on a bright pale grid board. A large sky-blue raindrop piece sits at the top end of the left edge, and a large teal wave piece sits at the right end of the bottom edge. Gray clay dots gather only in one round cluster in the middle, and the upper right corner of the board is completely empty. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gray dot cluster in the middle pulses softly while the upper right corner stays empty, then everything holds still."
+    },
+    {
+      "subtitle": "실은 폭풍이 큰비와 / 해일을 함께 몰고 오곤 해요",
+      "scene": "A large swirling gray clay storm cloud hangs over a small clay sea on a tabletop. From its left side it pours heavy clay rain, and on its right side it pushes a tall teal clay wave toward the low stone seawall on the right. Pale gray-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The heavy rain and the tall teal wave sweep side by side toward the seawall, then everything holds still."
+    },
+    {
+      "subtitle": "미국 해안 기록을 보니 / 겹친 홍수가 더 잦았죠",
+      "scene": "A bright grid board stands on sandy clay ground beside the low stone seawall. Slate-blue clay dots scattered on it form a slanted band rising from the lower left to the upper right, and a cluster of slightly larger deep amber dots sits in the upper right corner. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The deep amber dots in the upper right corner glow brighter one after another, then everything holds still."
+    },
+    {
+      "subtitle": "스클라는 짝을 잇는 함수에 / 코퓰라란 이름을 붙였죠",
+      "scene": "A bright pale grid board. Along its left edge runs a soft sky-blue clay hill curve, and along its bottom edge runs a soft teal clay hill curve. From each curve, one thin golden clay thread stretches inward and ends in an open golden hook near the middle of the board, the two hooks not yet touching. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two golden hooks slide together and catch each other in the middle of the board, then everything holds still."
+    },
+    {
+      "subtitle": "얽힌 큐비트는 따로 재면 들쭉날쭉 / 함께 재야 짝이 맞아요",
+      "scene": "A glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it holds two transparent glass qubit spheres with small golden arrows inside, joined by one golden ring. In front lie two wooden strips set far apart; each has four large compartments holding one large bead each in the same order: white, navy, navy, white. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two wooden strips slide together side by side so the matching colors line up, then everything holds still."
+    },
+    {
+      "subtitle": "코퓰라를 얽힌 회로로 옮겨 / 데이터 짝을 배운 연구도 있죠",
+      "scene": "In the center, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it holds two transparent glass qubit spheres with small golden arrows inside, joined by a golden ring. On its left, a small grid board holds a slanted band of slate-blue dots with amber dots in the top right corner. On its right, a grid board shows faint pale dot outlines in the same band. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The faint dot outlines on the right board fill in with slate-blue one by one until the band matches the left board, then everything holds still."
+    },
+    {
+      "subtitle": "비와 해일을 묶어서 / StatUpAi가 양자 회로로 셈해요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On a rail at the left, a raindrop piece and a wave piece are tied together with a golden cord. Behind, a grid board shows the slanted band of slate-blue dots, a mint-green outline wrapping only its lower half. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green outline stretches along the band and wraps around the deep amber dots in the upper right corner, then everything holds still."
+    },
+    {
+      "subtitle": "실제에 가까운 겹칠 확률로 / SCI급 홍수 연구를 도와요",
+      "scene": "On a plain wooden bench sits a long glass flume with a tiny seawall inside. In front, three clay columns stand on a grid board: a stack of deep amber dots, a short gray bar, and a mint-green bar just below the amber top. Beside them sits a small rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow rises up the mint-green bar and stops just below the top of the amber stack, then everything holds still."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "title": "이상 거래를 정확히 잡아내는 양자 AI",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "수많은 정상 거래 속에 숨은 / 이상 거래, 어떻게 찾을까요?",
+      "scene": "가지런히 쌓인 하얀 점토 타일 더미 사이에 살짝 붉은 타일 하나가 끼어 있는 장면",
+      "motion": "타일 더미 사이 붉은 타일이 희미하게 깜빡인다, 카메라는 고정"
+    },
+    {
+      "subtitle": "정상 거래와 꼭 닮아서 / 기존 모델은 놓치기 쉬워요.",
+      "scene": "똑같아 보이는 은빛 열쇠 여러 개가 나란히 놓여 있고 그중 하나만 톱니가 살짝 다른 장면",
+      "motion": "열쇠들이 차례로 살짝 반짝인다"
+    },
+    {
+      "subtitle": "양자 커널은 거래를 큐비트에 담아 / 서로 닮은 정도를 재요.",
+      "scene": "작은 놋쇠 소리굽쇠 두 개가 나무 받침에 나란히 꽂혀 같은 빛 물결을 내는 장면",
+      "motion": "두 소리굽쇠가 미세하게 떨리며 빛 물결이 퍼진다"
+    },
+    {
+      "subtitle": "미묘하게 다른 패턴도 / 더 섬세하게 구분해 낼 수 있어요.",
+      "scene": "작은 유리 프리즘을 지난 하얀 빛이 여러 색 줄기로 섬세하게 나뉘는 장면",
+      "motion": "프리즘을 지난 빛줄기가 천천히 여러 색으로 갈라진다"
+    },
+    {
+      "subtitle": "고전 AI와 함께 이상 거래의 경계를 / 더 정확히 그을 수 있어요.",
+      "scene": "흰 조약돌 무리와 붉은 조약돌 무리 사이에 작은 나무 말뚝들이 구불구불 한 줄로 박혀 경계를 이룬 장면",
+      "motion": "말뚝 줄을 따라 은은한 빛이 천천히 번진다, 카메라는 고정"
+    },
+    {
+      "subtitle": "괜한 의심도, 놓치는 사기도 / 함께 줄일 수 있어요.",
+      "scene": "나무 틀에 걸린 촘촘한 금빛 그물에 붉은 구슬 하나만 걸려 있고 흰 구슬들은 아래로 빠져나간 장면",
+      "motion": "금빛 그물이 살짝 출렁이며 붉은 구슬을 붙잡는다"
+    },
+    {
+      "subtitle": "이상 거래 잡는 AI 모델이 / StatUpAi로 더 정확해져요.",
+      "scene": "작은 나무 받침 위에 무늬 없는 매끈한 은빛 방패 하나가 따뜻한 금빛으로 은은하게 빛나는 장면",
+      "motion": "방패가 천천히 금빛으로 밝아진다, 카메라는 고정"
+    }
+  ]
+}

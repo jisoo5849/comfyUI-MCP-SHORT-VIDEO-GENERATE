@@ -1,0 +1,41 @@
+{
+  "title": "오리일까 토끼일까",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "오리도 토끼도 되는 그림, / 둘을 함께 볼 수 있을까요?",
+      "scene": "A plain white clay wall in the upper middle holds one flat cream clay low-relief outline: an oval with one small round dot near its right side and two long flat lobes extending to the left, a flat outline only, not a sculpted animal. On a low shelf below sit a small blue clay puddle on the left and a small orange clay carrot on the right; a small lamp stands at each end of the shelf, only the left one lit. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The left lamp's glow flickers gently across the blue puddle, then everything holds still."
+    },
+    {
+      "subtitle": "부리로 보면 오리, 귀로 보면 토끼 / 한 번에 하나만 보여요",
+      "scene": "The same white clay wall with the same flat cream low-relief outline: an oval with a small round dot near its right side and two long flat lobes extending left, a flat outline only. On the shelf below, the small blue clay puddle on the left and the small orange clay carrot on the right. A small lamp stands at each end of the shelf: the left lamp is lit and shines on the puddle, the right lamp is dark. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The left lamp turns off as the right lamp turns on and lights the carrot, while the relief's outline stays exactly the same, then everything holds still."
+    },
+    {
+      "subtitle": "양자 측정도 무엇을 재느냐에 따라 / 드러나는 성질이 달라요",
+      "scene": "A small wooden pedestal in the upper middle holds a transparent glass qubit sphere with a small golden arrow inside, pointing straight up. A small lit lamp on a thin curved arm hangs above the sphere, and a matching pair of small dark lamps on short stands sits level with the sphere, one on its left and one on its right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The top lamp dims as the left and right lamps light up, and the golden arrow briefly flickers between left and right before settling flat pointing right, then everything holds still."
+    },
+    {
+      "subtitle": "데이터도 이처럼 합쳐 볼 때와 / 나눠 볼 때 결론이 뒤집히기도 해요",
+      "scene": "An upright light clay grid board in the upper middle, split by a center divider, shows a bar chart. Left of the divider: before a mixed pile of tiny and big faintly glowing marbles, a medium-height yellow and purple bar pair, the purple bar clearly taller. Right of the divider: before a pile of tiny marbles a tall pair, and before a pile of big marbles a short pair, the yellow bar clearly taller in each. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels from the mixed marble pile on the left across the divider to the two marble piles on the right, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 양자 알고리즘으로 / 결과를 가를 변수를 골라요",
+      "scene": "In the upper middle, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it lies a wooden grid tray with three rows: the top and bottom rows hold plain pale beige tiles, and the middle row holds tiny and big marbles. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A lamp-like beam shines from the glass sphere on the lid down onto the tray, and only the marble row glows mint, then everything holds still."
+    },
+    {
+      "subtitle": "그 변수로도 나눈 결과를 / 합친 결론과 나란히 견줘요",
+      "scene": "An upright light clay grid board in the upper middle, split by a center divider: the gray-tinted left half holds one yellow and purple bar pair, purple taller; the right half holds two pairs, yellow taller in each. Below the divider sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Soft mint light rises from the analysis box and spreads evenly across both halves of the board, then everything holds still."
+    },
+    {
+      "subtitle": "합친 숫자만 보지 않고 다진 결론, / SCI급 논문에 담아요",
+      "scene": "A large wooden easel board centered on a clay lab table shows two bar charts side by side, a gray-tinted purple-taller pair and two yellow-taller pairs, and a golden laurel badge top-right. Left, small: a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Right, small: a cream duck-rabbit relief plaque. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The large golden laurel badge on the easel board glows softly, then everything holds still."
+    }
+  ]
+}

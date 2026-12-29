@@ -1,0 +1,34 @@
+{
+  "id": "q22",
+  "title": "드문 이상 거래를 가려내는 양자 커널",
+  "value": "industry",
+  "cuts": [
+    {"beat": 1, "role": "던지는 주제", "subtitle": "수많은 거래 속 이상 거래, / 어떻게 가려낼까요?"},
+    {"beat": 2, "role": "스토리", "subtitle": "카드 결제는 끝없이 쌓이고 / 사기는 아주 드물죠"},
+    {"beat": 3, "role": "스토리", "subtitle": "사기 본보기가 너무 적어 / AI가 배우기 어려웠죠"},
+    {"beat": 4, "role": "스토리", "subtitle": "그래서 거꾸로 생각했죠 / 정상 거래만 익히자고요"},
+    {"beat": 5, "role": "스토리", "subtitle": "이 생각을 양자로 풀어 / 정상 거래를 양자 상태에 담죠"},
+    {"beat": 6, "role": "스토리", "subtitle": "상태끼리 겹치는 정도로 / 정상 범위에 울타리 쳐요"},
+    {"beat": 7, "role": "스토리", "subtitle": "울타리를 벗어난 새 거래가 / 드문 이상 거래로 드러나요"},
+    {"beat": 8, "role": "장점", "subtitle": "양자 울타리를 친 StatUpAi가 / 이상 거래를 짚어 내요"},
+    {"beat": 9, "role": "장점", "subtitle": "결제 보안 AI가 정상과 사기를 / 더 정확히 가를 수 있어요"}
+  ],
+  "story": "카드 결제 속 사기는 아주 드물어 본보기로 배우기 어렵다 → 거꾸로 정상 거래만 익히자는 생각(한 부류 분류) → 정상 거래를 양자 상태로 옮기고 상태끼리 겹치는 정도로 정상 범위에 울타리를 친다 → 울타리를 벗어난 새 거래가 드문 이상 거래로 드러난다.",
+  "feature": [3, 5],
+  "verified": [
+    {"cut": 2, "sentence": "카드 사기 거래는 전체의 아주 작은 몫이다(공개 데이터 ULB Credit Card Fraud Detection: 284,807건 중 492건, 약 0.172%).", "source": "https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud"},
+    {"cut": 3, "sentence": "사기 탐지에서 라벨이 붙은 사기 본보기가 드물어 정상 데이터만으로 배우는 비지도(한 부류) 이상 탐지가 쓰인다.", "source": "https://ar5iv.labs.arxiv.org/html/2208.01203"},
+    {"cut": 4, "sentence": "한 부류 SVM(Schölkopf 외, Neural Computation 2001 'Estimating the Support of a High-Dimensional Distribution')은 라벨 없는 한 부류 데이터만으로 그 데이터가 모인 영역을 추정하는 방법이다. 자막의 '거꾸로 생각했죠'는 이 접근을 이야기로 푼 말이고 특정 인물의 발언이 아니다.", "source": "https://is.mpg.de/ei/publications/970 ; https://eprints.soton.ac.uk/259007/"},
+    {"cut": 5, "sentence": "양자 커널 한 부류 SVM 은 정상(nominal) 거래만으로 모델을 만들고, 거래 데이터를 양자 특징 사상으로 양자 상태에 옮겨 싣는다('built considering nominal data only'). 자막은 '이 생각을(한 부류 학습) 양자로 풀어 정상 거래를 양자 상태에 담죠'로 씀 — 한 부류 SVM 의 커널을 양자 커널로 바꾼 것이라는 뜻.", "source": "https://ar5iv.labs.arxiv.org/html/2208.01203"},
+    {"cut": 6, "sentence": "양자 커널 값은 두 데이터가 옮겨진 양자 상태의 겹침의 제곱이고(충실도 커널), 한 부류 SVM 은 커널로 정상 데이터 영역의 경계를 익힌다.", "source": "https://qiskit.org/ecosystem/machine-learning/stubs/qiskit_machine_learning.kernels.FidelityQuantumKernel.html ; https://scikit-learn.org/stable/modules/outlier_detection.html"},
+    {"cut": 7, "sentence": "경계 밖에 놓이는 새 값(새 거래)은 이상치(드문 이상 거래)로 판정한다.", "source": "https://scikit-learn.org/stable/modules/outlier_detection.html"},
+    {"cut": 8, "sentence": "'양자 울타리'는 컷 6 의 양자 커널(상태끼리 겹치는 정도)로 익힌 정상 범위 경계를 가리킨다. 검수 지적에 따라 '양자 겹침'(중첩으로 오해될 수 있음)을 바꿈. 12-14 교차 검수 뒤 '양자 울타리를 친 StatUpAi가 / 이상 거래를 짚어 내요'로 어순을 바꾸고 길이에 맞춰 '숨은'을 뺌(뜻 같음).", "source": "https://qiskit.org/ecosystem/machine-learning/stubs/qiskit_machine_learning.kernels.FidelityQuantumKernel.html ; https://ar5iv.labs.arxiv.org/html/2208.01203"},
+    {"cut": 9, "sentence": "잡음 없는 모의 한 건에서 20큐비트 양자 커널 한 부류 SVM 이 고전 RBF 한 부류 SVM 보다 평균 정밀도가 높았고(약 0.70 대 0.55), 10큐비트 아래에서는 비슷했다. 반대로 160개 데이터셋 비교에서는 기본 고전 모델이 대체로 나았다 → 장점은 '~수 있어요'로 낮춤.", "source": "https://ar5iv.labs.arxiv.org/html/2208.01203 ; https://arxiv.org/abs/2403.07059"}
+  ],
+  "to_confirm": [
+    {"cut": 8, "reason": "회사 확인 필요 — StatUpAi 의 양자 커널(기능 3)을 한 부류(비지도) 이상 탐지, 곧 정상 데이터만으로 정상 범위를 그려 그 밖의 거래를 짚는 데에도 쓰는지, 그리고 데이터 점검의 이상치 거르기(기능 5)와 이어지는지. 지도 분류만이면 컷 8 을 'StatUpAi는 이 양자 커널로 / 숨은 패턴을 가려내요'처럼 목록 3번 말로 바꿈."},
+    {"cut": 9, "reason": "회사 확인 필요 — '결제 보안 AI가 정상 결제와 사기를 더 정확히 가를 수 있다'는 산업 고객 가치 주장(12-14 교차 검수로 문장을 바꿈: 결제·금융 보안 쪽 고객·사례가 있는지, 표현 수위 — '~수 있어요'로 낮춤, 근거는 모의 한 건이고 큰 비교 연구는 반대 결과)."},
+    {"cut": 5, "reason": "표현 확인 — '정상 거래만 익힌다'는 한 부류 분류를 단순화한 말. 실제로는 이상이 조금 섞인 데이터로도 학습할 수 있고, 판정할 때는 새 거래도 양자 상태로 옮겨 비교한다."}
+  ],
+  "change_note": "7컷 판의 1막(원리 설명 3컷)을 '사기가 드물어 배우기 어렵다 → 거꾸로 정상만 익히자 → 양자 상태로 옮김 → 겹침으로 울타리 → 울타리 밖이 드러남'의 6컷 이야기로 늘렸다. StatUpAi 는 컷 8 에서 처음 나오고, 7컷 판의 컷 4·5(연결고리)·컷 6(비교)을 컷 8 한 줄로 묶었다. 마지막 컷은 '이상 거래를 걸러 내는 솔루션'을 '결제 보안 솔루션'으로 좁혔다(뜻 같음). 검수 반영(12-14): 컷 8 '양자 겹침'→'양자 울타리'(중첩 오해 방지), 컷 3 주어 'AI가' 넣음, 컷 5 '이 생각을 양자로 풀어'로 컷 4 와 이음, 컷 7 '새 거래가 드문 이상 거래로'로 낱말을 컷 1 과 맞춤.\n12-14 교차 검수 반영: 컷 9 꼬리 'AI 모델이 더 정확해질 수 있어요'가 q03 과 같은 틀(H) → '결제 보안 AI가 정상과 사기를 / 더 정확히 가를 수 있어요'로 현장 말로 바꿈('~수 있어요' 수위는 근거가 엇갈려 유지), 컷 8 'StatUpAi는 [양자 ○○]로' 틀(F) → '양자 울타리를 친 StatUpAi가'로 어순을 바꿈."
+}

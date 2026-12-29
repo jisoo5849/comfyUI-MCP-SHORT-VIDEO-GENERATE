@@ -1,0 +1,41 @@
+{
+  "title": "변수끼리의 궁합, 짝 효과까지 담는 분석",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "물이나 거름만으론 안 피던 꽃이 / 둘을 함께 주면 왜 필까요?",
+      "scene": "A square wooden grid tray divided into a two-by-two table sits in the upper middle, each cell holding one small terracotta pot with a pink flower bud. One pot stands alone, one has one large sky-blue clay water drop in front, one has a small mound of three large brown clay pellets in front, and the bottom-right pot has both; only that bud stands upright while the other three droop. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the pink bud in the bottom-right cell slowly opens into a full bloom, then everything holds still."
+    },
+    {
+      "subtitle": "둘이 만나야 생기는 이 짝 효과를 / 교호작용이라고 불러요",
+      "scene": "A clay bar chart stands on a bright pale grid board in the upper middle. On the left is a short sky-blue bar, in the middle a short brown bar, and on the right a stacked bar made of a sky-blue block, a brown block, and a small pink block on top with a tiny pink clay flower on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the pink block on top of the right bar grows upward until that bar is much taller than the two short bars combined, then everything holds still."
+    },
+    {
+      "subtitle": "어떤 양자 모델은 큐비트 둘을 / 끈처럼 얽어 짝 효과를 담아요",
+      "scene": "A clay circuit flow diagram on a tabletop: on the left, two transparent glass qubit spheres with a small golden arrow inside, the upper one glowing sky-blue and the lower one glowing brown. Two parallel clay rails run from them to the right with a plain round knob block with no markings set between the rails, and a loose golden thread hangs between the two spheres. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The loose golden thread curls around both spheres into one softly glowing golden loop that holds them together, each sphere keeping its own color, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 양자 모델도 이처럼 / 변수 짝을 큐비트에 얽어요",
+      "scene": "On the left, one pair of large data cylinders made of stacked clay discs stands on an arrow-shaped clay rail, a sky-blue and a brown cylinder bound together by a thick golden cord. The rail leads right into a round opening on the left side of a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The cord-bound pair of cylinders glides along the rail through the round opening into the analysis box, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 따로 볼 땐 숨어 있던 / 짝 효과까지 분석에 담아요",
+      "scene": "On the left sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the right stands an upright heatmap grid board of pale cream clay tiles, with one sky-blue row and one brown column; the cell where they cross is empty, and a deep mint clay tile rests just below it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The deep mint tile slides up into the empty crossing cell and fills it, glowing softly, then everything holds still."
+    },
+    {
+      "subtitle": "따로 보던 분석이 놓친 꽃까지 / 예측이 실제에 더 가까워요",
+      "scene": "Two wooden two-by-two trays; each cell has a pink bar and a prediction bar. Left: gray bars, loose sky-blue and brown cylinders, the bottom-right bar far short, a tiny red X. Right, by a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it and a gold-tied cylinder pair: mint bars near the pink, bottom-right short. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. In the right tray, only the bottom-right mint bar rises until it nearly reaches the pink bar's height, then everything holds still."
+    },
+    {
+      "subtitle": "짝 효과까지 담은 분석으로 / SCI급 논문의 결론을 다져요",
+      "scene": "A tidy research bench: in the center, a terracotta pot with a fully bloomed pink flower. To its right lies a neat stack of white paper held by a black binder clip, its top sheet blank except for a simple mint-green line threading through white dots; to its left stands a small clear glass beaker. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green line on the top sheet of paper slowly brightens with a soft golden glow, then everything holds still."
+    }
+  ]
+}

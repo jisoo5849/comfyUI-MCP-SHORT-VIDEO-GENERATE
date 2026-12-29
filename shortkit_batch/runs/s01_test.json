@@ -1,0 +1,49 @@
+{
+ "id": 1,
+ "pid": "0dd9330f-3289-4e8a-92c0-7bc603d84646",
+ "status": "success",
+ "wait_sec": 226,
+ "run_sec": 234,
+ "files": {
+  "mp4": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_00001_.mp4",
+  "voice": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_voice_00001.flac",
+  "bgm": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_bgm_00001.flac"
+ },
+ "checks": {
+  "총 길이": {
+   "sec": 4.81,
+   "ok": null
+  },
+  "소리": {
+   "audio_streams": 1,
+   "ok": true
+  },
+  "컷 수": {
+   "cutlist": 1,
+   "plan": 1,
+   "ok": true
+  },
+  "금지 표현": {
+   "hits": [],
+   "ok": true
+  },
+  "StatUpAi 발음": {
+   "ok": null,
+   "note": "해당 없음"
+  }
+ },
+ "final": "C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\_시험\\01_허브1컷시험.mp4",
+ "card": {
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\_시험\\01_허브1컷시험.mp4",
+  "card": "sf67_end1.png",
+  "audio": "bgm",
+  "gain": 0.937,
+  "in_sec": 4.812,
+  "out_sec": 5.812,
+  "card_sec": 1.0,
+  "size": "720x1280",
+  "fps": "16/1"
+ },
+ "record": null,
+ "test": true
+}

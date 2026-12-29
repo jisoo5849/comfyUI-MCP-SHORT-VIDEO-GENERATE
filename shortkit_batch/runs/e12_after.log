@@ -1,0 +1,11 @@
+기다리는 중 0분째 (prompt_id 30d5efd6-d75f-4473-9201-bcfefbe59895)
+기다리는 중 5분째 (prompt_id 30d5efd6-d75f-4473-9201-bcfefbe59895)
+기다리는 중 10분째 (prompt_id 30d5efd6-d75f-4473-9201-bcfefbe59895)
+끝: success, 기다림 포함 725초, 실행 727초
+내려받음: output/elx_js/results/shorts_kit_00071_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00071.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00071.flac
+점검: {"총 길이": {"sec": 51.38, "ok": false}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 10, "plan": 10, "ok": true}, "금지 표현": {"hits": ["빠르"], "ok": false}, "StatUpAi 발음": {"ok": null, "note": "해당 없음"}}
+완성본: C:\Users\shj04\Downloads\숏폼\StatUpAI_홍보_보완본_EP02-30_20261221\12_EP.12_영화_'앤트맨'_팩트체크.mp4  ({'out': "C:\\Users\\shj04\\Downloads\\숏폼\\StatUpAI_홍보_보완본_EP02-30_20261221\\12_EP.12_영화_'앤트맨'_팩트체크.mp4", 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.972, 'bgm_used_sec': 1.625, 'in_sec': 51.375, 'out_sec': 53.375, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝 (점검 실패 항목 있음)

@@ -1,0 +1,51 @@
+{
+  "title": "향연의 반쪽과 짝짝이 양말",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "플라톤 향연 속 반쪽들은 / 왜 꼭 맞는 짝일까요?",
+      "scene": "On a plain white pedestal in the upper middle, a round pale pink clay ball has been split into two halves like a geode. The two halves sit a little apart, angled away from each other, and their matching jagged zigzag edges show glimpses of sparkling violet crystal inside. Plain cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two halves slowly turn in place until their jagged zigzag edges point toward each other, then everything holds still."
+    },
+    {
+      "subtitle": "옛 인간은 둥근 한 몸이었는데 / 제우스가 둘로 갈랐대요",
+      "scene": "On a plain white pedestal in the upper middle sits one whole round pale pink clay ball with a thin jagged zigzag seam running around its middle. A single golden clay lightning bolt hovers just above the seam. Plain cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden lightning bolt touches the seam and the ball splits into two halves along the zigzag line, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 반쪽마다 / 정해진 짝이 있는 셈이죠",
+      "scene": "A wooden grid tray with three rows of compartments, like a simple table. The left column holds three clay ball halves in pink, yellow, and sky-blue; the right column holds their matching halves in the same colors. Each row has a clearly different edge: a zigzag, a wave, and a stepped edge. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The halves in the right column slide over one by one and lock perfectly onto their matching partners in the same row, then everything holds still."
+    },
+    {
+      "subtitle": "물리학자 벨도 짝을 말했죠 / 동료의 짝짝이 양말로요",
+      "scene": "A short clay clothesline stretches between two small wooden posts in the upper middle. A single plain pink clay sock and a single plain yellow clay sock hang on it, each large and held by a small wooden clothespin, a modest gap apart, with their tips pointing toward each other like two matching halves. No patterns. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Both socks sway gently on the line and come to rest at the same moment, then everything holds still."
+    },
+    {
+      "subtitle": "한 짝이 분홍이면 / 다른 짝은 분홍이 아니죠",
+      "scene": "A two-column wooden grid tray with four rows, like a simple table. In the top three rows, each row holds a plain pink clay sock on the left and a plain yellow clay sock on the right, with a small green check piece at the row end. Only the fourth, bottom row holds two pink socks side by side. A coral-red clay cross piece made of two crossed sticks hovers just above the two pink socks in the bottom row. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering coral-red cross piece settles onto the two pink socks in the bottom row, then everything holds still."
+    },
+    {
+      "subtitle": "그런데 양자 얽힘의 짝은 / 미리 정한 색으론 설명이 안 돼요",
+      "scene": "An upright clay bar chart board with a thick dark gray limit line across its middle. On the left, a light gray bar rises exactly to the line, with a small pink and yellow sock pair at its base. On the right stands a short golden bar, and at its base two transparent glass qubit spheres, each with a small golden arrow inside, sit together as a pair in one small clay cradle. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bar on the right grows upward and rises clearly above the dark gray limit line, then everything holds still."
+    },
+    {
+      "subtitle": "아이스크림·파라솔 매출 짝은 / 양말과 같아요, 햇볕 탓이죠",
+      "scene": "A round, warm clay sun glows at the top. Below it stands an upright clay bar chart board with three pairs of bars, each pair a pink bar beside a yellow bar of similar height. A tiny ice cream cone sits at the base of the pink bars and a tiny beach parasol at the base of the yellow bars. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. As the sun glows brighter, each pink and yellow pair of bars grows taller side by side, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi 속 양자 알고리즘이 / 핵심 변수 햇볕을 골라요",
+      "scene": "At the bottom sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it, a clay flow diagram: three small clay objects in a row, a clay sun, a gray clay cloud, and a tiny beach parasol, each with one pale rail running down into the box. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the rail from the sun to the box lights up mint-green while the other two rails stay gray, then everything holds still."
+    },
+    {
+      "subtitle": "햇볕을 읽는 판매 예측 AI가 / 매출을 더 정확히 맞혀요",
+      "scene": "Under a clay sun, a plain striped-canopy ice cream cart with smooth blank pastel sides stands on sand. In front, two rows of plain white clay cup stacks of different heights form bar charts: on the left, thin flat gray clay rings hover well above or below each stack top; on the right, mint rings rest exactly on the top cups. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint rings glow softly one by one from left to right, then everything holds still."
+    }
+  ]
+}

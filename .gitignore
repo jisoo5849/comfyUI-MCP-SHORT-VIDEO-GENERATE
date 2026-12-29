@@ -1,0 +1,7 @@
+# 12-21: 고정 Black 글꼴(6MB)은 shortkit_batch/v6ex/make_black_font.py 로 다시 만든다
+shortkit_batch/v6ex/fonts/
+# 12-11 사용자 결정: 참고 영상(3.m4v)에서 뽑은 그림은 올리지 않는다
+shortkit_batch/q30/ref3_sheet.png
+__pycache__/
+*.pyc
+*.bak

@@ -1,0 +1,51 @@
+{
+  "title": "보어의 방패에 그린 태극",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "물리학자 보어는 왜 방패에 / 태극을 그렸을까요?",
+      "scene": "A plain, dim clay stone wall. In the upper center hangs a single white clay shield bearing one round crimson-and-black yin-yang emblem. A warm beam of light falls on the shield diagonally from above, while the rest of the wall stays in soft shadow. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The warm beam of light slowly brightens on the yin-yang shield, then everything holds still."
+    },
+    {
+      "subtitle": "빛은 물결일까 알갱이일까? / 오랜 논쟁이 있었죠",
+      "scene": "A clay balance scale stands on a round white pedestal in the upper middle. On its left pan lies a golden wavy ribbon, and on its right pan rests a small heap of navy clay beads. A single warm beam of light falls diagonally onto the scale from above. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The balance scale slowly tips to the left, then to the right, and settles level in the middle, then everything holds still."
+    },
+    {
+      "subtitle": "실험에 따라 물결무늬도, / 알갱이 자국도 남겼죠",
+      "scene": "A white clay lab table. In the center sits a small glowing clay lamp sphere on a short round stand. On its left and right stand two upright pale cream clay grid boards facing the lamp: the left board shows a faint golden wave line, the right board a faint scatter of navy dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Light spreads from the lamp sphere onto both boards, and the golden wave line and the navy dots brighten, then everything holds still."
+    },
+    {
+      "subtitle": "보어는 하나만 고르지 않고 / 둘이 서로를 채운다고 봤죠",
+      "scene": "A round white clay pedestal in the upper middle. On it lie two separate comma-shaped clay halves, not yet joined, with a wide clear gap between them: on the left a crimson half with golden wave lines, its round head at the top; on the right a black half with small white dots, its round head at the bottom. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two halves slide toward the center until they fit together and form one round yin-yang circle, then everything holds still."
+    },
+    {
+      "subtitle": "이를 상보성이라 해요 / 양자를 보는 그의 눈이죠",
+      "scene": "A simple clay diagram: in the upper middle floats a small clay atom, a round nucleus with orbit rings. Around it, two half-ring arcs join into one round frame: on the left a crimson arc with golden wave lines, on the right a black arc with small white dots, like a yin-yang circle framing the atom. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two-colored ring turns slowly once around the atom while the atom glows softly, then everything holds still."
+    },
+    {
+      "subtitle": "훗날 덴마크 훈장을 받을 때 / 이 생각을 태극으로 그렸죠",
+      "scene": "A plain clay stone wall. In the upper center hangs a larger white clay shield bearing only a faint pale outline of a round yin-yang emblem. Below the shield hangs a small flat white enamel medal cut in the outline of an elephant, lying flat against the wall on a short light blue ribbon; the wall below is bare stone. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The pale yin-yang outline on the white shield fills with deep crimson and black from the center outward, then everything holds still."
+    },
+    {
+      "subtitle": "데이터 분석에선 양자 AI와 / 기존 AI가 서로 채우죠",
+      "scene": "An upright bright grid board in the upper middle shows a row of white clay dots rising and falling in waves. In front of it lies a joined yin-yang circle: its crimson half holds a transparent glass qubit sphere with a small golden arrow inside, and its black half holds a small cluster of cream clay beads linked by thin clay sticks, like a neural network. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white dots on the grid board light up one after another from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 두 눈으로 / 사용량 오르내림을 봐요",
+      "scene": "On the left sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A crimson rail and a black rail carry white dots into it from a grid board chart on the right, where a flat gray line misses the rising and falling dots, leaving coral gaps, while a thick mint line hugs every dot. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the mint line from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "통신망 AI 모델이 사용량을 / 더 정확히 내다볼 수 있죠",
+      "scene": "A tiny clay village on a soft sand-beige clay base under a pale sky. In the center stands one chunky clay telecom tower, with a crimson cable and a black cable running into its base from the left. A soft translucent mint fan of signal spreads from the tower across a row of small clay houses whose windows are still dark. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The windows of the houses the mint signal reaches light up warm one after another from left to right, then everything holds still."
+    }
+  ]
+}

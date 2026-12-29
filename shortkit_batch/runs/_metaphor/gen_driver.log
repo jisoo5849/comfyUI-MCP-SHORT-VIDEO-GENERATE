@@ -1,0 +1,8 @@
+{"name": "s01", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_161148_api.json", "remote": "shortkit/queue/s01_api.json", "remote_size": 456909, "total_line": "영상 합계 약 34.2초(목표 30~40초)", "warnings": []}
+s01 화면에서 보냄 prompt_id ee6d24b4-4741-49af-a3ff-520346a0214a (대기열 번호 7026)
+s01 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\01_원시_데이터에서_믿을_만한_인사이트까지.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\01_원시_데이터에서_믿을_만한_인사이트까지.mp4', 'card': 'sf67_end1.png', 'audio': 'bgm', 'gain': 0.963, 'in_sec': 34.688, 'out_sec': 35.688, 'card_sec': 1.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s02", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_164122_api.json", "remote": "shortkit/queue/s02_api.json", "remote_size": 452294, "total_line": "영상 합계 약 35.0초(목표 30~40초)", "warnings": []}
+s02 화면에서 보냄 prompt_id 859f0166-5e67-4dd7-8373-5ea9710ce9d7 (대기열 번호 7039)
+s02 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\02_하이브리드로_한_단계_높인_예측_정확도.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\02_하이브리드로_한_단계_높인_예측_정확도.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 0.996, 'in_sec': 35.438, 'out_sec': 36.438, 'card_sec': 1.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s03", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_165724_api.json", "remote": "shortkit/queue/s03_api.json", "remote_size": 452276, "total_line": "영상 합계 약 32.2초(목표 30~40초)", "warnings": []}
+s03 화면에서 보냄 prompt_id 01ab51b1-d8cd-4ce7-b178-1dd5ba996e17 (대기열 번호 7053)

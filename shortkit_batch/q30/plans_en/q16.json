@@ -1,0 +1,46 @@
+{
+  "title": "양자 알고리즘으로 키운 AI, StatUpAi 안에",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "양자 회로 위의 AI는 / 어떻게 답을 익힐까요?",
+      "scene": "Across the upper third, three transparent glass qubit spheres, each with a small golden arrow inside, sit in a row joined by thin golden wires. The lower two thirds hold a bright clay grid board with scattered white clay dots and a straight raised coral clay rod lying well away from the dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The straight coral rod slowly tilts back and forth like a seesaw around its center, staying straight, then everything holds still."
+    },
+    {
+      "subtitle": "먼저 데이터 값만큼 / 큐비트 화살표를 기울여요",
+      "scene": "Along the bottom, a wooden stand holds three clay bars in a row from left to right: short, medium, and tall. Directly above each bar, a thin straight rail rises to its own large transparent glass qubit sphere with a small golden arrow inside, the three spheres in a row across the upper middle. At first all three golden arrows point straight up. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three golden arrows lean to the right, the left one slightly, the middle one more, the right one the most, then everything holds still."
+    },
+    {
+      "subtitle": "회로를 지나 여러 번 재면 / 그 결과가 예측이 돼요",
+      "scene": "On the left, three transparent glass qubit spheres with small golden arrows inside sit on a rail that runs right through a row of clay blocks, each topped with a smooth plain round knob with no markings. At the end of the rail on the right stand two large clear glass tubes, one on a lavender base and one on a pale yellow base, both empty. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A few glowing beads drop from the end of the rail into the tubes, and the lavender tube fills higher than the pale yellow one, then everything holds still."
+    },
+    {
+      "subtitle": "보통 컴퓨터가 오차를 보고 / 각도를 거듭 고쳐요",
+      "scene": "On the left, a cream clay computer tower with a blank glowing screen and no keyboard; on the right, a row of knob-topped clay blocks. Above them a curved arrow rail loops between the two. Lower in front, an upright grid board shows an all-coral clay line stepping down like a staircase from high on the left to the middle, with empty grid space below and right of its lowest step. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The staircase line extends by one new step down to the right, and the new step is mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "양자 알고리즘으로 더 좋아진 AI가 / StatUpAi 안에 있어요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On a tray at left: knob-topped blocks led by a transparent glass qubit sphere with a small golden arrow inside, and a grid board with a staircase line ending in a mint-green step. A rail runs from the tray into the box's side slot. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A stream of glowing mint light flows from the tray along the rail into the box, and the box glows brighter mint-green, then everything holds still."
+    },
+    {
+      "subtitle": "그 AI가 같은 방식으로 / 내 데이터를 배워요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a stack of round data discs feeds the box by a rail. On the right, a grid board shows white clay dots and a slanted straight white clay rod, with short coral sticks joining each dot to the rod. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white rod swings toward the dots and turns mint-green while the coral sticks shrink shorter, then everything holds still."
+    },
+    {
+      "subtitle": "새 데이터로 확인해도 / 배우기 전보다 덜 빗나가요",
+      "scene": "Two upright grid boards side by side hold the same white clay dots. Behind the left, an identical white box with its glow off; its board has a gray line far from the dots. Behind the right, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it; its board has a mint-green line close along the dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A few new pale blue clay dots drop onto the right board and settle close around the mint-green line, slightly scattered, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 창고 솔루션 AI도 / 재고 예측이 더 정확해져요",
+      "scene": "On the left, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A rail runs right to a clay warehouse shelf with three slots; in each slot a mint-green bar stands beside a stack of plain unmarked wooden crates. The first two stacks almost reach their bars; the last is one crate short. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One plain wooden crate drops onto the last stack, bringing it close to the height of its mint-green bar, then everything holds still."
+    }
+  ]
+}

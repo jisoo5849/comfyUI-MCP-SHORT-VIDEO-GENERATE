@@ -1,0 +1,117 @@
+{
+ "title": "EP.10 빙글빙글 도는 동전",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "앞뒤를 알 수 없게 도는 / 동전을 떠올려 보세요",
+   "phrases": [
+    "앞뒤를 알 수 없게 도는",
+    "동전을 떠올려 보세요"
+   ],
+   "scene": "Macro view of a dark marble desk in a quiet room at night, lit by a small brass desk lamp. In the upper middle a polished gold coin, engraved with a simple sun emblem on one side and a crescent moon emblem on the other, spins upright on its edge so fast that it blurs into a glowing golden sphere, with soft light trails curling around it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The gold coin keeps spinning rapidly on its edge in place, its golden blur glimmering softly, then everything holds still.",
+   "visual_hint": "은은한 조명이 비추는 어두운 대리석 책상 위, 황금빛 동전 하나가 부드러운 빛의 잔상을 남기며 빠른 속도로 빙글빙글 회전하는 초고속 클로즈업."
+  },
+  {
+   "subtitle": "양자컴퓨터의 기본 단위 / '큐비트'가 이런 모습입니다",
+   "phrases": [
+    "양자컴퓨터의 기본 단위",
+    "'큐비트'가",
+    "이런 모습입니다"
+   ],
+   "scene": "The dark marble desk at night under the small brass desk lamp. On the left the polished gold coin spins upright on its edge in a golden blur. In the upper middle beside it rests a transparent glass sphere with a small golden arrow inside, glowing soft blue and gold, the same round shape as the spinning blur of the coin. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coin spins in place in a golden blur while the golden arrow inside the glass sphere turns slowly, then everything holds still.",
+   "visual_hint": "회전하는 황금 동전의 잔상이 자연스럽게 반투명한 푸른 유리 구체로 바뀌며, 구체 표면에 부드러운 빛의 궤적이 그려지는 매끄러운 전환 샷."
+  },
+  {
+   "subtitle": "멈추기 전까진 / 앞면과 뒷면이 함께 있죠",
+   "phrases": [
+    "멈추기 전까진",
+    "앞면과 뒷면이",
+    "함께 있죠"
+   ],
+   "scene": "Close view of the polished gold coin spinning upright on its edge on the dark marble desk. Within its glowing blur the sun emblem and the crescent moon emblem both shine at once, overlapping translucently in mixed gold and silver-blue light. A small brass magnifier rests flat on the marble nearby, untouched. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coin keeps spinning in place as the overlapping sun and moon emblems shimmer together, then everything holds still.",
+   "visual_hint": "회전 중인 동전 주변으로 앞면 무늬와 뒷면 무늬가 반투명하게 겹쳐 빛나다, 손끝이 닿아 멈추는 순간 단 하나의 면으로 딱 확정되는 장면."
+  },
+  {
+   "subtitle": "이 원리로 큐비트는 / 기존 컴퓨터엔 버거운 계산도 해냅니다",
+   "phrases": [
+    "이 원리로 큐비트는",
+    "기존 컴퓨터엔 버거운",
+    "계산도 해냅니다"
+   ],
+   "scene": "The dark marble desk at night. On the left a small desktop computer with a plain grey blank screen sits dim with a faint coral-red glow. In the upper middle the transparent glass sphere with a small golden arrow inside glows bright warm gold, with five smaller glass spheres floating around it in a calm ring, all linked by soft ribbons of light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five small glass spheres circle slowly around the bright sphere while the grey computer stays dim, then everything holds still.",
+   "visual_hint": "회전하는 수십 개의 반투명 유리 구체가 어두운 공간에서 동시에 빛을 내며 복잡한 입체 데이터 퍼즐을 순식간에 풀어내는 장면."
+  },
+  {
+   "subtitle": "하지만 개발자가 / 양자 코딩까지 배우긴 벅차죠",
+   "phrases": [
+    "하지만 개발자가",
+    "양자 코딩까지",
+    "배우긴 벅차죠"
+   ],
+   "scene": "A dim office late at night, lit only by the small brass desk lamp. In the upper middle a slim monitor displays dense tangled wavy shapes glowing soft coral-red that cannot be read. Below it on the dark marble desk lie a tall stack of heavy plain grey binders with blank spines and the polished gold coin, flat and still. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red shapes on the monitor flicker faintly and the lamp glow dims slightly, then everything holds still.",
+   "visual_hint": "단순하고 친숙하던 동전 그림이 순식간에 화면을 가득 채우는 복잡한 숫자 행렬 표와 생소한 영문 코드로 바뀌며 거대한 유리벽을 이루는 연출."
+  },
+  {
+   "subtitle": "현업 팀은 이론보다 / 서비스 고도화가 급하니까요",
+   "phrases": [
+    "현업 팀은 이론보다",
+    "서비스 고도화가",
+    "급하니까요"
+   ],
+   "scene": "A bright startup office in daylight. In the upper middle a wall monitor displays colorful rounded app cards in a neat grid. On the desk below sit a smartphone with colorful rounded cards on its screen and a small brass hourglass with golden sand running down. A tall stack of plain grey binders with blank spines is pushed aside to the far edge. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Golden sand trickles down inside the hourglass and the app cards on the wall monitor glow one after another, then everything holds still.",
+   "visual_hint": "일정표와 화면 설계도가 붙은 활기찬 IT 오피스에서 출시 마감 시계를 보며 바쁘게 회의하고 키보드를 두드리는 기획자와 개발자의 모습."
+  },
+  {
+   "subtitle": "그래서 StatUpAI가 / 양자 코딩을 자동화합니다",
+   "phrases": [
+    "그래서 StatUpAI가",
+    "양자 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "The dark marble desk in soft morning light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor displays neat colorful rounded blocks lining up into tidy rows, and the polished gold coin rests flat on the marble in front. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "직관적인 모던 웹 화면, 개발자가 익숙한 메뉴에서 데이터와 목표만 고르자 화면 뒤편에서 정교한 연산 코드가 자동으로 완성되는 모습."
+  },
+  {
+   "subtitle": "전문 지식이 없어도 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "전문 지식이 없어도",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "Close view of the dark marble desk in soft morning light. In the upper middle five small transparent glass spheres with tiny golden arrows inside float above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, arranged in two tidy layers and joined by thin glowing lines. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The floating glass spheres turn slowly in their tidy layers and the glowing lines brighten together, then everything holds still.",
+   "visual_hint": "복잡한 수식 창이 깔끔히 접히고, 자동화된 학습 흐름이 데이터 패턴을 정밀하게 학습해 높은 정확도의 AI 모델을 완성하는 UI 모션."
+  },
+  {
+   "subtitle": "덕분에 더 정확한 AI로 / 내 플랫폼 서비스를 고도화합니다",
+   "phrases": [
+    "덕분에 더 정확한 AI로",
+    "내 플랫폼 서비스를",
+    "고도화합니다"
+   ],
+   "scene": "A sunlit startup office. In the upper middle a wall monitor displays one smooth curve rising steeply to a bright mint-green peak. Below it on the desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a smartphone with neat colorful rounded cards on its screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the phone cards shift into a neater order, then everything holds still.",
+   "visual_hint": "일반 개발자와 기획자가 새로 배포된 고성능 AI 앱 화면을 함께 보며 빨라진 응답과 정교해진 분석 결과에 만족스럽게 하이파이브하는 장면."
+  },
+  {
+   "subtitle": "동전 던지기처럼 쉬운 / 양자 AI, StatUpAI로 시작하세요",
+   "phrases": [
+    "동전 던지기처럼 쉬운",
+    "양자 AI,",
+    "StatUpAI로",
+    "시작하세요"
+   ],
+   "scene": "The dark marble desk in warm golden light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, and in front of it the polished gold coin spins upright on its edge in a bright golden blur, its sun and moon emblems shimmering together. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The gold coin keeps spinning on its edge in place and the analysis box brightens mint-green once, then everything holds still.",
+   "visual_hint": "경쾌하게 회전하던 황금 동전이 책상 위에서 경쾌한 소리와 함께 멈춰 서며 세련된 StatUpAI 로고 배지로 변하는 깔끔한 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP10.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e10.json"
+}

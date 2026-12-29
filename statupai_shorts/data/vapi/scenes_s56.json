@@ -1,0 +1,48 @@
+{
+ "prefix": "sf67v/s56",
+ "music": "contemplative neoclassical, solo piano with warm strings and a soft subtle electronic texture, philosophical and wondering, slowly building into quiet confidence, instrumental, short-form background music",
+ "scenes": [
+  {
+   "frames": 113,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light and tiny details move: the candle light on the table flickers softly. Sound: soft warm room ambience with a quiet low string drone, no voice, no speech.",
+   "image": "Vertical 9:16 antique copperplate engraving illustration printed on aged warm sepia parchment paper that fills the entire picture from edge to edge, fine dark brown ink lines with delicate cross-hatching, classical old book illustration style, elegant and detailed. An illustration of two people sitting face to face at an old wooden table in a quiet study, one asking and one answering, with two sealed letters lying on the table between them. The illustration stays in the upper three quarters of the picture; the bottom quarter is plain empty parchment. Absolutely no text, no letters, no numbers, no captions and no signature anywhere.",
+   "image_file": "sf67_s56_k1.png",
+   "seed_offset": 561
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light and tiny details move: the wax seals glint softly. Sound: soft warm room ambience with a quiet low string drone, no voice, no speech.",
+   "image": "Vertical 9:16 antique copperplate engraving illustration printed on aged warm sepia parchment paper that fills the entire picture from edge to edge, fine dark brown ink lines with delicate cross-hatching, classical old book illustration style, elegant and detailed. An illustration of exactly four cards lying on a wooden table in two rows of two: in the top row a card with a round wax seal on the left and a card with a square wax seal on the right; in the bottom row the same two cards in the opposite order, the square seal card on the left and the round seal card on the right. The illustration stays in the upper three quarters of the picture; the bottom quarter is plain empty parchment. Absolutely no text, no letters, no numbers, no captions and no signature anywhere.",
+   "image_file": "sf67_s56_k2.png",
+   "seed_offset": 562
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light moves: light travels along both paths and the two end points glow. Sound: soft airy ambience with a gentle low resonant tone, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint illustration drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan glowing line drawings, flat vector style, clean and elegant. One large drawing of one glowing dot at the top center from which two glowing paths split apart: the left path curves down to the left and ends at a glowing dot at the lower left, the right path curves down to the right and ends at a glowing dot at the lower right, the two end dots far apart. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. Absolutely no text, no letters, no numbers and no labels anywhere.",
+   "image_file": "sf67_s56_k3.png",
+   "seed_offset": 563
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light moves: the gear glows softly and the bars light up one after another. Sound: soft airy ambience with a gentle low resonant tone, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint illustration drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan glowing line drawings, flat vector style, clean and elegant. One large drawing of a simple bar chart of four bars with a large check mark above it and a small gear beside it. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. Absolutely no text, no letters, no numbers and no labels anywhere.",
+   "image_file": "sf67_s56_k4.png",
+   "seed_offset": 564
+  },
+  {
+   "frames": 121,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole illustration stays exactly where it is, sharp and unchanged; no text, no letters, no new lines and no new shapes appear. Only light moves: the dot of light glows brighter and the beam of the scale shimmers. Sound: soft airy ambience with a gentle low resonant tone, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint illustration drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan glowing line drawings, flat vector style, clean and elegant. One large drawing of a perfectly level balance scale standing firm, with a small glowing dot of light floating above its center. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. Absolutely no text, no letters, no numbers and no labels anywhere.",
+   "image_file": "sf67_s56_k5.png",
+   "seed_offset": 565
+  },
+  {
+   "frames": 73,
+   "video": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly. Sound: a calm deep resonant tone, no voice, no speech.",
+   "image": "",
+   "image_file": "sf67_end2.png",
+   "seed_offset": 566
+  }
+ ]
+}

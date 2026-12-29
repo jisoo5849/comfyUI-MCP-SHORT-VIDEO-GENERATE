@@ -1,0 +1,51 @@
+{
+  "title": "이중 슬릿, 쌓여야 보이는 무늬",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "전자 하나씩 두 틈에 쏘면 / 어떤 무늬가 남을까요?",
+      "scene": "A large clay double-slit setup fills the upper middle of the frame: on the left, a short, stubby brass nozzle on a small clay block; in the middle, an upright wooden board with two narrow vertical slits; on the right, an upright navy-blue clay panel where a single very faint dim dot already marks one spot. One pea-sized, softly glowing mint bead floats just in front of the nozzle. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing mint bead flies into the wooden board and vanishes, and the faint dot on the navy panel lights up brightly, then everything holds still."
+    },
+    {
+      "subtitle": "이백 년쯤 전 토머스 영은 / 빛이 겹친 줄무늬를 봤죠",
+      "scene": "On a plain tabletop, a small antique brass oil lamp on the left sends one thin golden beam of light to the right. The beam is split in two by the sharp edge of a thin upright wooden sliver in the middle, and where the two halves overlap on a plain cream clay panel on the right, soft bright and dark vertical stripes appear. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two split golden beams overlap on the cream panel and the bright and dark stripes grow clearer, then everything holds still."
+    },
+    {
+      "subtitle": "알갱이면 줄무늬가 없을 테니 / 빛이 물결이란 실마리죠",
+      "scene": "A wooden tray divided into two cells side by side. In the left cell, sand-colored clay pellets are piled in just two plain heaps, with a coral cross piece beside them. In the right cell, two wavy golden clay ribbons overlap into a row of bright and dark stripes, with a green check piece beside them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Where the two golden ribbons in the right cell overlap, the wave crests swell higher, then everything holds still."
+    },
+    {
+      "subtitle": "훗날 학자들은 알갱이라던 / 전자를 하나씩 두 틈에 쐈죠",
+      "scene": "The same stubby brass nozzle on the left, with a short wooden rail behind it holding a neat row of glowing mint beads waiting in line. In the middle stands the wooden board with two vertical slits, and on the right the navy-blue clay panel shows only two or three scattered bright dots. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The front mint bead shoots out of the nozzle toward the two slits as the row behind it shifts forward by one, then everything holds still."
+    },
+    {
+      "subtitle": "처음엔 흩어진 점뿐이더니 / 쌓이자 간섭 줄무늬가 됐죠",
+      "scene": "The same nozzle and two-slit wooden board. The navy-blue clay panel on the right is now covered with many tiny bright dots that form clear bright and dark vertical stripes. Below the panel, a row of mint clay bars forms a bar chart: tallest in the center, alternating high and low, shorter toward both ends. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint bars below the panel grow taller together, keeping their shape, then everything holds still."
+    },
+    {
+      "subtitle": "점 하나는 정말 우연이지만 / 쌓인 무늬는 양자 확률이죠",
+      "scene": "On a light clay grid board, mint beads are stacked in open columns separated by thin wooden dividers: tallest in the center, alternating high and low toward both ends. A smooth raised mint wave curve of the same shape arches just above the column tops, and one single mint bead hangs in the air above a short column on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The single mint bead drops onto the short column on the right and settles on top, then everything holds still."
+    },
+    {
+      "subtitle": "데이터도 낱개 값보다 / 쌓인 분포에서 참모습이 보여요",
+      "scene": "A light clay grid board. On the left, a few mint and white clay data beads lie loosely scattered. On the right, the same kind of beads are stacked in columns into a smooth, bell-shaped distribution hill, highest in the middle and tapering evenly to both sides. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The scattered beads roll to the right and stack onto the hill, and its bell shape becomes clearer, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 분포 모양에 / 맞는 검정을 골라요",
+      "scene": "Two grid boards each hold a bell-shaped hill of white beads. Left, by a plain gray clay computer with a blank dark screen and no keyboard, a straight gray line sits crookedly on it. Right, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beams mint light at a bell curve hovering above the hill. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. On the right board, the hovering mint bell curve settles down onto the bead hill and fits it snugly, then everything holds still."
+    },
+    {
+      "subtitle": "더 정확해진 결론으로 / SCI급 논문을 채워요",
+      "scene": "On an old wooden desk, a small antique brass oil lamp casts warm light over a neat stack of plain white paper seen edge-on, so only the page edges show, held by a gold clip. Just above the stack floats one small cream clay tile with a raised mint bell-curve ridge on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The clay tile with the mint bell-curve ridge floats down onto the paper stack and the stack grows one layer thicker, then everything holds still."
+    }
+  ]
+}

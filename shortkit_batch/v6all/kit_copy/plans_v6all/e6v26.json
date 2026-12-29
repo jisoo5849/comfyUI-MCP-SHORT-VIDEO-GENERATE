@@ -1,0 +1,123 @@
+{
+ "title": "EP.26 양자 기반 신약 후보물질 발굴",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "신약 하나를 만드는 데 / 평균 십 년과 일조 원이 듭니다",
+   "phrases": [
+    "신약 하나를 만드는 데",
+    "평균 10년과",
+    "1조 원이 듭니다"
+   ],
+   "scene": "A clean white pharmaceutical lab in cool blue light. In the upper middle a single translucent blue-and-white capsule rests on a small white pedestal, glowing softly. On its left stands a tall brass hourglass full of golden sand, and on its right rise five tall stacks of gold coins, the long years and huge cost behind one new medicine. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Golden sand trickles slowly through the tall hourglass and the capsule glows softly, then everything holds still.",
+   "visual_hint": "깨끗한 흰색 제약 연구실 배경, 공중에 떠서 회전하는 투명 캡슐 알약 주위로 '10년', '1조 원' 숫자와 긴 타임라인 눈금이 펼쳐지는 첫 컷."
+  },
+  {
+   "subtitle": "수만 번의 실험이 / 대부분 실패로 끝나니까요",
+   "phrases": [
+    "수만 번의 실험이",
+    "대부분 실패로",
+    "끝나니까요"
+   ],
+   "scene": "A long white lab bench in the clean pharmaceutical lab. In the upper middle stand six small molecular models of glossy spheres joined by short silver links, each on its own small white pedestal in a neat row. Five of them glow soft coral-red as failed attempts, and only one at the far end glows faint blue. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glows pulse one after another along the row while the single blue model stays faint, then everything holds still.",
+   "visual_hint": "대형 실험실 트레이 위에 가지런히 놓인 수백 개의 유리 시험관 중 대다수의 불빛이 붉은 실패 표시와 함께 차례로 꺼져 가는 몽타주 장면."
+  },
+  {
+   "subtitle": "기존 컴퓨터는 / 실험 전에 분자 반응을 정확히 읽지 못하거든요",
+   "phrases": [
+    "기존 컴퓨터는",
+    "실험 전에 분자 반응을",
+    "정확히 읽지 못하거든요"
+   ],
+   "scene": "The clean white pharmaceutical lab. On the left a small desktop computer with a plain grey blank screen sits dim. In the upper middle a small molecular model of glossy blue and white spheres floats beside a larger lumpy pale-gold protein model with a deep pocket, sitting crooked and not fitting into the pocket, a soft coral-red glow where they meet. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow between the two models flickers softly while the grey computer screen stays dim, then everything holds still.",
+   "visual_hint": "미시 세계 3D 배경, 복잡한 인체 단백질 구조에 다가간 후보 분자 모형이 예상과 다르게 어긋나며 튕겨 나가는 모습을 슬로우 모션으로 포착한 컷."
+  },
+  {
+   "subtitle": "반면 양자컴퓨팅은 / 실험 전에 분자 성질을 정밀하게 계산합니다",
+   "phrases": [
+    "반면 양자컴퓨팅은",
+    "실험 전에 분자 성질을",
+    "정밀하게 계산합니다"
+   ],
+   "scene": "Close view in the clean white pharmaceutical lab. In the upper middle the molecular model of glossy blue and white spheres joined by short silver links floats in soft blue light, each sphere outlined by a fine precise glow. Beside it a transparent glass sphere with a small golden arrow inside glows warm gold on a small white pedestal. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. A soft blue glow passes across the molecular model sphere by sphere and the golden arrow turns slowly, then everything holds still.",
+   "visual_hint": "가상 3D 연구 공간에서 수만 개의 반짝이는 분자 구조가 푸른 스캔 빛을 통과하며 결합력과 반응성이 소수점 단위까지 정교하게 산출되는 장면."
+  },
+  {
+   "subtitle": "그래서 / 유망한 후보만 골라 연구개발 기간과 비용을 줄입니다",
+   "phrases": [
+    "그래서",
+    "유망한 후보만 골라",
+    "연구개발 기간과",
+    "비용을 줄입니다"
+   ],
+   "scene": "The long white lab bench with the six small molecular models on white pedestals. Only the one in the middle glows bright mint-green as the promising candidate, while the others fade to plain grey. Beside the row stand a much smaller brass hourglass and just one short stack of gold coins. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green candidate model glows brighter while the grey models dim further, then everything holds still.",
+   "visual_hint": "화면을 가로지르던 10년짜리 긴 개발 타임라인과 막대한 비용 막대가 핵심 후보 선별과 함께 절반 이하로 경쾌하게 압축되는 인포그래픽."
+  },
+  {
+   "subtitle": "하지만 제약 연구팀이 / 양자 코딩까지 맡기엔 벅차죠",
+   "phrases": [
+    "하지만 제약 연구팀이",
+    "양자 코딩까지",
+    "맡기엔 벅차죠"
+   ],
+   "scene": "The clean pharmaceutical lab late at night, lit only by a small desk lamp. In the upper middle a slim monitor displays dense tangled wavy shapes glowing soft coral-red that cannot be read. Beside it on the white desk the molecular model of glossy spheres sits dim on its small white pedestal. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red shapes on the monitor flicker faintly and the lamp glow dims slightly, then everything holds still.",
+   "visual_hint": "제약 바이오 연구실 회의 테이블, 복잡한 분자 데이터 옆에 낯선 프로그래밍 코드와 도입 장벽을 두고 고심하는 연구진의 모습."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 분자 탐색 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "분자 탐색 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A white desk in the clean pharmaceutical lab in soft morning light. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor displays neat colorful rounded blocks lining up into tidy rows, next to the molecular model of glossy spheres. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "직관적인 바이오 플랫폼 화면에 후보물질 목록을 입력하자, 자동 코딩 창이 분자 선별 계산 코드를 자동으로 완성하는 UI 클로즈업."
+  },
+  {
+   "subtitle": "유망한 후보를 가려내는 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "유망한 후보를 가려내는",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "Close view of the white lab desk. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it on a small white pedestal one molecular model of glossy spheres glows bright mint-green as the chosen candidate, a small brass magnifier resting nearby. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The chosen molecular model glows brighter mint-green and the analysis box pulses softly in step, then everything holds still.",
+   "visual_hint": "자동 생성된 모델이 수만 개 후보물질의 결합력과 독성 위험을 정밀 학습·평가하며, 상위 유망 후보 순위를 깔끔한 카드로 정렬하는 화면."
+  },
+  {
+   "subtitle": "그 결과 / 후보 예측 정확도를 높여 바이오 연구개발을 고도화합니다",
+   "phrases": [
+    "그 결과",
+    "후보 예측 정확도를 높여",
+    "바이오 연구개발을",
+    "고도화합니다"
+   ],
+   "scene": "The bright clean pharmaceutical lab in daylight. On the white desk in the upper middle sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a slim monitor that displays one smooth curve rising steadily, glowing mint-green. The translucent blue-and-white capsule rests in front. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve on the monitor glows brighter at its peak and the capsule shines softly, then everything holds still.",
+   "visual_hint": "밝은 제약 연구실에서 정밀 선별된 상위 후보물질 데이터를 바탕으로 확신에 차 실험을 진행하며 미소 짓는 바이오 연구팀의 모습."
+  },
+  {
+   "subtitle": "십 년 걸리던 신약 연구, / StatUpAI로 앞당기세요",
+   "phrases": [
+    "10년 걸리던 신약 연구,",
+    "StatUpAI로",
+    "앞당기세요"
+   ],
+   "scene": "The pharmaceutical lab in warm morning sunlight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a blank softly glowing slim monitor. In front of it the translucent blue-and-white capsule glows on its small white pedestal next to the small brass hourglass. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The capsule glows warm gold and the analysis box brightens mint-green once, then everything holds still.",
+   "visual_hint": "빛나는 핵심 신약 분자 모형이 미래형 바이오 연구실 풍경과 StatUpAI 로고로 힘차게 이어지는 희망찬 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP26.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e26.json",
+ "read_map": {
+  "10년": "십 년",
+  "1조": "일조"
+ }
+}

@@ -1,0 +1,10 @@
+제출됨 {"name": "s04", "at": "2026-12-08T10:16:25.847Z", "prompt_id": "dc39ce18-de4c-46e2-9e80-cf6236f52af7", "number": 7178, "node_errors": {}}
+기다리는 중 0분째 (prompt_id dc39ce18-de4c-46e2-9e80-cf6236f52af7)
+끝: success, 기다림 포함 136초, 실행 143초
+내려받음: output/elx_js/results/shorts_kit_00011_.mp4
+내려받음: output/elx_js/results/shorts_kit_voice_00011.flac
+내려받음: output/elx_js/results/shorts_kit_bgm_00011.flac
+점검: {"총 길이": {"sec": 35.69, "ok": true}, "소리": {"audio_streams": 1, "ok": true}, "컷 수": {"cutlist": 7, "plan": 7, "ok": true}, "금지 표현": {"hits": [], "ok": true}, "StatUpAi 발음": {"ok": null, "note": "사람 확인 필요(목소리만 flac 의 마지막 컷)"}}
+완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\04_양자_신경망과_고전_신경망이_함께_배우면.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\04_양자_신경망과_고전_신경망이_함께_배우면.mp4', 'card': 'sf67_end1.png', 'audio': 'bgm', 'gain': 0.998, 'bgm_used_sec': 1.312, 'in_sec': 35.688, 'out_sec': 37.688, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'})
+사이클 기록: 종료 코드 0
+마무리 끝

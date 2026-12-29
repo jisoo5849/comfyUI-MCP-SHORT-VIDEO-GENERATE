@@ -1,0 +1,48 @@
+{
+ "prefix": "sf67v/s05",
+ "music": "uplifting corporate electronic, bright plucked synths, steady four on the floor soft kick, warm pads, optimistic and smart, modern tech startup commercial, instrumental, short-form background music",
+ "scenes": [
+  {
+   "frames": 113,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: bright pulses of light move from left to right along the four quantum circuit wires and flash as they pass through each gate box, the wire labels never change. Then the cells of the table flicker one after another as if being searched, and finally one single cell turns bright glowing green and stays lit while the others dim. Sound: soft digital pulses, quick soft ticks, a rising chime when the green cell lights, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"VARIABLE SEARCH\". Below the title, a quantum circuit diagram: four horizontal wires labeled \"q0\", \"q1\", \"q2\", \"q3\" on the left, with square gate boxes marked \"H\" on each wire and vertical lines with dots connecting pairs of wires. Below the circuit, the small heading \"VARIABLES\" above a table of three by two large empty cells with thin white grid lines, the cells filled with soft pale blue, no text and no numbers inside the cells. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s05_k1.png",
+   "seed_offset": 51
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: small dots of light travel along the thin lines of the network, and the three green circles and their green link pulse softly brighter. Sound: soft electronic hum and gentle digital ticks, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"COMBINATIONS\". Below it a large network of many small circles connected by thin lines, and among them three circles drawn bright green and linked by a thicker green line, with the label \"KEY FACTORS\" next to the green circles. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s05_k2.png",
+   "seed_offset": 52
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. The labels 0 and 1 never change. Only the glowing arrow inside the sphere moves: it slowly sweeps around between the top and the bottom, and soft light shimmers along the equator ellipse. Sound: soft electronic hum and gentle digital ticks, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"SUPERPOSITION\". Below it one large sphere drawn in thin lines with an equator ellipse, the label \"0\" at the top pole and the label \"1\" at the bottom pole, and a glowing arrow from the center pointing diagonally up to the right. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s05_k3.png",
+   "seed_offset": 53
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. The single icon below the funnel keeps exactly its size and shape the whole time, it never grows and never changes. Only light moves: small bright cyan dots of light fall from the rows of small icons into the funnel and fade out at its narrow end, then the single icon below glows a little brighter in place and the green check mark gently pulses. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"FEATURE SELECTION\". Below it the label \"VARIABLES\" above three rows of many small square tile icons. Below them a large wide funnel drawn in thin white lines. Below the narrow end of the funnel three larger glowing square tile icons drawn in cyan, and to the right of it, not touching it, a bright green check mark. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s05_k4.png",
+   "seed_offset": 54
+  },
+  {
+   "frames": 121,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only small lights move: small bright cyan dots of light travel down the short arrows between the boxes from the top box to the bottom box, one after another in a steady flow, and stop at the last box. The small icons inside the boxes shimmer softly. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"STATUPAI\". Below it a vertical flowchart of 4 rounded boxes connected by short downward arrows, each box with an icon and a short label: \"DATA\" with a database cylinder icon, \"QUANTUM\" with a small quantum circuit icon of wires with gate squares, \"AI MODEL\" with an atom icon, \"RESULTS\" with a small rising line chart icon. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s05_k5.png",
+   "seed_offset": 55
+  },
+  {
+   "frames": 73,
+   "video": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly. Sound: a calm deep resonant tone, no voice, no speech.",
+   "image": "",
+   "image_file": "sf67_end2.png",
+   "seed_offset": 56
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+  "title": "아리스토텔레스의 도토리",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "작은 도토리 한 알에 / 참나무가 들어 있을까요?",
+      "scene": "A single glossy brown clay acorn sits in the center of a small round stone pedestal covered with soft green moss. Floating just above the acorn is a very faint, translucent mint-green glow shaped like a full oak tree, as if the tree might be hidden inside the acorn. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The translucent oak-shaped glow above the acorn slowly brightens and then fades back to faint, then everything holds still."
+    },
+    {
+      "subtitle": "옛 그리스엔 그런 변화조차 / 없다는 주장이 있었죠",
+      "scene": "Two short plain smooth white marble column fragments stand at the back. Between them, a glossy brown clay acorn rests on a small mossy pedestal. An arrow-shaped clay rail runs from the acorn to the right but is blocked by a gray stone block, and its far end is empty. A small glowing bead sits at the start of the rail beside the acorn. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small glowing bead rolls along the rail from the acorn and stops against the gray stone block, then everything holds still."
+    },
+    {
+      "subtitle": "아리스토텔레스는 이에 맞서 / 가능태를 떠올렸죠",
+      "scene": "Two short plain smooth white marble column fragments stand at the back. Between them, a glossy brown clay acorn rests on a small mossy pedestal, with the arrow-shaped clay rail running to its right. The gray stone block stands tilted at the edge of the rail, and a faint translucent mint-green sprout outline already waits at the end of the rail. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tilted gray stone block tips over off the rail, then everything holds still."
+    },
+    {
+      "subtitle": "아직 아니지만 될 수 있는 힘, / 씨앗 속 나무 같은 것이죠",
+      "scene": "On the left lies a large brown clay acorn cut in half, showing a tiny curled mint-green oak tree inside it. From the acorn, a clay flow diagram runs right along one arrow-shaped rail through three translucent outlines in order of size: a sprout, a young sapling, and a full oak. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The translucent outlines on the rail glow softly one after another from the sprout to the oak, then everything holds still."
+    },
+    {
+      "subtitle": "이천여 년 뒤 하이젠베르크는 / 양자 확률을 가능태에 빗댔죠",
+      "scene": "Two matching round mossy pedestals stand side by side in the upper middle. On the left rests a glossy brown clay acorn ringed by a faint mint halo; on the right rests a transparent glass qubit sphere with a small golden arrow inside, ringed by the same faint mint halo. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint halos around the acorn and the glass sphere brighten softly in the same rhythm, then everything holds still."
+    },
+    {
+      "subtitle": "측정 전엔 가능성으로 있다가 / 재면 하나가 된다고요",
+      "scene": "In the center, a transparent glass qubit sphere with a small golden arrow inside sits on a pedestal. In front of it, a small bar chart of two clear upright tubes holds clay bars, lavender and pale blue, both at the same middle height. To the right stands a small unlit clay lantern facing the sphere. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The lantern lights up, and the lavender bar sinks flat while the pale blue bar rises to the top, then everything holds still."
+    },
+    {
+      "subtitle": "어느 모델이 나을지도 / 재 보기 전엔 가능성이죠",
+      "scene": "Two clear upright tubes, each holding a pale bar at the same middle height, stand side by side. A small cluster of cream clay beads linked by thin sticks, like a neural network, tops the left tube; a transparent glass qubit sphere with a small golden arrow inside tops the right. Between them sits a short stack of round clay data discs with a tiny oak seedling. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Both bars bob up and down a little, in turn, and stop at the same height, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 묘목 기록에 / 양자·기존 모델을 대 봐요",
+      "scene": "At the back stands a small rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front stand two clear tubes with low pale bars; a cream bead cluster before the left tube, and a larger transparent glass qubit sphere with a small golden arrow inside before the right tube. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The bars in the two tubes rise to different heights, and the taller bar glows mint, then everything holds still."
+    },
+    {
+      "subtitle": "잘 자랄 묘목을 고르는 / AI 모델이 더 정확해지죠",
+      "scene": "Young oak seedlings stand on soil ridges behind two wooden grid trays of three cells, each holding one seedling: two sturdy green and one drooping brown. In the gray-rimmed left tray all three cells have chunky green clay checks, the drooping one's soil glowing coral; in the mint-rimmed right tray the sturdy two have green checks and the drooping one a chunky red clay cross. A few acorns lie beside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The green checks and the red cross on the mint-rimmed right tray light up one after another while the left tray stays dull, then everything holds still."
+    }
+  ]
+}

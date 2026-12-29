@@ -1,0 +1,51 @@
+{
+  "title": "두 봉우리 분포를 닮아 가는 양자 학습",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "똑같이 준비한 큐비트도 / 잴 때마다 왜 다를까요?",
+      "scene": "In the upper middle floats a transparent glass qubit sphere with a small golden arrow inside, with two small golden beads hanging just beneath it. Below sits a wooden tray with two compartments; the left compartment holds many golden clay beads, the right one holds only a few. Pale sky-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two hanging golden beads drop one after another, one into the left compartment and one into the right compartment, then everything holds still."
+    },
+    {
+      "subtitle": "백 년 전 물리학자 보른은 / 전자의 충돌을 셈했어요",
+      "scene": "An old wooden lab bench in soft amber light. On the left, a small brass tube points to the right, a glowing blue bead resting at its open end. In the center sits a round clay atomic nucleus, and a half circle of small empty glass cups stands evenly around it on the far side. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing blue bead flies out of the brass tube, strikes the clay nucleus, and bounces away at a slant, then everything holds still."
+    },
+    {
+      "subtitle": "전자가 어디로 튈지는 / 확률로만 말할 수 있었죠",
+      "scene": "In the center, the round clay atomic nucleus with a half circle of small glass cups around it on an old wooden bench. Faint dotted clay arrows fan out from the nucleus, one toward every cup, and the glowing blue bead rests off to one side near a cup. Soft amber background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A faint blue ripple spreads out from the nucleus in a fan shape and reaches every glass cup, then everything holds still."
+    },
+    {
+      "subtitle": "물결 높이로 본 확률을 / 각주에서 그 제곱으로 고쳤죠",
+      "scene": "At the top, the round clay nucleus with two sky-blue clay wave ribbons flowing down from it: the left ribbon has large, tall waves, the right one has small, low waves. Under each ribbon, on a bright grid board, stands one short rounded golden clay bar; the left bar is only slightly taller than the right, matching the wave heights. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The left golden bar shoots up far higher while the right one barely grows, then everything holds still."
+    },
+    {
+      "subtitle": "아인슈타인은 신이 주사위를 / 던지지 않는다며 맞섰죠",
+      "scene": "A wooden balance scale stands in the center against a soft amber background. On the left pan, one solid golden clay ball rests firmly in a small wooden cradle. On the right pan stand three small glass cups, each holding a faint sky-blue ripple of light, and the scale beam is level. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beam tips toward the golden ball, then swings back toward the cups and settles level, then everything holds still."
+    },
+    {
+      "subtitle": "측정을 거듭하면 결과는 / 보른 규칙을 따라요",
+      "scene": "A bright grid board with a row of five narrow upright wooden bins, open at the front. Above them arcs a pale-blue clay outline curve, highest over the middle bin and lower toward both ends. Each bin holds a short stack of golden clay beads at its bottom. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead stacks in all five bins rise together until each top touches the pale-blue outline curve, then everything holds still."
+    },
+    {
+      "subtitle": "보른 이름을 딴 양자 회로는 / 봉우리 둘인 데이터도 닮아요",
+      "scene": "On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. On the right, two light grid boards stacked one above the other: the upper board shows brown bean columns forming two clear peaks; the lower board shows golden bead columns forming one peak on the left and a row of very short columns on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The short golden bead columns on the lower board grow halfway into a low second peak, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 잰 결과가 / 데이터 분포를 따르게 해요",
+      "scene": "At the bottom center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A rail of brown beans runs into it from the left. Above, a grid board shows two peaks of hollow brown bean outlines; inside each outline stands a shorter golden bead column topped by a small coral clay piece. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden columns rise to fill each brown bean outline, pushing the coral pieces out, then everything holds still."
+    },
+    {
+      "subtitle": "평균에 묻힌 봉우리를 살려 / SCI급 논문 결과를 다져요",
+      "scene": "A large easel with a bare wooden panel fills the upper middle, holding two side-by-side plates of brown bean columns in two peaks: on the left one gray bell curve arches over the valley, on the right a mint-green curve hugs both peaks. Below sits a small rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the mint-green curve on the right plate brightens softly while the gray curve stays dull, then everything holds still."
+    }
+  ]
+}

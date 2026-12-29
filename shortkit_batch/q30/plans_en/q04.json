@@ -1,0 +1,41 @@
+{
+  "title": "이중 슬릿, 쌓여야 보이는 무늬",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "전자를 하나씩 두 틈으로 보내면 / 어떤 무늬가 남을까요?",
+      "scene": "A large clay double-slit setup fills the upper half of the frame: on the left, a short, stubby brass nozzle on a small clay block; in the middle, an upright wooden board with two narrow vertical slits, faint mint ripple rings spreading from both slits; on the right, an empty upright navy-blue screen. One pea-sized, brightly glowing mint bead floats just in front of the nozzle. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The glowing mint bead drifts into the wooden board and fades away as one bright mint dot appears on the navy screen, then everything holds still."
+    },
+    {
+      "subtitle": "처음엔 흩어진 점이었지만 / 쌓일수록 간섭 줄무늬가 돼요",
+      "scene": "The same clay setup: the stubby brass nozzle on the left, the wooden board with two vertical slits in the middle, the navy-blue screen on the right. Many tiny glowing dots are scattered on the screen, just beginning to form faint bright and dark vertical stripes. Below the screen, a row of short mint clay bars, tallest in the center, alternating high and low, shorter toward both ends. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint bars below the screen all grow taller together, keeping their shape, then everything holds still."
+    },
+    {
+      "subtitle": "양자 계산도 한 번 잰 값은 / 확률이라 분포로 쌓아 읽어요",
+      "scene": "On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, beside a transparent glass qubit sphere with a small golden arrow inside. On the right, four glass tubes stand in a row like a bar chart, three clear and one mint-tinted, each half-filled with tiny glowing mint beads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Tiny glowing mint beads pile up inside the mint-tinted tube only until it is the tallest, while the three clear tubes stay half-filled, then everything holds still."
+    },
+    {
+      "subtitle": "이처럼 StatUpAi도 / 쌓인 데이터의 분포를 읽어요",
+      "scene": "A clay flow diagram: on the left, a loose heap of tiny pale white and mint beads; an arrow-shaped rail leads to, in the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of the box, a light grid board holds a low bell-shaped hill of beads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Tiny beads drop one by one from the front of the analysis box onto the grid board, and the bell-shaped hill grows taller, then everything holds still."
+    },
+    {
+      "subtitle": "쌓인 분포의 모양을 보고 / 거기 맞는 통계 검정을 골라요",
+      "scene": "Above, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front, a bell-shaped bead hill on a light grid board. On the left, a wooden tray with three cells holding simple tiles: a bell curve, bars, dots; a green check sits only on the bell-curve cell. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the checked bell-curve tile in the tray glows softly mint, then everything holds still."
+    },
+    {
+      "subtitle": "분포에 맞는 검정을 쓰니 / 결론이 더 정확해져요",
+      "scene": "Two identical round targets side by side. Left: a gray clay computer with a blank gray screen and no keyboard, its target with gray darts loosely scattered, several far from the center. Right: a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, its target with mint darts close around the center. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. One more mint dart lands close to the center of the right target, then everything holds still."
+    },
+    {
+      "subtitle": "이렇게 얻은 정확한 결과를 / SCI급 논문 원고에 담아요",
+      "scene": "A slim stack of completely blank white manuscript pages with no lines, held at the top by a small gold clip. Beside it, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Between the box and the stack, a short clay ramp with a small card showing a smooth mint bell curve resting at its top. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint bell-curve card slides down the short ramp onto the top page of the manuscript stack and settles, then everything holds still."
+    }
+  ]
+}

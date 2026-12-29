@@ -1,0 +1,51 @@
+{
+  "title": "정확한 양자 모델, 근거까지 보여 준다",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "여럿이 함께 낸 결과에서 / 각자 몫은 얼마일까요?",
+      "scene": "On a clean tabletop, a low wooden stand holds a finished tower of three stacked clay blocks: a sky-blue block at the bottom, a yellow block in the middle, and a brown block on top. Beside the tower lies a plain round gray clay disc, smooth and not yet cut into pieces. Soft cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three blocks of the tower glow softly one after another from bottom to top, then everything holds still."
+    },
+    {
+      "subtitle": "수학자 섀플리가 칠십여 년 전 / 그 답을 냈어요",
+      "scene": "On an old wooden desk, a small brass oil lamp with a soft flame casts a warm glow over the same tower of sky-blue, yellow, and brown clay blocks on its wooden stand. In front of the tower lie three clay pie slices of different sizes in sky-blue, yellow, and brown, set slightly apart from each other. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three colored slices slide together into one round pie chart, then everything holds still."
+    },
+    {
+      "subtitle": "한 명씩 오는 순서를 다 바꿔 / 보탠 몫을 평균 냈죠",
+      "scene": "On the left, three small clay towers stand in a row, each stacked from the same sky-blue, yellow, and brown blocks: the left tower has sky-blue at the bottom, the middle tower has yellow at the bottom, the right tower has brown at the bottom. Three short clay arrows lead from the towers into one round pie chart on the right with three slices in sky-blue, yellow, and brown. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Soft light travels along the three arrows into the pie chart, which glows once, then everything holds still."
+    },
+    {
+      "subtitle": "훗날 이 셈법은 / AI의 답을 풀이하는 데 쓰였죠",
+      "scene": "On the left, three small clay beads in sky-blue, yellow, and brown sit on short rails leading into a small lattice of white clay beads joined by thin sticks, arranged in three layers like a network diagram. On the right stands an upright bright grid board bar chart with three short stubs in the same sky-blue, yellow, and brown. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The three bars grow upward one by one from left to right, each to a clearly different height, then everything holds still."
+    },
+    {
+      "subtitle": "양자 모델도 고전 AI처럼 / 속을 들여다보기 어려웠죠",
+      "scene": "Two domes side by side on a tabletop. On the left, a frosted glass dome shows only the blurry outline of a small lattice of white clay beads joined by thin sticks. On the right, a round opaque black clay dome on a low base with a transparent glass qubit sphere with a small golden arrow inside resting on top; a faint golden glow leaks from under its rim. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden glow under the black dome's rim brightens once and fades, while both domes stay shut, then everything holds still."
+    },
+    {
+      "subtitle": "연구자들은 양자 회로 부품마다 / 보탠 몫을 쟀어요",
+      "scene": "In the center, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. In front of the chip, a short rail links gold, purple, and navy blue blocks, with a transparent glass qubit sphere with a small golden arrow inside on the rail. On the right, a bar chart board with stubs in the same three colors. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The gold, purple, and navy blue bars grow upward one by one, each to a clearly different height, then everything holds still."
+    },
+    {
+      "subtitle": "데이터에 쓰면 예측이 / 엉뚱한 데 기댔는지도 보여요",
+      "scene": "On the left, in a row: a sky-blue water drop, a smooth plain yellow clay sun disc, a small brown clay mound of soil, and a lumpy coral clay blob. On the right lies a round clay pie chart with four slices in sky-blue, yellow, brown, and coral, the coral slice by far the largest. Soft cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The large coral slice slides slightly out of the pie chart and glows, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 양자 모델 예측도 / 요인별 몫으로 짚어요",
+      "scene": "In the center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it; a rail of sky-blue, yellow, brown, and coral beads enters the box. On the right, four short matching clay bars. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The four bars rise one by one, and the coral bar stands out tallest of all, then everything holds still."
+    },
+    {
+      "subtitle": "엉뚱한 요인을 덜어 내면 / 온실 수확 AI가 더 정확히 내다봐요",
+      "scene": "In the back, a small clay greenhouse full of green tomato vines. In front, an upright bright grid board line chart with white clay dots: a gray clay line wanders far from the dots, and a raised mint-green line runs right along the dots. To the left, the coral blob lies flattened and pushed aside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small glowing bead travels along the mint-green line from left to right, then everything holds still."
+    }
+  ]
+}

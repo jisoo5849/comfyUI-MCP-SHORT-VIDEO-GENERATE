@@ -1,0 +1,1069 @@
+{
+ "1": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "Wan 2.2 I2V 고노이즈"
+  }
+ },
+ "2": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+   "weight_dtype": "default"
+  },
+  "_meta": {
+   "title": "Wan 2.2 I2V 저노이즈"
+  }
+ },
+ "3": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "1",
+    0
+   ],
+   "lora_name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+   "strength_model": 1.0
+  },
+  "_meta": {
+   "title": "4스텝 LoRA (고)"
+  }
+ },
+ "4": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "2",
+    0
+   ],
+   "lora_name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+   "strength_model": 1.0
+  },
+  "_meta": {
+   "title": "4스텝 LoRA (저)"
+  }
+ },
+ "5": {
+  "class_type": "ModelSamplingSD3",
+  "inputs": {
+   "model": [
+    "3",
+    0
+   ],
+   "shift": 5.0
+  },
+  "_meta": {
+   "title": "shift 5 (고)"
+  }
+ },
+ "6": {
+  "class_type": "ModelSamplingSD3",
+  "inputs": {
+   "model": [
+    "4",
+    0
+   ],
+   "shift": 5.0
+  },
+  "_meta": {
+   "title": "shift 5 (저)"
+  }
+ },
+ "7": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+   "type": "wan",
+   "device": "default"
+  },
+  "_meta": {
+   "title": "글 인코더 umt5"
+  }
+ },
+ "8": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "wan_2.1_vae.safetensors"
+  },
+  "_meta": {
+   "title": "Wan VAE"
+  }
+ },
+ "9": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "色调艳丽，过曝，静态，细节模糊不清，字幕，风格，作品，画作，画面，静止，整体发灰，最差质量，低质量，JPEG压缩残留，丑陋的，残缺的，camera movement, zoom, new text, changing letters, distorted text",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "부정 글"
+  }
+ },
+ "101": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s01_k1.png"
+  },
+  "_meta": {
+   "title": "장면1: 고른 그림"
+  }
+ },
+ "102": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. The labels never change. Only the stopwatch hands move: the hand of the left stopwatch turns very slowly, the hand of the right stopwatch turns quickly once and stops, and the green check mark gently pulses brighter.",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 움직임 글"
+  }
+ },
+ "103": {
+  "class_type": "WanImageToVideo",
+  "inputs": {
+   "positive": [
+    "102",
+    0
+   ],
+   "negative": [
+    "9",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 97,
+   "batch_size": 1,
+   "start_image": [
+    "101",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 첫 프레임 → 영상 판"
+  }
+ },
+ "104": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "5",
+    0
+   ],
+   "add_noise": "enable",
+   "noise_seed": 20261218,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "103",
+    0
+   ],
+   "negative": [
+    "103",
+    1
+   ],
+   "latent_image": [
+    "103",
+    2
+   ],
+   "start_at_step": 0,
+   "end_at_step": 2,
+   "return_with_leftover_noise": "enable"
+  },
+  "_meta": {
+   "title": "장면1: 고노이즈 2스텝"
+  }
+ },
+ "105": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "6",
+    0
+   ],
+   "add_noise": "disable",
+   "noise_seed": 0,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "103",
+    0
+   ],
+   "negative": [
+    "103",
+    1
+   ],
+   "latent_image": [
+    "104",
+    0
+   ],
+   "start_at_step": 2,
+   "end_at_step": 10000,
+   "return_with_leftover_noise": "disable"
+  },
+  "_meta": {
+   "title": "장면1: 저노이즈 2스텝"
+  }
+ },
+ "106": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "105",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면1: 프레임 풀기"
+  }
+ },
+ "107": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "106",
+    0
+   ],
+   "fps": 16.0
+  },
+  "_meta": {
+   "title": "장면1: 영상 (16fps)"
+  }
+ },
+ "108": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "107",
+    0
+   ],
+   "filename_prefix": "sf67wan/s01/scene1",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "장면1: 저장"
+  }
+ },
+ "201": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s01_k2.png"
+  },
+  "_meta": {
+   "title": "장면2: 고른 그림"
+  }
+ },
+ "202": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: small glowing cyan dots of light travel along the arrows from the CLASSICAL ML box to the QUANTUM box and back again, then flow down the arrows into the HYBRID MODEL box.",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 움직임 글"
+  }
+ },
+ "203": {
+  "class_type": "WanImageToVideo",
+  "inputs": {
+   "positive": [
+    "202",
+    0
+   ],
+   "negative": [
+    "9",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 89,
+   "batch_size": 1,
+   "start_image": [
+    "201",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 첫 프레임 → 영상 판"
+  }
+ },
+ "204": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "5",
+    0
+   ],
+   "add_noise": "enable",
+   "noise_seed": 20261219,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "203",
+    0
+   ],
+   "negative": [
+    "203",
+    1
+   ],
+   "latent_image": [
+    "203",
+    2
+   ],
+   "start_at_step": 0,
+   "end_at_step": 2,
+   "return_with_leftover_noise": "enable"
+  },
+  "_meta": {
+   "title": "장면2: 고노이즈 2스텝"
+  }
+ },
+ "205": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "6",
+    0
+   ],
+   "add_noise": "disable",
+   "noise_seed": 0,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "203",
+    0
+   ],
+   "negative": [
+    "203",
+    1
+   ],
+   "latent_image": [
+    "204",
+    0
+   ],
+   "start_at_step": 2,
+   "end_at_step": 10000,
+   "return_with_leftover_noise": "disable"
+  },
+  "_meta": {
+   "title": "장면2: 저노이즈 2스텝"
+  }
+ },
+ "206": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "205",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면2: 프레임 풀기"
+  }
+ },
+ "207": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "206",
+    0
+   ],
+   "fps": 16.0
+  },
+  "_meta": {
+   "title": "장면2: 영상 (16fps)"
+  }
+ },
+ "208": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "207",
+    0
+   ],
+   "filename_prefix": "sf67wan/s01/scene2",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "장면2: 저장"
+  }
+ },
+ "301": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s01_k3.png"
+  },
+  "_meta": {
+   "title": "장면3: 고른 그림"
+  }
+ },
+ "302": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: bright pulses of light move from left to right along the four quantum circuit wires and flash as they pass through each gate box, the wire labels q0, q1, q2, q3 never change. Then in the bar chart, seven of the eight bars smoothly shrink down to almost nothing while one bar grows tall and turns bright green, standing out clearly.",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 움직임 글"
+  }
+ },
+ "303": {
+  "class_type": "WanImageToVideo",
+  "inputs": {
+   "positive": [
+    "302",
+    0
+   ],
+   "negative": [
+    "9",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 89,
+   "batch_size": 1,
+   "start_image": [
+    "301",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 첫 프레임 → 영상 판"
+  }
+ },
+ "304": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "5",
+    0
+   ],
+   "add_noise": "enable",
+   "noise_seed": 20261220,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "303",
+    0
+   ],
+   "negative": [
+    "303",
+    1
+   ],
+   "latent_image": [
+    "303",
+    2
+   ],
+   "start_at_step": 0,
+   "end_at_step": 2,
+   "return_with_leftover_noise": "enable"
+  },
+  "_meta": {
+   "title": "장면3: 고노이즈 2스텝"
+  }
+ },
+ "305": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "6",
+    0
+   ],
+   "add_noise": "disable",
+   "noise_seed": 0,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "303",
+    0
+   ],
+   "negative": [
+    "303",
+    1
+   ],
+   "latent_image": [
+    "304",
+    0
+   ],
+   "start_at_step": 2,
+   "end_at_step": 10000,
+   "return_with_leftover_noise": "disable"
+  },
+  "_meta": {
+   "title": "장면3: 저노이즈 2스텝"
+  }
+ },
+ "306": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "305",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면3: 프레임 풀기"
+  }
+ },
+ "307": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "306",
+    0
+   ],
+   "fps": 16.0
+  },
+  "_meta": {
+   "title": "장면3: 영상 (16fps)"
+  }
+ },
+ "308": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "307",
+    0
+   ],
+   "filename_prefix": "sf67wan/s01/scene3",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "장면3: 저장"
+  }
+ },
+ "401": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s01_k4.png"
+  },
+  "_meta": {
+   "title": "장면4: 고른 그림"
+  }
+ },
+ "402": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only small lights move: small bright cyan dots of light travel down the short arrows between the boxes from the top box to the bottom box, one after another in a steady flow, and stop at the last box. The small icons inside the boxes shimmer softly.",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 움직임 글"
+  }
+ },
+ "403": {
+  "class_type": "WanImageToVideo",
+  "inputs": {
+   "positive": [
+    "402",
+    0
+   ],
+   "negative": [
+    "9",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 89,
+   "batch_size": 1,
+   "start_image": [
+    "401",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 첫 프레임 → 영상 판"
+  }
+ },
+ "404": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "5",
+    0
+   ],
+   "add_noise": "enable",
+   "noise_seed": 20261221,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "403",
+    0
+   ],
+   "negative": [
+    "403",
+    1
+   ],
+   "latent_image": [
+    "403",
+    2
+   ],
+   "start_at_step": 0,
+   "end_at_step": 2,
+   "return_with_leftover_noise": "enable"
+  },
+  "_meta": {
+   "title": "장면4: 고노이즈 2스텝"
+  }
+ },
+ "405": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "6",
+    0
+   ],
+   "add_noise": "disable",
+   "noise_seed": 0,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "403",
+    0
+   ],
+   "negative": [
+    "403",
+    1
+   ],
+   "latent_image": [
+    "404",
+    0
+   ],
+   "start_at_step": 2,
+   "end_at_step": 10000,
+   "return_with_leftover_noise": "disable"
+  },
+  "_meta": {
+   "title": "장면4: 저노이즈 2스텝"
+  }
+ },
+ "406": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "405",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면4: 프레임 풀기"
+  }
+ },
+ "407": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "406",
+    0
+   ],
+   "fps": 16.0
+  },
+  "_meta": {
+   "title": "장면4: 영상 (16fps)"
+  }
+ },
+ "408": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "407",
+    0
+   ],
+   "filename_prefix": "sf67wan/s01/scene4",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "장면4: 저장"
+  }
+ },
+ "501": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_s01_k5.png"
+  },
+  "_meta": {
+   "title": "장면5: 고른 그림"
+  }
+ },
+ "502": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: a thin line of light slowly sweeps down the document page from top to bottom, and the small bar chart on the page shimmers softly.",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 움직임 글"
+  }
+ },
+ "503": {
+  "class_type": "WanImageToVideo",
+  "inputs": {
+   "positive": [
+    "502",
+    0
+   ],
+   "negative": [
+    "9",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 109,
+   "batch_size": 1,
+   "start_image": [
+    "501",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 첫 프레임 → 영상 판"
+  }
+ },
+ "504": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "5",
+    0
+   ],
+   "add_noise": "enable",
+   "noise_seed": 20261222,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "503",
+    0
+   ],
+   "negative": [
+    "503",
+    1
+   ],
+   "latent_image": [
+    "503",
+    2
+   ],
+   "start_at_step": 0,
+   "end_at_step": 2,
+   "return_with_leftover_noise": "enable"
+  },
+  "_meta": {
+   "title": "장면5: 고노이즈 2스텝"
+  }
+ },
+ "505": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "6",
+    0
+   ],
+   "add_noise": "disable",
+   "noise_seed": 0,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "503",
+    0
+   ],
+   "negative": [
+    "503",
+    1
+   ],
+   "latent_image": [
+    "504",
+    0
+   ],
+   "start_at_step": 2,
+   "end_at_step": 10000,
+   "return_with_leftover_noise": "disable"
+  },
+  "_meta": {
+   "title": "장면5: 저노이즈 2스텝"
+  }
+ },
+ "506": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "505",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면5: 프레임 풀기"
+  }
+ },
+ "507": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "506",
+    0
+   ],
+   "fps": 16.0
+  },
+  "_meta": {
+   "title": "장면5: 영상 (16fps)"
+  }
+ },
+ "508": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "507",
+    0
+   ],
+   "filename_prefix": "sf67wan/s01/scene5",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "장면5: 저장"
+  }
+ },
+ "601": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "sf67_end1.png"
+  },
+  "_meta": {
+   "title": "장면6: 고른 그림"
+  }
+ },
+ "602": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "text": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly.",
+   "clip": [
+    "7",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 움직임 글"
+  }
+ },
+ "603": {
+  "class_type": "WanImageToVideo",
+  "inputs": {
+   "positive": [
+    "602",
+    0
+   ],
+   "negative": [
+    "9",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ],
+   "width": 704,
+   "height": 1280,
+   "length": 17,
+   "batch_size": 1,
+   "start_image": [
+    "601",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 첫 프레임 → 영상 판"
+  }
+ },
+ "604": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "5",
+    0
+   ],
+   "add_noise": "enable",
+   "noise_seed": 20261223,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "603",
+    0
+   ],
+   "negative": [
+    "603",
+    1
+   ],
+   "latent_image": [
+    "603",
+    2
+   ],
+   "start_at_step": 0,
+   "end_at_step": 2,
+   "return_with_leftover_noise": "enable"
+  },
+  "_meta": {
+   "title": "장면6: 고노이즈 2스텝"
+  }
+ },
+ "605": {
+  "class_type": "KSamplerAdvanced",
+  "inputs": {
+   "model": [
+    "6",
+    0
+   ],
+   "add_noise": "disable",
+   "noise_seed": 0,
+   "steps": 4,
+   "cfg": 1.0,
+   "sampler_name": "euler",
+   "scheduler": "simple",
+   "positive": [
+    "603",
+    0
+   ],
+   "negative": [
+    "603",
+    1
+   ],
+   "latent_image": [
+    "604",
+    0
+   ],
+   "start_at_step": 2,
+   "end_at_step": 10000,
+   "return_with_leftover_noise": "disable"
+  },
+  "_meta": {
+   "title": "장면6: 저노이즈 2스텝"
+  }
+ },
+ "606": {
+  "class_type": "VAEDecode",
+  "inputs": {
+   "samples": [
+    "605",
+    0
+   ],
+   "vae": [
+    "8",
+    0
+   ]
+  },
+  "_meta": {
+   "title": "장면6: 프레임 풀기"
+  }
+ },
+ "607": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "606",
+    0
+   ],
+   "fps": 16.0
+  },
+  "_meta": {
+   "title": "장면6: 영상 (16fps)"
+  }
+ },
+ "608": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "607",
+    0
+   ],
+   "filename_prefix": "sf67wan/s01/scene6",
+   "format": "auto",
+   "format.codec": "auto"
+  },
+  "_meta": {
+   "title": "장면6: 저장"
+  }
+ }
+}

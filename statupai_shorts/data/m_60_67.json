@@ -1,0 +1,390 @@
+{
+ "s60_k1": {
+  "layout": "dashed rectangle boundary with server/database/padlock inside, crossed-out cloud outside",
+  "expected_text": [
+   "SECURE AND SMART",
+   "SERVER",
+   "INTERNAL NETWORK"
+  ],
+  "auto": {}
+ },
+ "s60_k2": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s60_k3": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM POWER",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {}
+ },
+ "s60_k4": {
+  "layout": "vertical checklist rows with green checks",
+  "expected_text": [
+   "BOTH",
+   "SECURITY",
+   "ACCURACY",
+   "AUTOMATION"
+  ],
+  "auto": {}
+ },
+ "s60_k5": {
+  "layout": "server in center, six monitors around it",
+  "expected_text": [
+   "YOUR NETWORK",
+   "SERVER"
+  ],
+  "auto": {}
+ },
+ "s61_k1": {
+  "layout": "server in center, six monitors around it",
+  "expected_text": [
+   "UNIVERSITY LAB",
+   "SERVER"
+  ],
+  "auto": {}
+ },
+ "s61_k2": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "THESIS DATA",
+   "SURVEY",
+   "STATS",
+   "FIGURES",
+   "THESIS"
+  ],
+  "auto": {}
+ },
+ "s61_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s61_k4": {
+  "layout": "two boxes in a loop + a falling curve chart",
+  "expected_text": [
+   "QUANTUM ML",
+   "CLASSICAL NN",
+   "QNN",
+   "ERROR",
+   "LOOP"
+  ],
+  "auto": {}
+ },
+ "s61_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "THESIS READY",
+   "PAPER"
+  ],
+  "auto": {}
+ },
+ "s62_k1": {
+  "layout": "dashed rectangle boundary with server/database/padlock inside, crossed-out cloud outside",
+  "expected_text": [
+   "HOSPITAL RESEARCH",
+   "HOSPITAL",
+   "INTERNAL NETWORK"
+  ],
+  "auto": {}
+ },
+ "s62_k2": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "CLINICAL STUDY",
+   "CLINICAL DATA",
+   "STATS",
+   "DIAGNOSIS"
+  ],
+  "auto": {}
+ },
+ "s62_k3": {
+  "layout": "two stacked plot panels with dots, arrow between",
+  "expected_text": [
+   "QUANTUM DIAGNOSIS",
+   "PATIENTS",
+   "QUANTUM SPACE"
+  ],
+  "auto": {}
+ },
+ "s62_k4": {
+  "layout": "network of circles with three green circles and a label",
+  "expected_text": [
+   "BIOMARKER",
+   "NEW MARKER"
+  ],
+  "auto": {}
+ },
+ "s62_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "SCI PAPER",
+   "MANUSCRIPT"
+  ],
+  "auto": {}
+ },
+ "s63_k1": {
+  "layout": "server in center, six monitors around it",
+  "expected_text": [
+   "R&D CENTER",
+   "SERVER"
+  ],
+  "auto": {}
+ },
+ "s63_k2": {
+  "layout": "an icon above a 2x2 table (second row green)",
+  "expected_text": [
+   "TEAM POWER",
+   "BEFORE",
+   "FEW EXPERTS",
+   "NOW",
+   "EVERYONE"
+  ],
+  "auto": {}
+ },
+ "s63_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s63_k4": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM ACCURACY",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {}
+ },
+ "s63_k5": {
+  "layout": "2x2 dashboard tiles",
+  "expected_text": [
+   "DECISIONS",
+   "CHART",
+   "STATS",
+   "MODEL",
+   "REPORT"
+  ],
+  "auto": {}
+ },
+ "s64_k1": {
+  "layout": "dashed rectangle boundary with server/database/padlock inside, crossed-out cloud outside",
+  "expected_text": [
+   "PUBLIC SECTOR",
+   "SERVER",
+   "INTERNAL NETWORK"
+  ],
+  "auto": {}
+ },
+ "s64_k2": {
+  "layout": "server in center, six monitors around it",
+  "expected_text": [
+   "SHARED SERVER",
+   "SERVER"
+  ],
+  "auto": {}
+ },
+ "s64_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s64_k4": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "POLICY DATA",
+   "DATA",
+   "ANALYZE",
+   "REPORT"
+  ],
+  "auto": {}
+ },
+ "s64_k5": {
+  "layout": "vertical checklist rows with green checks",
+  "expected_text": [
+   "TRUSTED",
+   "CLOSED NETWORK",
+   "ACCURATE",
+   "AUTOMATIC"
+  ],
+  "auto": {}
+ },
+ "s65_k1": {
+  "layout": "server in center, six monitors around it",
+  "expected_text": [
+   "FOR EVERYONE",
+   "STATUPAI"
+  ],
+  "auto": {}
+ },
+ "s65_k2": {
+  "layout": "software window: upload icon, big button with cursor, small bar chart",
+  "expected_text": [
+   "EASY",
+   "RUN"
+  ],
+  "auto": {}
+ },
+ "s65_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s65_k4": {
+  "layout": "one big sphere with 0 at top and 1 at bottom",
+  "expected_text": [
+   "QUANTUM FOR ALL",
+   "0",
+   "1"
+  ],
+  "auto": {}
+ },
+ "s65_k5": {
+  "layout": "2x2 dashboard tiles",
+  "expected_text": [
+   "DATA DECISIONS",
+   "CHART",
+   "STATS",
+   "MODEL",
+   "REPORT"
+  ],
+  "auto": {}
+ },
+ "s66_k1": {
+  "layout": "software window: upload icon, big button with cursor, small bar chart",
+  "expected_text": [
+   "START NOW",
+   "START"
+  ],
+  "auto": {}
+ },
+ "s66_k2": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "4 STEPS",
+   "CLEAN DATA",
+   "STATS",
+   "VISUALIZE",
+   "AI MODEL"
+  ],
+  "auto": {}
+ },
+ "s66_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s66_k4": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM INSIDE",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {}
+ },
+ "s66_k5": {
+  "layout": "two stopwatches with labels, green check under the right one",
+  "expected_text": [
+   "3 MINUTES",
+   "BEFORE",
+   "3 MIN"
+  ],
+  "auto": {}
+ },
+ "s67_k1": {
+  "layout": "network of circles with three green circles and a label",
+  "expected_text": [
+   "ELIXIR",
+   "SOLUTION"
+  ],
+  "auto": {}
+ },
+ "s67_k2": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {}
+ },
+ "s67_k3": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM ML",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {}
+ },
+ "s67_k4": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "ANY FIELD",
+   "DATA",
+   "STATUPAI",
+   "ANSWER"
+  ],
+  "auto": {}
+ },
+ "s67_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "VALUE",
+   "INSIGHT"
+  ],
+  "auto": {}
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "q01": [
+  {
+   "id": "q01-c9-rings-and-hill",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 현장·구도 겹침",
+   "issue": "q01 컷 9 '모래빛 언덕 위 통신탑 셋 + 구슬 기둥 꼭대기에 민트 고리'는 두 편과 겹친다. (1) q11 c9 의 '컵 더미 꼭대기에 민트 고리가 딱 얹힘'과 q16 c9 의 '짐 더미 꼭대기에 민트 막대가 닿음'처럼 '쌓인 기둥 + 꼭대기 표식' 꼴이 같다. (2) q20 c9 의 '초록 언덕 위 하얀 풍력 발전기 셋 한 줄'과 '언덕 위 높은 구조물 셋이 한 줄로 선' 구도가 같다. 게다가 q01 의 상징인 태극 진홍·검정이 결말에 나오지 않는다.",
+   "suggestion": "q01 컷 9 를 바꾼다. 예: 작은 클레이 마을 가운데 통신탑 하나가 서 있고, 진홍·검정 두 가닥 케이블이 탑으로 들어간다. 탑에서 퍼지는 민트 신호 부채꼴이 불 켜진 집들에 꼭 맞게 닿는다. 구슬 기둥과 고리는 쓰지 않고, 탑을 셋 줄 세우지 않는다. 움직임: '민트 신호 부채꼴이 집마다 차례로 닿은 뒤 멈춤'. 회색 비교는 이미 컷 8 에 있다."
+  }
+ ],
+ "q03": [
+  {
+   "id": "q03-c9",
+   "cut": 9,
+   "severity": "should",
+   "kind": "작은 차이에 기댄 비교",
+   "issue": "결말 비교가 세 칸 쟁반 둘에서 '시든 묘목 칸에 체크가 있나 없나' 하나에 걸려 있다. 경량판(4스텝)은 칸마다 체크를 놓는 일이 불안정해서, 두 쟁반이 똑같이 나오면 장점 결말이 사라진다.",
+   "suggestion": "민트 테 쟁반의 시든 묘목 칸에 굵은 빨간 클레이 가위표를 놓아 차이를 크게 한다. 예: '...in the mint-rimmed right tray the two sturdy seedlings have chunky green checks and the drooping one has a chunky red clay cross.' 회색 쟁반은 세 칸 모두 초록 체크(시든 칸 흙은 산호빛)로 둔다."
+  },
+  {
+   "id": "q03-c8",
+   "cut": 8,
+   "severity": "should",
+   "kind": "소품 과다·결과 불명",
+   "issue": "소품이 6개를 넘는다(상자, 레일, 원판 더미, 관 둘, 신경망 묶음, 양자 구슬). 투명 유리 구슬도 상자 뚜껑과 앞쪽에 둘이라 헷갈린다. motion은 '서로 다른 높이로'만 써서 어느 쪽이 골라졌는지 안 보이고, 컷 9 '더 정확해짐'으로 넘어가는 다리가 약하다.",
+   "suggestion": "원판 더미와 레일을 빼고 상자·관 둘·앞 기호 둘만 남긴다. motion은 쪽을 정하지 않고 결과만 보이게 한다(양자 오해를 피함). 예: 'The bars in the two tubes rise to different heights, and the taller bar glows mint, then everything holds still.'"
+  },
+  {
+   "id": "q03-c6",
+   "cut": 6,
+   "severity": "should",
+   "kind": "자막 뜻 미표현",
+   "issue": "자막은 '재면 하나가 된다'인데 등불이 처음부터 켜져 있어, 재는 순간이 사건으로 보이지 않는다. 막대가 저절로 바뀌는 것처럼 읽힌다.",
+   "suggestion": "장면을 'a small unlit clay lantern facing the sphere'로 바꾸고, motion을 'The lantern lights up, and the lavender bar sinks flat while the pale blue bar rises to the top, then everything holds still.'로 쓴다. q06 컷 5·7의 '등불=잼' 기호와도 맞는다. 한글도 '꺼진 작은 클레이 등불'과 '등불이 켜지자'로 함께 고친다."
+  },
+  {
+   "id": "q03-c9-greenhouse-same-as-q28-c9",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 현장 겹침",
+   "issue": "산업 결말 둘이 모두 온실이다: q03 c9 '온실 나무 선반 위 묘목 쟁반 둘', q28 c9 '토마토 줄기 우거진 클레이 온실 + 꺾은선'. q28 은 자막이 '온실 수확 AI'라서 온실을 바꿀 수 없고, q03 자막은 '잘 자랄 묘목을 고르는 AI 모델'이라 장소를 바꿀 수 있다.",
+   "suggestion": "q03 컷 9 를 야외 묘목 밭으로 옮긴다. 예: 햇살 아래 흙 이랑에 어린 참나무 묘목이 줄지어 서 있고, 앞쪽 회색 테 쟁반·민트 테 쟁반 비교(체크 조각)는 그대로 둔다. 곁에 갈색 도토리 몇 알을 둬 컷 1 과 잇는다. '온실'과 '선반'이라는 말은 쓰지 않는다."
+  }
+ ],
+ "q04": [
+  {
+   "id": "q04-c1",
+   "cut": 1,
+   "severity": "should",
+   "kind": "영상에서 새로 만들기",
+   "issue": "motion이 첫 장면에 없는 밝은 점을 남색 판에 '새로 나타나게(appears)' 한다. 구슬이 사라지는 것과 점이 생기는 것을 Wan이 이어 주지 못하면 점이 안 생기거나 여기저기 번진다.",
+   "suggestion": "장면에 'a single very faint dim dot already marks one spot on the navy panel'을 넣고, motion을 'The glowing mint bead flies into the wooden board and vanishes, and the faint dot on the navy panel lights up brightly, then everything holds still.'로 쓴다."
+  },
+  {
+   "id": "q04-c9",
+   "cut": 9,
+   "severity": "should",
+   "kind": "글자 찍힐 소품",
+   "issue": "허공에 뜬 종이 한 장의 면이 보인다. 경량판(부정 프롬프트 무효)에서는 그래프 종이에 축 숫자나 제목 같은 가짜 글자가 붙기 쉽다.",
+   "suggestion": "종이를 빼고 'a small cream clay tile with a raised mint bell-curve ridge on it'처럼 클레이 판으로 바꾼다. 아니면 종이 위 곡선을 'drawn as a thick raised mint clay line, the rest of the sheet blank and smooth'처럼 굵은 클레이 선으로 못 박는다. 묶음은 지금처럼 옆면만 보이게 둔다."
+  }
+ ],
+ "q05": [
+  {
+   "id": "q05-c3",
+   "cut": 3,
+   "severity": "should",
+   "kind": "글자 찍힐 소품",
+   "issue": "병풍은 경량판에서 서예 글씨나 낙관이 붙기 쉬운 소품이다(두루마리와 같은 부류). 긍정 프롬프트에 'writing or seals' 낱말이 들어가면 오히려 그것을 불러올 수 있다. 소품도 병풍·편경·점그래프로 붐빈다.",
+   "suggestion": "병풍을 빼거나, 'Behind, a small red clay sun disc and a white clay moon disc stand on two short wooden posts.'처럼 해·달 클레이 원판만 남긴다. 'writing', 'seals' 낱말은 지운다. 한글도 '뒤에 짧은 나무 기둥 위 붉은 해·흰 달 클레이 원판'으로 맞춘다."
+  },
+  {
+   "id": "q05-c9-same-as-q20-c9",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 현장 겹침",
+   "issue": "q05 컷 9 '파이프로 이은 펌프 셋 중 가운데만 산호빛 떨림, 신경망 조형이 민트 빛줄기로 가운데 펌프만 비춤'과 q20 컷 9 '풍력 발전기 셋 중 가운데 허브만 금빛, 신경망 조형의 민트 빛줄기가 가운데 허브에만 닿음'이 같은 구도·같은 움직임이다(기계 셋 한 줄, 가운데만 이상, 신경망 빛줄기). q20 은 컷 1 의 풍력 발전기·드문 구슬과 이어져 있어 둔다.",
+   "suggestion": "q05 컷 9 를 바꾼다. 편경을 닮은 그림: 기계실 나무 틀에 크기가 차례로 다른 둥근 금속 배관 토막 여덟 개가 위아래로 매달려 있고, 하나만 산호빛으로 떤다. 왼쪽 회색 고리는 엉뚱한 토막에 걸려 있고, 민트 고리가 산호빛 토막에 내려와 감싼다(컷 8 의 민트 고리와 컷 1 의 산호빛 경돌을 받음). 신경망 빛줄기는 쓰지 않는다. 이렇게 하면 컷 8 의 '왼쪽 회색 컴퓨터 / 오른쪽 상자' 두 판 구도를 한 판으로 줄여도 비교가 컷 9 에 남는다(아래 q05-c8 항목)."
+  },
+  {
+   "id": "q05-c8-gray-computer-template",
+   "cut": 8,
+   "severity": "should",
+   "kind": "컷8 구도 되풀이",
+   "issue": "q04 c8, q05 c8, q06 c9 세 편이 잇달아 같은 문장 틀을 쓴다: 'Two grid boards/targets... Left, by a plain gray clay computer with a blank dark screen and no keyboard, ... Right, by a rounded white clay analysis box ...'. 차례로 이어 보면 '왼쪽 회색 컴퓨터 판 / 오른쪽 상자 판' 구도가 세 번 되풀이된다.",
+   "suggestion": "q05 컷 8 은 회색 컴퓨터를 빼고 판 하나로 줄인다. 상자의 민트빛 아래 격자판 막대 줄에서 민트 고리가 산호 막대를 감싸는 그림만 남긴다. 회색 쪽 비교는 위 q05-c9 제안처럼 컷 9 (회색 고리는 엉뚱한 토막, 민트 고리는 산호 토막)로 옮긴다. q04 c8, q06 c9 는 그대로 둔다."
+  }
+ ],
+ "q06": [
+  {
+   "id": "q06-c5",
+   "cut": 5,
+   "severity": "should",
+   "kind": "자막 뜻 미표현·작은 차이",
+   "issue": "자막은 '아주 자주 재면 변화가 늦춰진다'인데 등불이 한 번만 반짝인다. 화살표도 '살짝(slightly)' 기울어 있어 곧게 서는 변화가 5초 영상에서 거의 안 보인다.",
+   "suggestion": "장면: 'the arrow clearly tilted about forty-five degrees to the right'. motion: 'The amber lantern flashes three times in quick succession, and with each flash the golden arrow snaps back upright, then everything holds still.' 한글도 '오른쪽으로 크게 기움', '등불이 세 번 잇달아 반짝일 때마다 화살표가 곧게 섬'으로 맞춘다."
+  },
+  {
+   "id": "q06-c3",
+   "cut": 3,
+   "severity": "should",
+   "kind": "작은 차이에 기댄 그림",
+   "issue": "네 칸의 화살이 '조금씩(a little further)' 오른쪽에 있다는 차이에 기댄다. 경량판은 칸마다 같은 자리에 같은 화살을 그리기 쉬워, '한 비행의 정지 장면'이 아니라 같은 화살 넷으로 읽힌다.",
+   "suggestion": "칸 안 위치를 끝과 끝으로 못 박는다. 예: 'In the first cell the arrow's tip touches the left wall; in each next cell it sits clearly further right, and in the last cell its tip touches the right wall.' 아니면 칸을 나누지 않은 긴 쟁반 하나에 같은 간격으로 화살 넷을 늘어놓는다."
+  },
+  {
+   "id": "q06-c6",
+   "cut": 6,
+   "severity": "should",
+   "kind": "영상에서 새로 만들기",
+   "issue": "선이 판 왼쪽 절반에만 있고 motion에서 두 선을 '오른쪽으로 뻗어' 그리게 한다. 첫 장면에 없는 선을 Wan이 새로 그려야 해서 선이 흔들리거나 겹칠 수 있다. q02 컷 5(민트 곡선이 오른쪽 비탈로 이어짐)도 같은 위험이지만, 거기는 회색 선 길잡이가 있어 덜하다.",
+   "suggestion": "두 선을 처음부터 판 끝까지 그린다(호박빛은 완만히, 남색은 가파르게). motion은 'A small glowing bead travels along each line from left to right, then everything holds still.'이나 'The amber beads on the amber line light up one after another from left to right...'로 바꾼다."
+  },
+  {
+   "id": "q06-title",
+   "cut": 0,
+   "severity": "should",
+   "kind": "제목·화면 불일치",
+   "issue": "제목 '제논의 화살과 지켜보는 냄비'의 냄비가 아홉 컷 자막과 장면 어디에도 나오지 않는다. 제목이 화면에 찍히면 시청자가 냄비를 기다리게 된다.",
+   "suggestion": "자막 고침 제안(제목): '제논의 화살과 양자 제논 효과'나 '멈춘 화살과 자주 재는 양자'로 바꾸고 change_note에 이유를 적는다. 제목을 지키려면 컷 5의 등불 대신 '뚜껑 덮인 작은 클레이 냄비'를 쓰는 방법도 있지만, 등불 기호가 컷 5~7을 잇고 있어 제목을 고치는 쪽이 낫다."
+  }
+ ],
+ "q07": [
+  {
+   "id": "q07-c9-marker",
+   "cut": 9,
+   "severity": "should",
+   "kind": "읽힘·생성",
+   "issue": "'a mint clay marker of exactly its size hovering above it' 에서 its 가 자전거를 가리키는지 빈 자리를 가리키는지 모호하다. 민트 자전거 유령이 떠 있게 그려지거나 아무 덩어리로 나올 수 있다. 그러면 '엮인 수요를 더 정확히 읽는다'(빈 자리에 예측이 꼭 맞음)가 안 읽힌다.",
+   "suggestion": "EN 'Each dock holds one chunky bicycle with solid disc wheels and one empty slot, and a flat mint clay tile shaped exactly like that empty slot hovers just above it.' motion 'The mint tiles settle into the empty slots one dock after another and glow softly, then everything holds still.' KO '빈 자리 위에 그 자리 꼴에 꼭 맞는 납작한 민트 판이 떠 있음' / '민트 판이 대여소마다 차례로 빈 자리에 들어앉아 은은히 빛난 뒤 멈춤'."
+  },
+  {
+   "id": "q07-c8-same-as-q08-c9",
+   "cut": 8,
+   "severity": "should",
+   "kind": "컷8 비교 그래프 겹침",
+   "issue": "q07 컷 8 과 q08 컷 9 가 거의 같은 그림이다. 둘 다 '격자판 위 물결진 금빛 점 + 점을 비껴가는 곧은 회색 선 + 점을 따라가는 민트 선'이고, 영문 문장('a flat/straight gray line that misses them, and a mint line/curve...')과 움직임('A soft glow travels along the mint line from left to right over the golden dots')까지 거의 글자 그대로 같다. q08 은 밝기 곡선 이야기라 꺾은선이 주제와 딱 맞고, q07 은 '엮인 변수' 이야기라 꺾은선이 꼭 필요하지 않다.",
+   "suggestion": "q07 컷 8 을 바꾼다. 예: 상자 앞에 라벤더·하늘색 막대를 둘씩 짝지은 막대그래프 두 묶음을 둔다. 회색 받침 묶음은 짝 막대 높이가 서로 엇갈리고, 민트 받침 묶음은 짝 막대가 같은 높이로 함께 솟는다(컷 7 의 같은 박자 꺾은선을 막대로 받는 그림). 움직임: '민트 받침의 짝 막대들이 함께 자라 같은 높이에서 멈춤'. 금빛 점과 꺾은선은 쓰지 않는다. q08 컷 9 는 그대로 둔다."
+  }
+ ],
+ "q09": [
+  {
+   "id": "q09-c5-shadow",
+   "cut": 5,
+   "severity": "should",
+   "kind": "생성 가능성",
+   "issue": "고양이는 한 마리인데 뒷벽 그림자를 '앉은 노란 그림자'와 '누운 라벤더 그림자', 곧 다른 자세로 그리라는 지시다. 경량판 4스텝은 몸과 다른 자세의 그림자를 거의 못 그리고, 누운 고양이를 한 마리 더 그리기 쉽다. 그러면 '동물은 한 마리' 규칙도 어기고, 컷 7 의 '열면 하나만 보인다'와도 헷갈린다.",
+   "suggestion": "그림자 대신 두 빛이 고양이 한 마리 위에 겹치게 한다. EN 'Inside sits one grey striped clay cat, lit warm yellow from the left and soft lavender from the right, so both colors overlap on its fur. The half warm yellow, half lavender pie chart lies in front.' motion 'The yellow and lavender light on the cat pulse softly together once, then everything holds still.' KO '앞면이 열린 궤짝 안 회색 줄무늬 고양이 한 마리, 왼쪽에서 노란빛·오른쪽에서 라벤더빛이 비쳐 털 위에 두 빛이 겹침, 앞에 반반 원그래프' / '고양이 위 두 빛이 함께 한 번 은은히 일렁인 뒤 멈춤'."
+  },
+  {
+   "id": "q09-c6-read",
+   "cut": 6,
+   "severity": "should",
+   "kind": "자막 뜻",
+   "issue": "원자에서 고양이로 가는 레일 위 산호색 가위표는, 자막 없이 보면 '연결이 끊겼다·독이 막혔다(고양이가 살았다)'로 읽힌다. 자막의 '이 결론(삶과 죽음이 겹친다)이 얼마나 이상한지 꼬집었다'와 다르다. 컷 5 의 겹친 상태 표시가 이 컷에 없어서, 가위표가 무엇을 틀렸다고 하는지 이어지지 않는다.",
+   "suggestion": "컷 5 의 겹친 모습을 그대로 가져와 가위표가 '겹침을 고양이에게 옮기는 것'을 가리키게 한다. EN '…on the right, the light-wood crate with its front open and one grey striped clay cat inside, lit half warm yellow and half lavender as before. A thick arrow-shaped clay rail runs from the atom to the cat, and a chunky coral cross … stands on the middle of the rail.' KO '…궤짝 속 노란빛·라벤더빛이 반반 겹친 회색 줄무늬 고양이…'. (위 q09-c5 고침과 짝을 맞춘다.)"
+  },
+  {
+   "id": "q09-c9-shelf-baskets",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 현장 겹침",
+   "issue": "q09 컷 9 '민무늬 나무 선반 위 바구니 다섯이 한 줄(회색은 넘치거나 비고, 민트는 알맞게 참)'과 q24 컷 9 '민무늬 나무 진열대 + 같은 색 장바구니가 줄지어 놓임'이 같은 소품(나무 선반 + 색 바구니 줄)이다. q16 c9 의 '창고 선반 두 줄'도 선반 위 더미 비교라 결이 비슷하다. q24 는 장바구니가 컷 2~4 부터 이어지는 상징이라 둔다.",
+   "suggestion": "q09 컷 9 를 빵집 오븐 앞 철판으로 바꾼다. 예: 작은 클레이 빵 가마 앞 나무 탁자에 빵 굽는 철판 셋이 놓여 있다. 회색 판은 식빵이 넘쳐 겹쳐 쌓이고, 또 다른 회색 판은 비어 있고, 민트 테 판은 칸마다 식빵이 하나씩 알맞게 놓인다. 웅크린 회색 줄무늬 고양이는 탁자 끝에 둔다. 바구니와 선반이라는 말은 쓰지 않는다."
+  }
+ ],
+ "q10": [
+  {
+   "id": "q10-c2-scroll",
+   "cut": 2,
+   "severity": "should",
+   "kind": "글자 찍힐 소품",
+   "issue": "컷 2 와 컷 9 에 '빨간 끈으로 묶은 두루마리'가 나온다. 두루마리는 이번 지침에서 글자가 찍히기 쉬운 소품으로 꼽혔다. 닫혀 있어도 경량판은 바깥 면에 글줄 무늬를 넣기 쉽다. q08 은 같은 까닭으로 이미 구슬 기록으로 바꿨다.",
+   "suggestion": "컷 2 는 시인을 리라로 보인다. EN 'a short white clay column pedestal with fluted sides holds a green clay laurel wreath and a small plain clay lyre with smooth strings' / motion '…settle in a neat line along the top of the lyre…'. KO '…초록 월계수 잎 고리와 민무늬 클레이 리라'. 컷 9 는 두루마리 대신 컷 2 의 월계관을 이어 쓴다. EN 'Two upright chart boards stand behind a green clay laurel wreath lying flat.' KO '납작하게 놓인 초록 월계수 잎 고리 뒤 점그래프 판 둘'. 메모의 bridge 문장 '두루마리 → 논문'도 함께 고친다."
+  }
+ ],
+ "q11": [
+  {
+   "id": "q11-c5-cross",
+   "cut": 5,
+   "severity": "should",
+   "kind": "첫 장면에 없는 것",
+   "issue": "움직임이 '산호색 가위표 조각이 내려앉는다'인데, 장면(한글·영문 모두)에는 가위표가 없다. 그래서 영상이 가위표를 처음부터 만들어 내야 한다. Wan I2V 는 이럴 때 가위표를 무시하거나, 양말 한 짝이 가위표로 변하는 식으로 망가지기 쉽다. 표의 뜻(맨 아랫줄만 틀림)은 이 가위표에 크게 기댄다.",
+   "suggestion": "EN scene 에 'A coral-red clay cross piece made of two crossed sticks hovers just above the two pink socks in the bottom row.' 를 더하고, motion 을 'The camera remains locked off. The hovering coral-red cross piece settles onto the two pink socks in the bottom row, then everything holds still.' 로. KO scene 에는 '…맨 아래 넷째 줄만 두 칸 모두 분홍 양말, 그 바로 위에 산호색 가위표 조각이 떠 있음', motion 은 '떠 있던 산호색 가위표 조각이 맨 아랫줄 분홍 양말 위에 내려앉은 뒤 멈춤'."
+  },
+  {
+   "id": "q11-c8-candidates",
+   "cut": 8,
+   "severity": "should",
+   "kind": "사람으로 읽히는 낱말",
+   "issue": "영문 scene 의 'three candidates in a row' 에서 candidates 는 선거 후보, 곧 사람으로 읽히는 낱말이다. CFG 1·부정 프롬프트 무효라 사람이 섞여 나와도 막을 수 없다. 한글 '후보 셋'도 같은 결이다.",
+   "suggestion": "EN 'Above it, a clay flow diagram: three small clay objects in a row, a clay sun, a gray clay cloud, and a tiny beach parasol, each with one pale rail running down into the box.' KO '위쪽에 나란한 해·회색 구름·작은 파라솔 셋에서 상자로 내려오는 레일 흐름도'."
+  }
+ ],
+ "q12": [
+  {
+   "id": "q12-c6-layout",
+   "cut": 6,
+   "severity": "should",
+   "kind": "5초 동작·배치",
+   "issue": "구슬 통로는 왼쪽 정육면체 밑에, 막대그래프는 오른쪽에 있는데 구슬이 '하나씩 떨어져' 막대로 가야 한다. 떨어지는 길이 없어서, 영상에서는 구슬이 사라지고 막대만 자라거나 구슬이 옆으로 날아간다. 구슬 색도 정해져 있지 않아 어느 기둥이 왜 자라는지 안 보인다. 한영도 어긋난다. 영문에만 'glows faintly from inside' 가 있고, 한글은 막대를 구슬이 쌓인 기둥으로, 영문은 그냥 columns 로 적었다.",
+   "suggestion": "위에서 아래로 쌓는 배치로 바꾼다. EN 'At the top, a small closed milky frosted glass cube with a transparent glass qubit sphere with a small golden arrow inside resting on it. Below the cube, a short chute holds a line of waiting beads, some pale sky-blue and some pale gold, and directly under the chute stands a two-slot bar chart with two low bead columns of equal height, one pale sky-blue and one pale gold.' motion 'The waiting beads drop one by one into the slot of their own color and the sky-blue column grows taller than the gold one, then everything holds still.' KO 도 같은 배치로 '위쪽 속이 뿌연 유리 정육면체와 그 위 큐비트, 그 아래 연하늘·연금빛 구슬이 섞여 기다리는 짧은 통로, 바로 아래 두 칸 막대그래프'로 쓰고 'glows faintly' 는 빼거나 양쪽에 다 적는다."
+  },
+  {
+   "id": "q12-c7-newbeads",
+   "cut": 7,
+   "severity": "should",
+   "kind": "첫 장면에 없는 것",
+   "issue": "움직임이 'Sky-blue beads drop from above' 인데, 장면에 떨어질 구슬이 없다. 화면 밖에서 새 구슬을 만들어 내야 하므로 Wan 에서는 구슬이 갑자기 생기거나 언덕 모양이 무너지기 쉽다.",
+   "suggestion": "EN scene 에 'A short column of sky-blue beads hovers just above the top of the hill.' 를 더하고 motion 은 'The hovering beads drop onto the hill one by one and its peak rises toward the soft gold glow, then everything holds still.' KO scene '…언덕 꼭대기 바로 위에 하늘색 구슬 몇 알이 떠 있음', motion '떠 있던 구슬이 하나씩 언덕에 떨어져 꼭대기가 금빛 쪽으로 높아진 뒤 멈춤'."
+  },
+  {
+   "id": "q12-c8-same-as-q10-c8",
+   "cut": 8,
+   "severity": "should",
+   "kind": "컷8 구도 겹침",
+   "issue": "q10 컷 8 과 q12 컷 8 이 같은 배치다: '위쪽에 상자 + 앞에 격자판 점/구슬 + 곁에 산호색 접시에 산호 점을 따로 담음'(영문 둘 다 'At the top sits a rounded white clay analysis box... coral... dish'). 둘 다 이상치·잡음 거르기(기능 5)라 그림이 더 비슷해 보인다. q12 는 바로 앞 컷 7 과 q04 c7~8 처럼 구슬 종 언덕도 쓰고 있다.",
+   "suggestion": "q12 컷 8 을 바꾼다. 예: 상자를 왼쪽 옆에 두고, 앞에 하늘색 구슬 종 언덕 아래 받친 고운 클레이 체(그물 쟁반)를 놓는다. 가장자리 산호 구슬들은 체 구멍으로 빠져 아래 받침으로 떨어지고, 하늘색 언덕은 체 위에 남는다. 움직임: '산호 구슬들이 체 아래로 하나씩 빠진 뒤 멈춤'. 산호 접시는 쓰지 않는다. q10 c8 은 그대로 둔다."
+  }
+ ],
+ "q13": [
+  {
+   "id": "q13",
+   "cut": 8,
+   "severity": "should",
+   "kind": "자막 뜻",
+   "issue": "자막 '진주 흠과 이어진 변수만 남겨요'인데 그림에 진주(흠)가 없어 민트 구슬 줄이 무엇과 이어졌는지 안 보인다.",
+   "suggestion": "상자 오른쪽 그래프 옆에 산호빛 줄이 난 큰 진주 하나를 둔다: '…on the right, beside one large pearl with a bold coral streak, a pale grid board holds a short gray bar and a clearly taller mint bar.' 컷 9 의 흠 진주와 이어진다."
+  },
+  {
+   "id": "q13",
+   "cut": 9,
+   "severity": "should",
+   "kind": "5초 동작",
+   "issue": "진주 두 알이 동시에 굴러 서로 다른 칸으로 갈라지는 동작은 Wan 이 둘을 같은 쪽으로 보내거나 섞기 쉽다.",
+   "suggestion": "윤기 진주는 첫 화면에 이미 민트 칸에 넣어 두고, 움직임은 'The streaked pearl rolls down the chute into the coral-rimmed tray'로 한 알만 굴린다."
+  }
+ ],
+ "q14": [
+  {
+   "id": "q14",
+   "cut": 1,
+   "severity": "must",
+   "kind": "person-word / 전제",
+   "issue": "오리-토끼 부조를 'a simple head outline with one round eye'로만 적어 동물 낱말이 없다. 경량판(부정 프롬프트 무효)에서 'head outline + eye'는 사람 옆얼굴로 그려지기 쉽다. 같은 문구가 컷 1·2·3·5·9 다섯 컷에 되풀이되어 사람이 찍히거나 오리·토끼 어느 쪽으로도 안 보이면 편 전체 전제(컷 1 질문·컷 5 답)가 무너진다.",
+   "suggestion": "다섯 컷 영문을 'a flat cream clay relief of a simple animal head in profile facing left, with one round eye and two long flat lobes stretching left, like either a bill or long ears' 처럼 'animal head'로 바꾸고, 한글도 '동물 머리 윤곽'으로 맞춘다. 1컷 시험 첫 순서로 이 부조만 따로 몇 장 뽑아 오리·토끼 둘 다로 읽히는지 본다."
+  },
+  {
+   "id": "q14",
+   "cut": 3,
+   "severity": "should",
+   "kind": "자막 뜻 / 얼굴 꼴",
+   "issue": "'마음으로도 본다'를 접은 금테 안경+분홍 하트로 그렸는데, 하트는 '마음(지각·해석)'보다 '사랑'으로 읽힌다. 안경 두 알+하트는 얼굴 꼴이 될 수 있다(메타도 걱정함).",
+   "suggestion": "하트 대신 은은히 빛나는 작은 클레이 전구를 놓는다: 'Beside the folded spectacles stands a small glowing clay light bulb; a soft beam flows from the bulb onto the cream relief behind, which brightens.' 안경알이 아니라 부조가 밝아지게 해 '눈(안경)만이 아니라 생각(전구)이 그림을 읽는다'로 이어 읽힌다."
+  },
+  {
+   "id": "q14",
+   "cut": 2,
+   "severity": "should",
+   "kind": "글자 소품",
+   "issue": "옛 인쇄기+찍혀 나온 바랜 종이는 경량판에서 활자·글줄이 가장 잘 생기는 소품이다. 'no type, lines, or letters'를 앞 문장에 넣으면 CFG 1 에서는 오히려 'type'·'letters' 낱말이 끌려 들어올 수 있다.",
+   "suggestion": "인쇄기 대신 나무 도장 하나로 바꾼다: 'A small wooden stamp block with the raised cream animal-head outline presses onto one plain yellowed sheet that already shows the same outline.' 문장 속 'no type, lines' 부정은 빼고 끝 문장 하나만 남긴다."
+  },
+  {
+   "id": "q14",
+   "cut": 4,
+   "severity": "should",
+   "kind": "그래프 관계",
+   "issue": "막대 넷의 높이 관계(달걀 칸은 주황이, 단풍잎 칸은 파랑이 더 높음)를 움직임('grow so that…')에 맡겼다. 첫 화면에서 관계가 틀리게 그려지면 영상으로 못 고친다. 컷 7 도 같은 칸막이 막대 관계에 기대고, 컷 6·7 은 컷 4 와 꼴이 비슷해 헷갈릴 수 있다.",
+   "suggestion": "장면에 끝 관계를 박는다: 'In the egg half the carrot-topped orange bar stands about twice as tall as the blue bar; in the leaf half the drop-topped blue bar stands about twice as tall as the orange bar.' 움직임은 'The taller bar in each half glows warmly, then everything holds still.'"
+  },
+  {
+   "id": "q14",
+   "cut": 9,
+   "severity": "should",
+   "kind": "소품 수",
+   "issue": "관찰 부스·부조·램프 둘·세운 쟁반 둘·깃펜·잉크병으로 소품이 6개가 넘는다. 비교 핵심(뒤섞인 회색 쟁반 대 가지런한 민트 쟁반)이 작아진다.",
+   "suggestion": "관찰 부스와 램프를 빼고 부조는 뒤쪽에 작게만 남긴다: 'Two upright grid trays stand side by side…; behind them the small cream relief hangs on a plain wall; a quill pen rests in a plain inkwell beside the mint tray.'"
+  }
+ ],
+ "q15": [
+  {
+   "id": "q15",
+   "cut": 2,
+   "severity": "should",
+   "kind": "글자 소품",
+   "issue": "'not a magnetic compass'는 CFG 1·부정 무효에서 자석 나침반(N·E·S·W 글자, 눈금판)을 끌어들일 수 있다. 컷 1 의 'with no engraved ring or markings'도 같은 위험.",
+   "suggestion": "'an open two-legged brass drafting compass with pointed legs apart'까지만 쓰고 'not a magnetic compass'를 지운다. 컷 1 은 'on a smooth plain round pedestal'로 줄인다. 한글의 '(자석 나침반 아님)'도 빼서 맞춘다."
+  },
+  {
+   "id": "q15",
+   "cut": 7,
+   "severity": "should",
+   "kind": "작은 차이 그래프",
+   "issue": "예측선이 점의 위아래를 'a little'만 비껴가고 그 틈을 산호 막대로 채운다고 해, 그림에서 틈이 거의 안 보이면 '예측과 실제를 견준다'가 안 읽힌다.",
+   "suggestion": "'the cream prediction line misses several dots clearly, passing well above or below them, and each gap is bridged by a short, thick coral clay bar'처럼 틈을 또렷하게 키운다."
+  }
+ ],
+ "q16": [
+  {
+   "id": "q16",
+   "cut": 9,
+   "severity": "should",
+   "kind": "작은 차이 그래프",
+   "issue": "두 줄 × 세 칸 = 짐 더미 여섯과 막대 여섯의 높이 관계(회색은 크게 어긋남, 민트는 거의 맞음)에 기댄다. 경량판이 여섯 쌍 관계를 지키기 어렵고, 틀리면 비교가 안 읽힌다.",
+   "suggestion": "한 줄 세 칸으로 줄인다: 'Three stacks of smooth plain clay bundles of different heights stand in a row; beside each stack stand a gray bar clearly too tall or too short and a mint bar level with the stack top.'"
+  },
+  {
+   "id": "q16",
+   "cut": 5,
+   "severity": "should",
+   "kind": "작은 차이·새로 생기는 것",
+   "issue": "'막대가 높을수록 화살표가 더 기욺'은 세 구슬의 작은 각도 차이에 기대 정지 화면에서 안 읽힌다. 움직임 'One more glowing bead drops onto…'는 첫 화면에 없는 구슬을 새로 만드는 지시다.",
+   "suggestion": "막대를 둘로 줄이고 'a short bar under a sphere whose arrow stands upright, a tall bar under a sphere whose arrow lies almost flat'로 차이를 크게 둔다. 첫 화면에 'one glowing bead hovering just above the lavender column'을 넣고 움직임은 'The hovering bead settles onto the lavender column'."
+  }
+ ],
+ "q18": [
+  {
+   "id": "q18",
+   "cut": 6,
+   "severity": "should",
+   "kind": "글자 소품",
+   "issue": "'vertical clay gauge'의 gauge 는 눈금·숫자를 끌어오기 쉬운 낱말이다(컷 7 에도 되풀이).",
+   "suggestion": "컷 6·7 모두 'a smooth upright clear glass tube holding a short mint clay column'처럼 gauge 낱말을 빼고, 한글도 '세운 투명 유리관 속 민트 기둥'으로 맞춘다."
+  },
+  {
+   "id": "q18",
+   "cut": 8,
+   "severity": "should",
+   "kind": "새로 생기는 것",
+   "issue": "'One more coral bead drops onto the tall mint-based column'은 첫 화면에 없는 구슬을 새로 만들라는 지시다(q16 컷 5 와 같은 꼴).",
+   "suggestion": "첫 화면에 'one coral bead hovering just above the tall column'을 넣고 움직임은 'The hovering coral bead settles onto the tall mint-based column, then everything holds still.'"
+  }
+ ],
+ "q19": [
+  {
+   "id": "q19-c8-rail-missing-en",
+   "cut": 8,
+   "severity": "should",
+   "kind": "한글·영문 불일치·이어짐",
+   "issue": "한글은 '레일 끝 작은 금빛 끈 원기둥 짝이 상자에 반쯤 듦'인데, 영문(실제로 키트에 넣는 파일)에는 레일이 없고 'sits half inside'뿐이다. 9컷판 규칙(컷 7 데이터가 레일·빛줄기로 상자에 들어감)과 메모 bridge가 말하는 다리가 영문 그림에서 빠진다.",
+   "suggestion": "영문 scene 첫 문장을 'Above, a short clay rail carries the small gold-corded pair of data cylinders half into a rounded white clay analysis box glowing softly mint-green, ...'로 바꾸어 한글과 맞춘다."
+  }
+ ],
+ "q20": [
+  {
+   "id": "q20-c9-mint-beam-new",
+   "cut": 9,
+   "severity": "must",
+   "kind": "생성 가능성(첫 화면에 없는 것 생성)·이야기 끊김",
+   "issue": "첫 화면에는 회색 빛줄기가 왼쪽(엉뚱한) 발전기를 짚는 모습만 있고, 민트 빛줄기는 motion에서 새로 생겨야 한다('a mint-green beam runs from the neural network sculpture...'). 이 편의 회색 대 민트 비교는 컷 9 한 곳에만 있다(컷 8에는 회색이 없음). 민트 빛이 늦게 생기거나 엉뚱한 곳으로 가면 '예측 AI가 틀린 곳을 짚는' 그림만 남아, 자막 '더 정확히 골라요'와 반대로 읽히고 필수 비교 그래프도 빠진다.",
+   "suggestion": "두 빛줄기를 모두 첫 화면에 둔다. 영문 scene에 'and a faint thin mint-green beam already runs from the neural network sculpture to the golden hub of the middle turbine'을 더하고, motion은 'The camera remains locked off. With all the blades still, the mint-green beam to the golden hub brightens while the gray beam stays dim, then everything holds still.'로 바꾼다. 한글도 같은 뜻으로 '신경망 조형에서 금빛 허브로 흐린 민트 빛줄기' / '민트 빛줄기만 밝아지고 회색 빛줄기는 흐린 채 멈춤'으로 한다."
+  }
+ ],
+ "q21": [
+  {
+   "id": "q21-c5-near-touch",
+   "cut": 5,
+   "severity": "should",
+   "kind": "작은 차이에 기댄 그래프",
+   "issue": "세 판에서 선이 '점 가까이 있지만 아직 닿지 않음'에서 '모두 꿰기'로 바뀌는 차이가 작다. 판이 셋이라 한 판이 작게 그려지므로, 시작과 끝이 거의 같아 보이거나 Wan이 선을 조금만 움직여 '무엇이든 맞춘다'가 안 보일 수 있다.",
+   "suggestion": "시작을 크게 다르게 한다. 영문 scene을 'On every board a straight flat cocoa-brown clay line lies along the bottom edge, away from its dots'로 바꾸고, motion은 'The three straight lines rise and bend at once until each one weaves through every dot on its board, then everything holds still.'로 한다. 한글은 '판마다 아래 가장자리에 곧은 코코아색 선' / '세 곧은 선이 한꺼번에 올라와 휘며 판마다 점을 모두 꿴 뒤 멈춤'으로 한다."
+  },
+  {
+   "id": "q21-c2-paper-text",
+   "cut": 2,
+   "severity": "should",
+   "kind": "글자 찍힘 위험·소품 수",
+   "issue": "'a neat stack of cream paper, its top sheet blank except for one smooth curve'는 경량판(부정 프롬프트 무효)에서 종이 묶음에 줄글이나 제목이 찍히기 쉬운 소품이다. 컷 3의 'cream sheet'도 같다. 컷 2는 복도, 수레, 종이 묶음, 문, 책상, 흑연 벽돌 더미로 소품이 5개를 넘는다.",
+   "suggestion": "종이를 시리즈 공통 도식으로 바꾼다. 컷 2는 'a small clay cart carries a small upright cream clay grid board showing one smooth curve through beige dots'로, 컷 3은 'beside it stands the small upright grid board with the smooth curve'로 쓴다. 컷 2의 책상은 빼고 흑연 벽돌 더미를 문 안 바닥에 두면 소품이 4개가 된다. 한글도 '종이 묶음/곡선 그래프 종이'를 '작은 세운 격자판'으로 바꾼다."
+  },
+  {
+   "id": "q21-c6-no-contrast",
+   "cut": 6,
+   "severity": "should",
+   "kind": "자막 뜻 미표현",
+   "issue": "자막 '조절할 값을 줄이면 덜 외우는 편'의 핵심은 '줄인다'인데, 화면에는 손잡이 두 개짜리 회로판만 있고 손잡이 많은 쪽과의 대비가 없다. 베이지/하늘색 막대가 '배울 때/새 데이터 성적'이라는 뜻도 화면만으로는 읽히지 않는다(메모도 인정함).",
+   "suggestion": "컷 1의 빽빽한 조절판을 흐리게 함께 둔다. 예(영문): 'On the left, a dim small cream control panel crowded with many smooth round knobs; in the center, one small clay circuit board ... with only two smooth round knobs.' 막대는 컷 7·8과 색을 맞춰 'beige bar beside a beige tile, sky-blue bar beside a sky-blue tile'처럼 타일을 곁에 두면 컷 7과 뜻이 이어진다. 소품 4개를 넘지 않게 받침은 뺀다."
+  }
+ ],
+ "q22": [
+  {
+   "id": "q22-c9-fork-sort",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 현장 겹침",
+   "issue": "'갈림길에서 튀는 것 하나만 따로 빠짐' 결말이 세 편에 있다: q18 c9(선별 레일 갈림길에서 산호 부품이 산호 바구니로), q13 c9(홈통 갈림에서 흠 진주는 산호 칸으로, 갈림 위 신경망 조형), q22 c9(유리관 곁가지로 산호 구슬만 빨간 접시로, 관 위 신경망 조형). q13 과 q22 는 '갈림 위에 뜬 민트 신경망 조형'까지 같다. 공장 선별은 q18 의 주제이고 진주 양식장은 q13 에만 있는 현장이라 q22 를 바꾸는 편이 낫다.",
+   "suggestion": "q22 컷 9 를 이 편의 '울타리' 상징으로 닫는다. 작은 가게 나무 판매대 위 빈 클레이 지갑에서 하얀 구슬이 한 줄로 나와 판매대 위 민트빛 둥근 울타리 문을 지나간다. 산호색 구슬 하나는 울타리 밖에 멈춰 산호빛으로 또렷해진다. 움직임: '하얀 구슬들은 울타리 문을 지나고 산호 구슬만 문 앞에서 멈춤'. 갈림 관·빨간 접시·신경망 조형은 뺀다."
+  },
+  {
+   "id": "q22-c1-jar-same-as-q20-c1",
+   "cut": 1,
+   "severity": "should",
+   "kind": "컷1 대표 사물 겹침",
+   "issue": "q20 컷 1 '크림색 구슬이 가득 찬 투명 유리 항아리 속에 금빛 구슬 하나'와 q22 컷 1 '하얀 구슬이 가득 찬 투명 유리 항아리 중간에 산호색 구슬 하나 반쯤 묻힘'이 같은 사물·같은 구도다(드문 것 하나가 섞인 구슬 항아리). q20 은 항아리를 컷 4·7·9 에서 계속 쓰지만, q22 는 컷 1 에만 쓰고 컷 2 부터는 지갑·유리 기둥으로 넘어간다.",
+   "suggestion": "q22 컷 1 을 바꾼다. 예: 빈 클레이 지갑에서 나온 긴 투명 유리관에 하얀 구슬이 줄지어 흐르고, 그 가운데 산호색 구슬 하나가 섞여 있다. 관 위에 나무 테 돋보기가 떠 있다. 움직임: '돋보기가 관을 따라 천천히 옮겨 가다 산호 구슬 위에서 멈춤'. 컷 2 의 지갑과 이어지고, 바뀐 컷 9 (지갑 → 울타리 문)와 처음·끝이 맞는다."
+  }
+ ],
+ "q23": [
+  {
+   "id": "q23-c8-zigzag-overfit",
+   "cut": 8,
+   "severity": "should",
+   "kind": "뜻 어긋남(시리즈 안 모순)",
+   "issue": "비교 그래프의 점을 'in a clear zigzag'로, 민트 선을 'zigzags through every dot'로 썼다. 점마다 지그재그로 꿰는 선은 통계에서 과적합의 대표 그림이다. 같은 30편 안 q21 컷 8은 '꼬불 선이 점을 꿰는 것 = 나쁨'으로 그렸으므로 두 편이 정반대 뜻이 된다. 컷 7의 '큰 계절 물결 + 작은 굽이'와도 꼴이 이어지지 않는다.",
+   "suggestion": "영문 scene을 'show the same blue dots rising and falling in a big seasonal wave with small bends: on the upper board a smooth gray arc passes far from many dots; on the lower board a mint-green curve with big swells and small bends hugs the dots closely'로 바꾼다. 한글도 '같은 큰 물결·작은 굽이 파란 점, 위 회색 활꼴은 점에서 멀고 아래 민트 곡선은 큰 굽이·작은 굽이로 점에 바짝 붙음'으로 한다."
+  },
+  {
+   "id": "q23-c1-bumps-missing",
+   "cut": 1,
+   "severity": "should",
+   "kind": "작은 차이에 기댄 그래프",
+   "issue": "질문('잔물결까지 곡선에 담을 수 있을까')은 '곡선이 작은 굽이를 건너뛴다'로 보여 주는데, 막대 자체에는 작은 굽이를 지시하지 않았다(메모에 '잔물결 무늬는 지시하지 않음'). 그러면 열두 막대가 매끈하게 오르내려 곡선이 건너뛸 게 없고, 'wobbles over the small bumps'도 보일 대상이 없다.",
+   "suggestion": "막대 높이 꼴을 크게 지시한다. 예: 'twelve clay bars rise toward the winter end, with every other bar slightly taller than its neighbors so the tops form small zigzag bumps on the big rise'. 곡선은 'a thin loose golden clay curve follows only the big rise and floats above the small zigzag bumps'로 쓴다. 한글은 '막대 꼭대기가 큰 오르막 위에 한 칸씩 들쭉날쭉한 작은 굽이'를 더한다."
+  },
+  {
+   "id": "q23-c4-merge-morph",
+   "cut": 4,
+   "severity": "should",
+   "kind": "생성 가능성(5초 안 변형)",
+   "issue": "분홍 잔물결이 하늘색 물결 위로 올라가 겹친 뒤 색까지 바뀌어 금빛 곡선 하나가 되는 동작은 이동·합침·색 바뀜이 한꺼번에 일어난다. Wan 5초 안에 선이 녹아 뭉개질 위험이 크다. 판 아래 절반은 비워 두었으니 그 자리를 쓰면 된다.",
+   "suggestion": "합이 될 곡선을 첫 화면에 미리 둔다. 영문 scene의 'The lower half of the board is empty and smooth.'를 'In the lower half lies a faint golden curve with big swells and small bends.'로 바꾸고, motion은 'The camera remains locked off. The sky-blue wave and the pink ripple glow, and then the faint golden curve below lights up brightly, then everything holds still.'로 한다. 한글도 같은 뜻으로 고친다."
+  }
+ ],
+ "q24": [
+  {
+   "id": "q24-c3-new-threads",
+   "cut": 3,
+   "severity": "must",
+   "kind": "생성 가능성(첫 화면에 없는 것 생성)",
+   "issue": "영문 motion 'Three thick navy-blue clay threads stretch one by one between...'는 첫 화면(scene)에 없는 굵은 실 세 가닥을 영상에서 새로 만들라는 지시다. Wan I2V는 정확한 두 점 사이에 새 끈을 만들어 내지 못하거나 늘어나며 뭉개지기 쉽다. 그러면 자막 '취향이 다를수록 굵은 선으로 이었죠'의 핵심(굵은 선)이 화면에 없다. 한글 motion도 같다.",
+   "suggestion": "scene에 굵은 실을 미리 둔다. 영문 scene에 'Three thick navy-blue clay threads already join each upper dot to the far lower dot facing it, lying slack and dim'를 더하고, motion은 'The camera remains locked off. The three thick navy-blue threads pull taut and darken one by one, then everything holds still.'로 바꾼다. 한글은 scene에 '위아래 먼 점 세 쌍을 느슨하고 흐린 굵은 남색 실이 이음', motion은 '굵은 남색 실 세 가닥이 하나씩 팽팽해지며 진해진 뒤 멈춤'으로 한다."
+  },
+  {
+   "id": "q24-c7-crowded",
+   "cut": 7,
+   "severity": "should",
+   "kind": "소품 수·동작 둘",
+   "issue": "빛나는 칩과 원자 장식, 모래빛 컴퓨터, 고리 레일과 빛 구슬, 가운데 격자판, 노랑·보라 점, 비스듬한 판으로 소품이 4개를 넘는다. motion도 '구슬이 한 바퀴 돎'과 '판이 수평이 됨' 두 동작이다. 4스텝 그림에서 고리 레일이 판을 '감싸는' 배치가 깨지기 쉽고, '번갈아 다듬는다'가 한눈에 안 들어온다.",
+   "suggestion": "고리 대신 칩과 컴퓨터를 잇는 짧은 레일 하나와 그 앞의 판으로 줄인다. 영문 예: 'Left: a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. Right: a small sand-beige clay computer with a blank front, joined to the chip by a short rail. In front lies a cream grid board with yellow dots above, purple dots below, and a slanted wooden plank.' motion은 'The slanted plank tips level step by step into the gap, then everything holds still.'로 동작을 하나로 한다."
+  },
+  {
+   "id": "q24-c1-same-as-q18-c1",
+   "cut": 1,
+   "severity": "should",
+   "kind": "컷1 대표 사물·구도 겹침",
+   "issue": "q18 컷 1 '눕힌 격자판 점그래프 + 곧은 회색 막대가 떠올라 비스듬히 머묾'과 q24 컷 1 '눕힌 격자판 점 여섯 + 나무 칸막이판이 틈 위에 떠서 흔들림'이 같은 첫 화면이다(점 무리 위에 곧은 가름대가 떠 있음). 둘 다 '어디서 가를까' 물음이라 첫 컷만 보면 어느 편인지 가려지지 않는다. q18 은 '직선으로 가를 수 있을까요?'라는 물음이 이 그림 그대로다.",
+   "suggestion": "q24 컷 1 을 가게 사물로 바꾼다. 예: 빈 가게 바닥에 매끈한 민무늬 하얀 클레이 장바구니 여섯 개가 위쪽 셋·아래쪽 셋으로 느슨하게 흩어져 있고, 둘 사이에 나무 칸막이판이 비스듬히 떠서 흔들린다. 점그래프는 컷 3 부터 쓴다. 컷 2·9 의 장바구니와 이어진다."
+  }
+ ],
+ "q25": [
+  {
+   "id": "q25-c9-crowded",
+   "cut": 9,
+   "severity": "should",
+   "kind": "readability",
+   "issue": "빈 의자가 줄지은 학회장, 이젤, 맨 나무판, 그 안의 판 둘(회색 종곡선과 민트 곡선), 분석 상자로 소품이 4개를 넘는다. 이 편의 결론인 비교 그래프가 이젤 위 작은 판 안의 곡선 모양 차이에 기대고 있어서, 9:16 화면에서 '평균에 묻힌 봉우리를 살린다'가 안 보일 수 있다. 영문 scene도 451자로 상한 450자를 1자 넘는다.",
+   "suggestion": "의자 줄을 빼고 판을 크게 둔다: 'In a quiet, plain clay lecture hall, a large easel panel fills the upper middle of the frame with two side-by-side grids of brown bean columns in two peaks: on the left a single gray bell curve arches over the valley, on the right a mint-green curve hugs both peaks.' 이렇게 하면 길이 상한도 함께 풀린다. 한글도 '빈 의자뿐인'을 빼고 '위 가운데를 크게 채운 이젤 판'으로 고친다."
+  }
+ ],
+ "q26": [
+  {
+   "id": "q26-c7-newpattern",
+   "cut": 7,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "움직임 'A faint woven net pattern ... appears dimly across the tiles'는 첫 화면에 없는 무늬를 영상에서 새로 그리라는 지시다. 무늬가 흐릿하면 변화가 아예 안 보이고, 세게 나오면 타일 표면이 이상하게 번질 수 있다. 이 컷이 '흔적이 섞인 물결을 읽듯 데이터 속 흐름도 읽어요'라는, 이야기를 데이터로 돌리는 자리라서 잃으면 아깝다.",
+   "suggestion": "scene에서 타일 위에 이미 옅은 무늬를 그려 둔다: '... evenly covered with yellow, ochre, and lavender clay tiles, a very faint woven net pattern like the pond ripples barely visible across them.' motion은 'The faint woven net pattern on the tiles brightens softly, matching the ripples in the pond, then everything holds still.'로. 한글도 '타일 위에 연못 같은 그물 무늬가 아주 옅게 비침' / '타일 위 옅은 그물 무늬가 은은하게 밝아진 뒤 멈춤'으로 맞춘다."
+  },
+  {
+   "id": "q26-c8-stripe",
+   "cut": 8,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "움직임 'sharply outlines one clear wavy stripe of tiles'에서 물결 줄무늬와 테두리가 첫 장면에 없다. 영상이 테두리를 새로 그리지 못하면 민트 빛만 지나가고 '숨은 수요 패턴을 찾아요'가 보이지 않는다.",
+   "suggestion": "scene에 줄무늬를 미리 둔다: '... a wooden grid tray of dim yellow, ochre, and lavender tiles; one wavy stripe of slightly brighter yellow tiles runs across it.' motion은 'A mint-green glow sweeps across the tray and the wavy stripe of yellow tiles lights up mint-green, then everything holds still.'로. 한글도 '그중 조금 밝은 노란 타일이 물결 모양 한 줄' / '민트 빛이 쓸고 지나가며 물결 모양 줄이 민트로 켜진 뒤 멈춤'으로 맞춘다."
+  }
+ ],
+ "q27": [
+  {
+   "id": "q27-c6-order",
+   "cut": 6,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "'함께 재야 짝이 맞아요'라는 이 컷의 결말은 두 막대의 구슬 다섯 개가 같은 불규칙 순서(white, navy, navy, white, navy)로 그려져야만 성립한다. 4스텝 Qwen은 두 줄에 같은 불규칙 순서를 정확히 되풀이하지 못하는 일이 잦다. 순서가 어긋나면 막대가 붙어도 짝이 맞지 않는 그림이 된다.",
+   "suggestion": "칸을 넷으로 줄이고 색을 크게 대비시킨다: 'two wooden strips set far apart; each has four large compartments holding one bead each in the same order: white, navy, navy, white.' 또는 순서 맞추기 대신 'each white bead on the left strip faces a white bead on the right strip'으로 맞대는 쌍을 강조한다. 한글도 같은 수(칸 넷, 하양·남색·남색·하양)로 고친다."
+  }
+ ],
+ "q28": [
+  {
+   "id": "q28-c3-order",
+   "cut": 3,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "'each stacked from the same sky-blue, yellow, and brown blocks in a different order'는 4스텝 모델이 세 탑을 같은 순서로 그려 버리기 쉽다. 그러면 '순서를 다 바꿔'라는 이 컷의 핵심이 사라진다.",
+   "suggestion": "탑마다 순서를 적어 준다: 'the left tower has sky-blue at the bottom, the middle tower has yellow at the bottom, the right tower has brown at the bottom.' 한글도 '왼쪽 탑은 하늘색이, 가운데는 노랑이, 오른쪽은 갈색이 맨 아래'로 맞춘다."
+  }
+ ],
+ "q29": [
+  {
+   "id": "q29-c1-spawn",
+   "cut": 1,
+   "severity": "must",
+   "kind": "generation",
+   "issue": "q29 컷 1은 편의 첫 화면(궁금증을 여는 컷)인데 위험 두 가지가 겹친다. (1) 움직임 'Two more blank cards slide onto the top of the tall stack'은 첫 장면에 없는 카드 두 장을 영상이 새로 만들어야 한다. Wan I2V는 이런 지시에서 맨 위 카드를 일그러뜨리거나 갑자기 튀어나오게 만들기 쉽다. (2) 크림색 카드 더미는 설문지로 읽히게 만든 소품이라, 4스텝 경량판(부정 프롬프트 무효)에서 줄이나 글씨가 찍히기 쉽다.",
+   "suggestion": "영문 scene에 'Beside the stack, two loose blank cream clay cards lie flat on the table.'를 넣고, motion을 'The two loose blank cards beside the stack slide up onto its top, then everything holds still.'로 바꾼다(한글도 '더미 옆에 낱장 빈 카드 두 장이 놓여 있음' / '옆의 빈 카드 두 장이 더미 맨 위로 올라간 뒤 멈춤'). 글자 위험을 줄이려면 카드 대신 'a very tall stack of thin cream clay tiles, each with three small raised empty rings'처럼 카드라는 말을 빼는 것도 좋다."
+  },
+  {
+   "id": "q29-c7-flight",
+   "cut": 7,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "솟은 타일 셋이 아래 쟁반에서 떠올라 위쪽 '세워 둔' 격자판 곡선의 골짜기 바닥에 내려앉는다. 먼 거리를 위로 날아 세로 면에 붙어야 하는 움직임이라 Wan이 5초 안에 자연스럽게 끝내기 어렵다. 타일이 공중에서 녹거나 판 앞에 떠 버릴 수 있다.",
+   "suggestion": "거리를 줄인다: 쟁반을 격자판 바로 앞 아래에 두고 'a short glowing rail runs from the three raised tiles up to the deepest valley'를 넣은 뒤, motion을 'The raised pink, blue, and peach tiles slide up the short rail and settle at the bottom of the deepest valley'로. 또는 날지 않고 'The deepest valley and the three raised tiles glow mint-green together'처럼 빛으로 같은 것임을 보인다."
+  },
+  {
+   "id": "q29-c3-atoms",
+   "cut": 3,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "한 겹으로 흩어진 '많은' 회색 원자 구슬이 격자 칸으로 굴러 들어가 가지런히 줄을 서야 한다. 많은 작은 물체가 동시에 질서를 찾는 움직임은 Wan에서 구슬이 늘거나 줄고 녹아 붙기 쉽다.",
+   "suggestion": "수를 정해 줄인다: 'nine round gray clay atom beads scattered loosely across a shallow three-by-three grid tray'와 'The nine gray atom beads roll into the nine cells, one bead in each, then everything holds still.' 한글도 '구슬 아홉 개, 3×3 칸'으로 맞춘다."
+  },
+  {
+   "id": "q29-c9-dots-on-line",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 비교 그래프 겹침",
+   "issue": "q29 컷 9 의 '점그래프 둘: 회색 점은 회색 선 둘레에 흩어짐, 민트 점은 굵은 민트 선 위에 딱 놓임'은 q10 c9, q02 c9 와 꼴이 같은 '격자판 둘 회색 대 민트 선'이다. 움직임('민트 점들이 선을 따라 차례로 빛남')도 q21 c8 과 같다. 이 편의 대표 사물(컷 1 크림색 카드 더미, 컷 7~8 타일 쟁반)이 결말에 나오지 않는다.",
+   "suggestion": "q29 컷 9 를 카드 더미 비교로 바꾼다. 조용한 연구실 책상 위 왼쪽에 높은 회색 카드 더미가 기울고 둘레에 파스텔 타일이 흩어져 있다. 오른쪽에는 분홍·파랑·살구 타일을 하나씩 얹은 얇은 카드 세 장이 민트 테 받침 위에 반듯하게 놓여 있다. 움직임: '왼쪽 회색 더미가 살짝 더 기울고 오른쪽 세 장은 반듯한 채 멈춤'. 컷 1 의 높은 카드 더미를 받아 '군더더기를 덜었다'가 보인다."
+  }
+ ],
+ "q30": [
+  {
+   "id": "q30-c6-small",
+   "cut": 6,
+   "severity": "should",
+   "kind": "readability",
+   "issue": "'Only the pale gold bar rises a little above the gray bar'에서 차이가 작다. 짧은 막대 둘이 칩 옆에 작게 놓여 있어 9:16 화면에서 '조금'이 안 보일 수 있다. 또 히트맵의 금빛 무리(차이가 큰 곳)와 막대가 솟는 것 사이의 인과가 움직임에 없다. 그래서 '차이가 클 때만 양자가 앞설 여지'가 '아무 일 없음'으로 읽힐 위험이 있다.",
+   "suggestion": "움직임으로 인과를 잇는다: 'The raised gold cluster on the heatmap glows, and only then the pale gold bar rises clearly, about a third taller than the gray bar, then everything holds still.' 막대도 'two clay bars, clearly visible'로 키운다. '여지'라는 신중함은 '셋째쯤'처럼 적당한 차이로 지킨다. 한글도 '금빛 무리가 빛난 뒤 연금빛 막대만 회색보다 눈에 띄게 솟은 뒤 멈춤'으로 맞춘다."
+  },
+  {
+   "id": "q30-c3-split",
+   "cut": 3,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "작은 칩 셋(칩마다 원자 장식)과 작은 컴퓨터 셋이 3줄 쟁반에 있고, 그 위에서 구슬이 굴러 내려와 '여섯 곳에 고르게 나뉘는' 움직임이다. 같은 소품이 여섯 번 되풀이되는 데다 여러 입자가 여러 목표로 갈라지는 움직임이라, Wan에서 구슬이 뭉개지거나 소품이 녹을 위험이 크다.",
+   "suggestion": "두 줄로 줄이고 흐름 하나로 바꾼다: 'A wooden grid tray with two rows ...'과 함께 motion을 'A stream of data beads flows down a center rail from the dish and branches evenly into both rows, then everything holds still.'로. 또는 구슬은 이미 칸마다 놓아 두고 'The chip and the computer in each row glow softly at the same moment'처럼 '나란히 겨룸'을 빛으로 보여 준다."
+  },
+  {
+   "id": "q30-c7-layout",
+   "cut": 7,
+   "severity": "should",
+   "kind": "generation",
+   "issue": "표의 짜임이 애매하다. 칩이 'left column' 머리, 컴퓨터가 'right column' 머리인데, 세 줄은 그릇으로 시작한다. 그러면 그릇 열이 따로 있는 3열 표인지 알 수 없다. 소품도 칩·컴퓨터·그릇 셋·체크 여럿·쟁반으로 4개를 넘는다. 그릇 내용물을 연보라 구슬·살구 큐브·'mixed rings'처럼 셋 다 다르게 한 것도 작은 그림에 부담이다. 짜임이 틀어지면 '데이터마다 맞는 쪽이 다르다'가 안 읽힌다.",
+   "suggestion": "열을 분명히 적고 두 줄로 줄인다: 'A wooden grid tray with three columns and two rows: the first column holds a dish of lavender beads in the top row and a dish of peach beads in the bottom row; the middle column is headed by a small glowing square quantum chip ..., the right column by a small gray clay computer with a blank screen. A green check piece hovers over the middle cell in the top row and over the right cell in the bottom row.' 한글도 같은 짜임으로 맞춘다."
+  },
+  {
+   "id": "q30-c1-scale",
+   "cut": 1,
+   "severity": "should",
+   "kind": "같은 소품 상징 되풀이",
+   "issue": "저울이 다섯 편에 '맞섬·견줌'의 상징으로 나오고, 움직임도 거의 같다(번갈아 기울다 수평/되돌아옴): q01 c2(물결 대 알갱이), q12 c5(장자 대 혜자), q19 c1(따로 준 효과 합 대 함께 준 효과), q25 c5(아인슈타인 대 보른), q30 c1(양자 칩 대 회색 컴퓨터). 특히 컷 1 에 저울을 쓴 편이 q19 와 q30 둘이라 첫 화면이 겹친다. q19 는 '합과 같을까?'라는 물음이 저울과 바로 맞고, q30 은 저울이 아니어도 된다.",
+   "suggestion": "q30 컷 1 을 바꾼다. 예: 가운데 연보라·연살구 데이터 구슬 그릇에서 갈라진 레일 두 갈래가 왼쪽 원자 장식이 뜬 빛나는 네모 양자 칩과 오른쪽 키보드 없는 회색 컴퓨터로 이어지고, 레일 끝 둥근 등 두 개는 아직 꺼져 있다. 움직임: '구슬 하나가 갈림목에서 좌우로 흔들리다 멈춤'. 컷 2·3 의 구슬 그릇·칩·컴퓨터와 그대로 이어진다. 나머지 저울(q01 c2, q12 c5, q25 c5)은 앞뒤 맥락상 둬도 된다."
+  },
+  {
+   "id": "q30-c9-targets-same-as-q06-c9",
+   "cut": 9,
+   "severity": "should",
+   "kind": "컷9 비교 그래프 겹침",
+   "issue": "q30 컷 9 '왼쪽 회색 다트가 흩어진 회색 과녁 / 받침대 위 민트 다트가 가운데 모인 과녁'이 q06 컷 9 '왼쪽 회색 화살이 흩어진 과녁 / 오른쪽 민트 화살이 가운데 모인 과녁'과 같은 비교 꼴이다. 둘 다 학계 결말이다. q06 은 컷 1 부터 화살·과녁이 이어지는 편이라 과녁이 주제 그 자체다.",
+   "suggestion": "q30 컷 9 를 바꾼다. 돌 아치는 두고, 앞 돌 받침대 위에 컷 7 의 나무 격자 쟁반 표(칩 열·회색 컴퓨터 열, 줄마다 초록 체크)를 크게 세운다. 그 곁 작은 막대판에 연금빛이 민트로 켜진 짝 막대를 둔다. 움직임: '줄마다 초록 체크가 차례로 빛난 뒤 멈춤'. 과녁과 다트는 쓰지 않는다."
+  }
+ ]
+}

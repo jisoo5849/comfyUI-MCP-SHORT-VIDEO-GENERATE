@@ -1,0 +1,110 @@
+{
+ "title": "EP.11 라플라스의 악마 vs 불확정성",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "세상 모든 원자를 알면 / 미래를 다 맞힐 수 있을까요?",
+   "scene": "A dark wood-paneled study at night, with a tall window onto a starry sky. On a heavy oak desk in the upper middle stands a large antique brass orrery, a clockwork model of the planets, perfectly ordered, its polished brass rings and small glossy planet spheres lit by warm gold lamp light. Fine golden dust motes glint in the air, and thin golden orbit lines of light circle each planet. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The brass rings of the orrery turn slowly in perfect rhythm and the golden dust motes glint as they drift, then everything holds still.",
+   "phrases": [
+    "세상 모든 원자를",
+    "알면 미래를",
+    "다 맞힐 수 있을까요?"
+   ]
+  },
+  {
+   "subtitle": "19세기 수학자 라플라스는 모든 / 걸 아는 '악마'를 상상했죠.",
+   "scene": "Close view of the large antique brass orrery, a clockwork model of the planets on the heavy oak desk in the dark wood-paneled study at night. Ahead of every small glossy planet sphere, a fine golden path of light traces exactly where it will travel next, every route already known. Beside it rest an antique brass pocket watch and a small brass magnifier on blank parchment sheets. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The orrery turns slowly and the golden paths ahead of each planet sphere glow a little brighter in perfect order, then everything holds still.",
+   "phrases": [
+    "19세기 수학자",
+    "라플라스는 모든 걸",
+    "아는 '악마'를 상상했죠"
+   ]
+  },
+  {
+   "subtitle": "하지만 양자역학의 '불확정성' / 원리가 이 꿈을 깼습니다.",
+   "scene": "The same large antique brass orrery, a clockwork model of the planets on the heavy oak desk, now in cool blue light. Its small glossy planet spheres have blurred into soft hazy glows of flickering blue light, and the neat golden orbit lines around them have dissolved into a fuzzy, noisy shimmer, so no path can be traced. The dark wood-paneled study at night sinks into deep navy shadow. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue haze around each planet sphere flickers and wavers softly while the orrery itself stays still, then everything holds still.",
+   "phrases": [
+    "하지만",
+    "양자역학의 '불확정성'",
+    "원리가 이 꿈을 깼습니다"
+   ]
+  },
+  {
+   "subtitle": "실제로 자연과 현장 데이터엔 / 늘 거친 잡음이 섞여 있죠.",
+   "scene": "A dim research lab at night with rain streaking the window over a dark city. In the upper middle, a slim monitor displays one jagged, shaky wave line in soft coral-red, full of rough spikes, with no axes or writing. Beside it on the steel bench sits a small white weather sensor unit with a short antenna and one tiny blue status light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Raindrops run slowly down the window and the jagged coral-red line on the monitor flickers, then everything holds still.",
+   "phrases": [
+    "실제로 자연과",
+    "현장 데이터엔",
+    "늘 거친 잡음이",
+    "섞여 있죠"
+   ]
+  },
+  {
+   "subtitle": "기존 AI는 이 잡음에 흔들리지만, / 양자 계산은 훨씬 강합니다.",
+   "scene": "Two slim monitors side by side on the dark steel lab bench. The left one, in plain grey light, displays a wobbly, shaky line under a haze of noisy grey specks. The right one displays a smooth calm blue curve, and in front of it a transparent glass sphere with a small golden arrow inside glows steady blue. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The grey line on the left wobbles slightly while the blue curve on the right stays calm and the glass sphere glows a little brighter, then everything holds still.",
+   "phrases": [
+    "기존 AI는 이 잡음에",
+    "흔들리지만,",
+    "양자 계산은",
+    "훨씬 강합니다"
+   ]
+  },
+  {
+   "subtitle": "다만 잡음에 강한 양자 / 알고리즘을 직접 짜긴 어렵죠.",
+   "scene": "A dim research office late at night, lit by one desk lamp. An empty office chair is pushed back from the desk. In the upper middle, a slim monitor displays a dense knot of tangled wavy lines glowing soft coral-red, impossible to read. Blank paper sheets and a small brass magnifier lie scattered on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled coral-red lines on the monitor flicker faintly and the lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "다만 잡음에",
+    "강한 양자 알고리즘을",
+    "직접 짜긴 어렵죠"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 양자 / 코딩을 자동 구현합니다.",
+   "scene": "A bright white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor displays wordless colored rounded blocks in a neat flowchart. A small brass magnifier rests in front of the box. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "양자 코딩을",
+    "자동 구현합니다"
+   ]
+  },
+  {
+   "subtitle": "이어서 잡음에 흔들리지 않는 / 양자 AI 모델링까지 해내죠.",
+   "scene": "On a white desk sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it floats a ribbon of light that is jagged and coral-red on the left, passes through three thin glowing rings, and flows out smooth and mint-green on the right. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green end of the ribbon glows brighter and the three thin rings pulse softly in turn, then everything holds still.",
+   "phrases": [
+    "이어서 잡음에",
+    "흔들리지 않는 양자",
+    "AI 모델링까지 해내죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 거친 데이터에서도 연구 / 정확도를 확실히 높입니다.",
+   "scene": "A calm research lab in morning light. In the upper middle, a slim monitor displays one crisp smooth curve climbing to a bright mint-green peak, with no axes. Below it on the bench sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green peak of the curve glows brighter and the analysis box pulses softly once, then everything holds still.",
+   "phrases": [
+    "그 결과",
+    "거친 데이터에서도",
+    "연구 정확도를",
+    "확실히 높입니다"
+   ]
+  },
+  {
+   "subtitle": "불확실한 세상 속 해답, / StatUpAI로 연구하세요.",
+   "scene": "The dark wood-paneled study at night. In the upper middle, on the heavy oak desk, sits a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, its mint-green glow clearing a soft blue haze around it. Behind it, in soft focus, stands the large antique brass orrery, a clockwork model of the planets. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue haze fades gently as the analysis box glows brighter mint-green, while the orrery behind stays still, then everything holds still.",
+   "phrases": [
+    "불확실한 세상 속 해답,",
+    "StatUpAI로",
+    "연구하세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

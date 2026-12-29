@@ -1,0 +1,54 @@
+{
+ "id": 11,
+ "pid": "36c78ad9-02c9-4171-9635-abe886712ce8",
+ "status": "success",
+ "wait_sec": 1419,
+ "run_sec": 1422,
+ "files": {
+  "mp4": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_00065_.mp4",
+  "voice": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_voice_00065.flac",
+  "bgm": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_bgm_00065.flac"
+ },
+ "checks": {
+  "총 길이": {
+   "sec": 101.25,
+   "ok": false
+  },
+  "소리": {
+   "audio_streams": 1,
+   "ok": true
+  },
+  "컷 수": {
+   "cutlist": 24,
+   "plan": 24,
+   "ok": true
+  },
+  "금지 표현": {
+   "hits": [],
+   "ok": true
+  },
+  "StatUpAi 발음": {
+   "ok": null,
+   "note": "해당 없음"
+  }
+ },
+ "final": "C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_10-12편_20261220\\11_시가연기와_은.mp4",
+ "card": {
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_10-12편_20261220\\11_시가연기와_은.mp4",
+  "card": "sf67_end2.png",
+  "audio": "bgm",
+  "gain": 0.979,
+  "bgm_used_sec": 1.75,
+  "in_sec": 101.25,
+  "out_sec": 103.25,
+  "card_sec": 2.0,
+  "size": "720x1280",
+  "fps": "16/1"
+ },
+ "record": {
+  "code": 0,
+  "out": "기록함: logs/cycles.jsonl (사이클 511), logs/cycle_511.md, logs/cycle_511/ (기획·컷 목록·공통 칸 사본)\n  변경 노드 0개\n  산출물 shorts_kit_00065_.mp4: 101.25초, 소리 있음\n  산출물 11_시가연기와_은.mp4: 103.25초, 소리 있음\n다음: logs/cycle_NN.md 의 사람 칸(점검 결과·평가)을 채우고 8단계 회고로.\n",
+  "err": ""
+ },
+ "test": false
+}

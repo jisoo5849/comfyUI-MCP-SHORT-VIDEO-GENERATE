@@ -1,0 +1,54 @@
+{
+ "id": 9,
+ "pid": "b91c1176-5139-47e8-9708-25501269f846",
+ "status": "success",
+ "wait_sec": 1116,
+ "run_sec": 1121,
+ "files": {
+  "mp4": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_00062_.mp4",
+  "voice": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_voice_00062.flac",
+  "bgm": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_bgm_00062.flac"
+ },
+ "checks": {
+  "총 길이": {
+   "sec": 82.19,
+   "ok": false
+  },
+  "소리": {
+   "audio_streams": 1,
+   "ok": true
+  },
+  "컷 수": {
+   "cutlist": 19,
+   "plan": 19,
+   "ok": true
+  },
+  "금지 표현": {
+   "hits": [],
+   "ok": true
+  },
+  "StatUpAi 발음": {
+   "ok": null,
+   "note": "해당 없음"
+  }
+ },
+ "final": "C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_9편_20261220\\09_그로버_알고리즘.mp4",
+ "card": {
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_9편_20261220\\09_그로버_알고리즘.mp4",
+  "card": "sf67_end0.png",
+  "audio": "bgm",
+  "gain": 0.948,
+  "bgm_used_sec": 1.812,
+  "in_sec": 82.188,
+  "out_sec": 84.188,
+  "card_sec": 2.0,
+  "size": "720x1280",
+  "fps": "16/1"
+ },
+ "record": {
+  "code": 0,
+  "out": "기록함: logs/cycles.jsonl (사이클 509), logs/cycle_509.md, logs/cycle_509/ (기획·컷 목록·공통 칸 사본)\n  변경 노드 0개\n  산출물 shorts_kit_00062_.mp4: 82.19초, 소리 있음\n  산출물 09_그로버_알고리즘.mp4: 84.19초, 소리 있음\n다음: logs/cycle_NN.md 의 사람 칸(점검 결과·평가)을 채우고 8단계 회고로.\n",
+  "err": ""
+ },
+ "test": false
+}

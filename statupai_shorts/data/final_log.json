@@ -1,0 +1,214 @@
+{
+ "06": {
+  "change": {
+   "1": 33.93,
+   "2": 0.0,
+   "3": 25.33,
+   "4": 3.57,
+   "5": 2.34
+  },
+  "still": [
+   "1",
+   "3"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\06_결측치_자동보정.mp4",
+  "ok": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "07": {
+  "change": {
+   "1": 0.25,
+   "2": 6.21,
+   "3": 0.73,
+   "4": 2.25,
+   "5": 35.02
+  },
+  "still": [
+   "2",
+   "4",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\07_이상치_노이즈_제거.mp4",
+  "ok": true,
+  "manual": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "08": {
+  "change": {
+   "1": 38.91,
+   "2": 2.41,
+   "3": 0.0,
+   "4": 0.24,
+   "5": 20.67
+  },
+  "still": [
+   "1",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\08_실시간_데이터_헬스체크.mp4",
+  "ok": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "10": {
+  "change": {
+   "1": 124.71,
+   "2": 1.11,
+   "3": 0.1,
+   "4": 18.99,
+   "5": 2.41
+  },
+  "still": [
+   "1",
+   "3",
+   "4"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\10_발표용_시각화_즉시생성.mp4",
+  "ok": true,
+  "manual": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "13": {
+  "change": {
+   "1": 57.74,
+   "2": 1.69,
+   "3": 0.18,
+   "4": 0.0,
+   "5": 0.7
+  },
+  "still": [
+   "1",
+   "3"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\13_5개_분석파이프라인.mp4",
+  "ok": true,
+  "manual": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "14": {
+  "change": {
+   "1": 0.35,
+   "2": 5.18,
+   "3": 0.74,
+   "4": 2.09,
+   "5": 14.98
+  },
+  "still": [
+   "2",
+   "3",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\14_비전문가도_SCI급분석.mp4",
+  "ok": true,
+  "manual": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "15": {
+  "change": {
+   "1": 5.32,
+   "2": 3.06,
+   "3": 0.0,
+   "4": 88.9,
+   "5": 14.45
+  },
+  "still": [
+   "1",
+   "4",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\15_클릭몇번이면_끝.mp4",
+  "ok": true,
+  "shake_fix": "2026-12-08 smooth push-in (perspective)"
+ },
+ "63": {
+  "change": {
+   "1": 84.41,
+   "2": 0.3,
+   "3": 6.95,
+   "4": 1.62,
+   "5": 24.28
+  },
+  "still": [
+   "1",
+   "3",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\63_양자_인지란.mp4",
+  "ok": true
+ },
+ "62": {
+  "change": {
+   "1": 34.97,
+   "2": 18.65,
+   "3": 7.97,
+   "4": 19.86,
+   "5": 21.23
+  },
+  "still": [
+   "1",
+   "2",
+   "4",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\62_마음의_중첩.mp4",
+  "ok": true,
+  "manual": true,
+  "note": "auto picked all 5; only k3 LTX kept (rotating state arrow, shake 0.005px). k1/k2 LTX drift 30-59px with 0.10/0.20px shake -> still"
+ },
+ "56": {
+  "change": {
+   "1": 14.89,
+   "2": 0.77,
+   "3": 24.85,
+   "4": 2.39,
+   "5": 44.54
+  },
+  "still": [
+   "1",
+   "3",
+   "4",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\56_질문의_순서.mp4",
+  "ok": true,
+  "manual": true,
+  "note": "k4 LTX: check vanished, bars fell -> still"
+ },
+ "59": {
+  "change": {
+   "1": 9.01,
+   "2": 0.0,
+   "3": 45.03,
+   "4": 2.89,
+   "5": 1.44
+  },
+  "still": [
+   "1",
+   "3",
+   "4"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\59_린다_문제.mp4",
+  "ok": true,
+  "manual": true,
+  "note": "k4 LTX: y-axis broke -> still"
+ },
+ "01": {
+  "change": {
+   "1": 110.02,
+   "2": 17.85,
+   "3": 0.0,
+   "4": 1.07,
+   "5": 7.3
+  },
+  "still": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\01_3분만에_박사급_인사이트.mp4",
+  "ok": true,
+  "manual": true,
+  "note": "30 s layout. LTX changed all 5: k1 garbled WEEKS + extra clocks, k2 top arrow gone, k3 accuracy bars collapsed, k4 step arrows gone, k5 report shrank + stray line -> stills; ending card k6 LTX; audio: scene 1 LTX clicks (louder than music) removed before 5.5 s -> music only (fixaud.py), original story kept as vids/s01_story_orig.mp4"
+ }
+}

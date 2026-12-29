@@ -1,0 +1,107 @@
+{
+ "title": "EP.06 양자 도약 (Quantum Jump)",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "계단을 밟지 않고 단숨에 / 위층으로 순간이동한다면요?",
+   "scene": "A calm white space in soft navy and blue light. In the upper middle rises a minimalist white staircase. A small glowing blue glass orb rests on the top step, while only a faint fading blue afterglow remains on the bottom step. The middle steps between them stay clean and untouched. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue orb on the top step glows brighter while the faint afterglow on the bottom step fades away, then everything holds still.",
+   "phrases": [
+    "계단을 밟지 않고",
+    "단숨에 위층으로",
+    "순간이동한다면요?"
+   ]
+  },
+  {
+   "subtitle": "중간 단계 없이 한계를 뛰어넘는 / '양자 도약' 현상입니다.",
+   "scene": "A deep navy space. In the upper middle glow three thin concentric rings of soft light around a soft bright core, like orbits. A small golden particle shines on the outermost ring, and a faint fading golden afterglow remains on the innermost ring, with nothing on the ring between them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden particle on the outer ring flares brightly and a soft ring of light spreads from it, while the inner afterglow fades, then everything holds still.",
+   "phrases": [
+    "중간 단계 없이 한계를",
+    "뛰어넘는 '양자 도약'",
+    "현상입니다"
+   ]
+  },
+  {
+   "subtitle": "반면 요즘 딥러닝 연구는 데이터만 / 늘려선 한계에 부딪히죠.",
+   "scene": "A plain grey server room under dull grey light. In the upper middle a slim monitor glows plain grey with one smooth curve that rises and then flattens into a level line. Beside it stands a tall stack of six plain grey hard drives with small dull status lights, yet the line on the screen stays flat. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The flat line on the grey monitor flickers faintly and the dull status lights blink slowly, then everything holds still.",
+   "phrases": [
+    "반면 요즘 딥러닝 연구는",
+    "데이터만 늘려선",
+    "한계에 부딪히죠"
+   ]
+  },
+  {
+   "subtitle": "그래서 이 한계를 단숨에 넘을 / 양자 계산이 필요합니다.",
+   "scene": "A minimalist white staircase rises above a flat plain grey landing in soft navy light. In the upper middle, a transparent glass sphere with a small golden arrow inside rests on the top step, glowing blue and gold, high above the dim flat grey landing below. A soft arc of blue and gold light curves from the landing up to the top step. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glass sphere on the top step glows brighter blue and gold and the arc of light shimmers softly, then everything holds still.",
+   "phrases": [
+    "그래서 이 한계를",
+    "단숨에 넘을 양자 계산이",
+    "필요합니다"
+   ]
+  },
+  {
+   "subtitle": "하지만 AI 연구자가 양자 / 코딩까지 새로 익히긴 버겁죠.",
+   "scene": "An office desk late at night, lit by one small desk lamp. In the upper middle a slim monitor glows soft coral-red with dense tangled abstract wavy shapes that cannot be read. Beside it stands a tall stack of plain unmarked notebooks, and an empty office chair is pushed back from the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The tangled shapes on the monitor flicker faintly in coral-red and the desk lamp light dims a little, then everything holds still.",
+   "phrases": [
+    "하지만 AI 연구자가",
+    "양자 코딩까지",
+    "새로 익히긴 버겁죠"
+   ]
+  },
+  {
+   "subtitle": "복잡한 수식과 알고리즘 / 구현이 큰 벽이기 때문입니다.",
+   "scene": "A minimalist white staircase in dim navy light. Standing across its lowest steps is a tall dark glass wall panel filled with faint tangled abstract curving shapes and dots that cannot be read, glowing soft coral-red. A small glowing blue glass orb rests on the floor in front of the wall, unable to climb. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow of the glass wall pulses slowly and the faint shapes on it flicker, then everything holds still.",
+   "phrases": [
+    "복잡한 수식과",
+    "알고리즘 구현이",
+    "큰 벽이기 때문입니다"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 이 알고리즘을 자동 작성합니다.",
+   "scene": "A bright tidy white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart. In front rests a small glowing blue glass orb. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "이 알고리즘을",
+    "자동 작성합니다"
+   ]
+  },
+  {
+   "subtitle": "나아가 한계를 넘는 양자 AI / 모델링까지 수행해 주죠.",
+   "scene": "A calm white and navy room. A glowing 3D network of layered spheres floats above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Behind them rises a minimalist white staircase, with a small glowing blue glass orb shining on its top step. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows and the blue orb on the top step glows brighter, then everything holds still.",
+   "phrases": [
+    "나아가 한계를 넘는 양자",
+    "AI 모델링까지",
+    "수행해 주죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 정체된 모델 정확도를 / 높여 AI 연구를 이끕니다.",
+   "scene": "A bright modern research office in daylight. In the upper middle a slim monitor glows with one smooth line that runs level in plain grey, then steps up to a higher level and continues in bright mint-green. Below it on the white desk stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green part of the line glows brighter and the analysis box glows softly, then everything holds still.",
+   "phrases": [
+    "그 결과 정체된 모델",
+    "정확도를 높여",
+    "AI 연구를 이끕니다"
+   ]
+  },
+  {
+   "subtitle": "AI 연구의 양자 도약, / StatUpAI로 시작하세요.",
+   "scene": "A minimalist white staircase rises in soft navy and gold light, with a small glowing blue glass orb shining on its top step. In front, on a white desk in the upper middle, stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blue orb on the top step glows brighter and the analysis box glows mint-green once, then everything holds still.",
+   "phrases": [
+    "AI 연구의 양자 도약,",
+    "StatUpAI로",
+    "시작하세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

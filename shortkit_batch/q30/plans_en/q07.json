@@ -1,0 +1,41 @@
+{
+  "title": "짝 돌이 하나만 남는 바둑",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "돌 두 개를 짝으로 두면 / 닿을 때 하나만 남는 바둑이 있대요",
+      "scene": "A plain wooden Go board with only engraved grid lines sits in the upper middle. Two smoky clear glass Go stones rest on two far-apart points, joined by a thin glowing golden thread of light; the board is otherwise completely empty. A closed lidded round wooden bowl stands beside the board. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden thread between the two glass stones slowly pulses brighter and dimmer like a heartbeat, then everything holds still."
+    },
+    {
+      "subtitle": "실제 양자 바둑 연구에선 / 얽힌 빛 쌍을 재서 남을 돌을 정해요",
+      "scene": "On the left sits one small clay light box with a small clear crystal block set on its front. From the crystal, two thin golden beams fan out in a V shape to a wooden Go board on the right, each touching one of two far-apart smoky clear glass stones. A solid white stone sits right next to the left glass stone. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the far right glass stone turns into a solid opaque black stone, then everything holds still."
+    },
+    {
+      "subtitle": "얽힘으로 묶인 짝은 떨어져도 / 측정 결과가 서로 맞물려요",
+      "scene": "Two transparent glass qubit spheres with a small golden arrow inside, both arrows lying sideways, stand on small pedestals at the far left and far right, joined by a softly glowing golden thread. Below lies a wooden tray of two rows by two cells, each holding a flat cream clay tile, with small golden up and down arrow pieces along its top and left edges. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the top-left and bottom-right tiles rise up tall and turn mint, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 양자 회로 속 / 얽힘으로 변수를 함께 배워요",
+      "scene": "A clay flow diagram: lavender, yellow, and sky blue data cylinders on the left send arrow rails into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. High above it float three transparent glass qubit spheres, each with a small golden arrow inside, linked in a triangle by golden threads. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Glowing particles travel from the three cylinders along the rails into the box, then everything holds still."
+    },
+    {
+      "subtitle": "변수를 따로 보면 놓치기 쉬운 / 서로 엮인 관계까지 잡아내요",
+      "scene": "In the back sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front lies a wooden tray of three rows by three cells, each with a cream clay tile; the top-right and bottom-left corner tiles are slightly raised. Small lavender, yellow, and sky blue discs line its top and left edges. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the two raised corner tiles fill with deep mint, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 변수 사이 관계를 반영해 / 예측이 실제에 더 다가가요",
+      "scene": "Two clay stands each hold three clear glass tubes, each with a thin golden ring. Left, before a gray clay computer, gray liquid sits above one ring, far below one, and close under one. Right, before a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, mint liquid sits a little below each ring. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint liquid in the three right tubes rises and stops just short of each golden ring, then everything holds still."
+    },
+    {
+      "subtitle": "대여소마다 엮인 자전거 수요를 / 함께 보는 AI 모델이 더 정확해요",
+      "scene": "Three small roofed clay bicycle docks stand in a row, holding one, two, and three chunky, simple parked clay bicycles; each roof carries a small unlit round lamp. In the front center, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, sends three mint rails out to the three docks. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Mint light flows along the three rails and lights the roof lamps one after another, then everything holds still."
+    }
+  ]
+}

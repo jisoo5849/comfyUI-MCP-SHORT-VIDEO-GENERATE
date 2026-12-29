@@ -1,0 +1,49 @@
+{
+ "id": 2,
+ "pid": "bd0f3e8d-0e03-4336-a026-2f9bbec38d79",
+ "status": "success",
+ "wait_sec": 815,
+ "run_sec": 830,
+ "files": {
+  "mp4": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_00005_.mp4",
+  "voice": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_voice_00005.flac",
+  "bgm": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_bgm_00005.flac"
+ },
+ "checks": {
+  "총 길이": {
+   "sec": 35.44,
+   "ok": null
+  },
+  "소리": {
+   "audio_streams": 1,
+   "ok": true
+  },
+  "컷 수": {
+   "cutlist": 7,
+   "plan": 7,
+   "ok": true
+  },
+  "금지 표현": {
+   "hits": [],
+   "ok": true
+  },
+  "StatUpAi 발음": {
+   "ok": null,
+   "note": "사람 확인 필요(목소리만 flac 의 마지막 컷)"
+  }
+ },
+ "final": "C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\_시험\\02_하이브리드로_한_단계_높인_예측_정확도_구체장면.mp4",
+ "card": {
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\_시험\\02_하이브리드로_한_단계_높인_예측_정확도_구체장면.mp4",
+  "card": "sf67_end2.png",
+  "audio": "bgm",
+  "gain": 0.996,
+  "in_sec": 35.438,
+  "out_sec": 36.438,
+  "card_sec": 1.0,
+  "size": "720x1280",
+  "fps": "16/1"
+ },
+ "record": null,
+ "test": true
+}

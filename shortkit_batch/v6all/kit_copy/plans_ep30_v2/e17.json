@@ -1,0 +1,107 @@
+{
+ "title": "EP.17 양자 중첩과 병렬 연산",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "도서관 책 100만 권을 눈 깜짝할 / 새 읽는다면 어떨까요?",
+   "scene": "Inside a grand round library at night, tall dark wooden bookshelves with plain blank spines curving into darkness. In the upper middle, six plain leather books floating in the air with their blank pages fanned out, all glowing warm gold at the same moment. Fine golden dust drifts through the soft light, and a polished reading table stands below. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. All six floating books glow brighter at the same instant and the golden dust drifts slowly, then everything holds still.",
+   "phrases": [
+    "도서관 책 100만 권을",
+    "눈 깜짝할 새 읽는다면",
+    "어떨까요?"
+   ]
+  },
+  {
+   "subtitle": "양자 중첩이 만드는 병렬 / 연산이 바로 이런 모습입니다.",
+   "scene": "Inside a grand round library at night, tall dark wooden bookshelves with plain blank spines curving into darkness. In the middle floats a transparent glass sphere with a small golden arrow inside, glowing a mix of blue and gold. Around it, six plain leather books floating in the air with their blank pages fanned out send soft ribbons of blue light into the sphere, all at the same time. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The ribbons of blue light from all six books brighten together and the golden arrow in the sphere turns slowly, then everything holds still.",
+   "phrases": [
+    "양자 중첩이",
+    "만드는 병렬 연산이",
+    "바로 이런 모습입니다"
+   ]
+  },
+  {
+   "subtitle": "기존 컴퓨터는 책을 한 권씩 / 순서대로 꺼내 읽지만,",
+   "scene": "A plain grey reading desk at the foot of a dark bookshelf. On the left sits a small desktop computer with a blank softly glowing screen in plain grey light. In front of it stands one straight row of six plain closed books with blank spines. Only the first book on the left glows faintly; the others wait in grey shadow. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The faint glow on the first book fades and the second book lights up, one at a time, while the others stay grey, then everything holds still.",
+   "phrases": [
+    "기존 컴퓨터는 책을",
+    "한 권씩 순서대로",
+    "꺼내 읽지만,"
+   ]
+  },
+  {
+   "subtitle": "양자컴퓨터는 수많은 페이지를 / 한꺼번에 펼쳐 처리하죠.",
+   "scene": "A dark navy space. In the upper middle a wide fan of six large thin transparent glass pages spreads in a half circle around a transparent glass sphere with a small golden arrow inside at its center. One soft sweep of blue and gold light lights every page at once. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. A single soft wave of blue and gold light sweeps across all six glass pages at once, then everything holds still.",
+   "phrases": [
+    "양자컴퓨터는",
+    "수많은 페이지를",
+    "한꺼번에 펼쳐 처리하죠"
+   ]
+  },
+  {
+   "subtitle": "그래서 대량 데이터가 쏟아지는 / 기업 AI에 꼭 필요합니다.",
+   "scene": "Night in a large corporate control room with a glass wall over a glowing city skyline. In the upper middle a huge curved wall display rushes with dense streams of soft blue and white light flowing downward. Below it stand rows of dark server racks with small blue status lights. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The streams of light on the curved wall display rush downward steadily and the small blue status lights blink, then everything holds still.",
+   "phrases": [
+    "그래서 대량 데이터가",
+    "쏟아지는 기업 AI에",
+    "꼭 필요합니다"
+   ]
+  },
+  {
+   "subtitle": "하지만 현업 팀이 병렬 양자 / 회로를 직접 짜긴 버겁죠.",
+   "scene": "A cluttered office desk late at night under one desk lamp. Six plain closed books are piled in a tall heavy stack beside a monitor that glows with a dense knot of tangled grey lines tinted soft coral-red. Three empty office chairs are pushed back. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red tint on the tangled lines pulses slowly while the lamp light stays steady, then everything holds still.",
+   "phrases": [
+    "하지만 현업 팀이",
+    "병렬 양자 회로를",
+    "직접 짜긴 버겁죠"
+   ]
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 병렬 / 연산 코딩을 자동화합니다.",
+   "scene": "A bright tidy office desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor displays six colorful rounded blocks lined up side by side in parallel rows, with no writing. A plain closed book rests in front. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. All the colorful blocks on the monitor light up at the same moment and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "병렬 연산 코딩을",
+    "자동화합니다"
+   ]
+  },
+  {
+   "subtitle": "나아가 대용량 데이터를 다루는 / 양자 AI 모델링까지 하죠.",
+   "scene": "A data center at night with rows of server racks and small blue status lights. Above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it floats a glowing 3D network of six layered spheres, and soft streams of blue light flow from the racks into it all at once. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The streams of blue light flow steadily into the network and the layered spheres settle into tidy rows, then everything holds still.",
+   "phrases": [
+    "나아가 대용량 데이터를",
+    "다루는 양자 AI",
+    "모델링까지 하죠"
+   ]
+  },
+  {
+   "subtitle": "그 결과 기업 플랫폼을 더 빠르고 / 정확하게 고도화합니다.",
+   "scene": "Dawn in a large corporate control room with a glass wall over a glowing city skyline. A huge curved wall display glows with one smooth mint-green curve rising steeply to a bright peak. On the desk below stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve glows brighter at its peak and soft dawn light spreads across the room, then everything holds still.",
+   "phrases": [
+    "그 결과 기업 플랫폼을",
+    "더 빠르고 정확하게",
+    "고도화합니다"
+   ]
+  },
+  {
+   "subtitle": "한 번에 읽는 기업 AI, / StatUpAI로 만들어 보세요.",
+   "scene": "Inside a grand round library at night, tall dark wooden bookshelves with plain blank spines curving into darkness. On a reading table stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Above it, six plain leather books floating in the air with their blank pages fanned out, glowing warm gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. All six floating books glow warm gold together and the analysis box brightens in mint-green, then everything holds still.",
+   "phrases": [
+    "한 번에 읽는 기업 AI,",
+    "StatUpAI로",
+    "만들어 보세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

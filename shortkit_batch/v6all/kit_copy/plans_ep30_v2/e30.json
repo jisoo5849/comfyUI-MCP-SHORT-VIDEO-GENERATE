@@ -1,0 +1,108 @@
+{
+ "title": "EP.30 양자컴퓨팅의 대중화",
+ "image_style": "Cinematic photorealistic 3D render, realistic modern settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "예전엔 방 하나만 한 컴퓨터를 / 박사들만 다뤘습니다.",
+   "scene": "A vintage computer room in cool plain grey light, like an old photograph. In the upper middle stands an old room-sized computer of rows of grey metal cabinets with round dials and large tape reels, filling the whole room, with small amber indicator lights. An empty swivel chair sits before the cabinets on a polished floor. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The small amber indicator lights blink slowly and the large tape reels turn a little, then everything holds still.",
+   "phrases": [
+    "예전엔",
+    "방 하나만 한 컴퓨터를",
+    "박사들만 다뤘습니다"
+   ]
+  },
+  {
+   "subtitle": "하지만 지금은 누구나 / 스마트폰으로 AI까지 쓰는 시대죠.",
+   "scene": "A bright modern apartment in warm daylight. In the upper middle, a smartphone with a blank glowing screen rests on a light wooden desk by a sunny window, small and simple, beside a green potted plant. Soft sunlight falls across the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The blank screen of the smartphone glows softly brighter and the plant leaves sway gently, then everything holds still.",
+   "phrases": [
+    "하지만 지금은",
+    "누구나 스마트폰으로",
+    "AI까지 쓰는 시대죠"
+   ]
+  },
+  {
+   "subtitle": "양자컴퓨팅도 마찬가지로 / 전문가만의 영역을 넘고 있습니다.",
+   "scene": "The same light wooden desk by a sunny window in warm daylight. In the upper middle, a transparent glass sphere with a small golden arrow inside rests right beside a smartphone with a blank glowing screen, both glowing softly blue and gold, as ordinary as any other thing on the desk. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glass sphere and the smartphone screen glow brighter together and the golden arrow turns slightly, then everything holds still.",
+   "phrases": [
+    "양자컴퓨팅도",
+    "마찬가지로",
+    "전문가만의 영역을",
+    "넘고 있습니다"
+   ]
+  },
+  {
+   "subtitle": "다만 어려운 양자 코딩이 / 마지막 장벽으로 남아 있었죠.",
+   "scene": "A wide bright modern hall. In the upper middle stands a tall dark glass wall panel filled with faint tangled abstract curving shapes and dots that cannot be read, glowing soft coral-red. In front of it, a transparent glass sphere with a small golden arrow inside rests on a small white pedestal, unable to pass. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow of the glass wall pulses slowly and the faint shapes on it flicker, then everything holds still.",
+   "phrases": [
+    "다만 어려운 양자 코딩이",
+    "마지막 장벽으로",
+    "남아 있었죠"
+   ]
+  },
+  {
+   "subtitle": "이제는 AI가 복잡한 양자 / 알고리즘을 대신 코딩합니다.",
+   "scene": "The same wide bright hall. In the upper middle on a white desk, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart, beside a transparent glass sphere with a small golden arrow inside. Behind them, a tall glass wall panel is now clear and almost invisible. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the glass sphere glows brighter, then everything holds still.",
+   "phrases": [
+    "이제는 AI가",
+    "복잡한 양자 알고리즘을",
+    "대신 코딩합니다"
+   ]
+  },
+  {
+   "subtitle": "바로 StatUpAI가 양자 / 코딩을 자동화해 주죠.",
+   "scene": "A bright tidy white desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it, a slim monitor glows with wordless colored rounded blocks stacking into a neat flowchart. In front rests a smartphone with a blank glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colored blocks on the monitor settle into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "phrases": [
+    "바로 StatUpAI가",
+    "양자 코딩을",
+    "자동화해 주죠"
+   ]
+  },
+  {
+   "subtitle": "이어서 고정밀 양자 AI / 모델링까지 알아서 수행해 줍니다.",
+   "scene": "A calm white and navy room. A glowing 3D network of layered spheres floats above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, and a ring of light beside it is almost full of mint-green light. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows and the ring fills completely with mint-green light, then everything holds still.",
+   "phrases": [
+    "이어서 고정밀 양자",
+    "AI 모델링까지",
+    "알아서 수행해 줍니다"
+   ]
+  },
+  {
+   "subtitle": "덕분에 더 정확한 AI로 / 플랫폼 서비스를 고도화하고,",
+   "scene": "A sunlit startup office. In the upper middle a wall monitor glows with one smooth curve rising steeply to a bright peak. Below it on the desk rests a smartphone whose screen glows with neat colored rounded cards, beside a small green potted plant. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The rising curve glows brighter at its peak and the cards on the phone shift into a neater order, then everything holds still.",
+   "phrases": [
+    "덕분에 더 정확한 AI로",
+    "플랫폼 서비스를",
+    "고도화하고,"
+   ]
+  },
+  {
+   "subtitle": "고난도 연구 현장까지 더 높은 / 정확도로 혁신합니다.",
+   "scene": "A bright modern research lab in daylight. On a white bench in the upper middle stand a white microscope and a glossy ball-and-stick molecule model of blue and white spheres glowing mint-green. Behind them a slim monitor glows with two smooth curves lying exactly on top of each other. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The molecule model turns slowly and the two curves on the monitor glow brighter mint-green, then everything holds still.",
+   "phrases": [
+    "고난도 연구 현장까지",
+    "더 높은 정확도로",
+    "혁신합니다"
+   ]
+  },
+  {
+   "subtitle": "모두의 양자 AI 시대, / StatUpAI로 시작하세요.",
+   "scene": "Night city lights glow outside. In the dim background stands an old room-sized computer of rows of grey metal cabinets with round dials and large tape reels. In the upper middle on a desk stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a smartphone with a blank glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The analysis box glows mint-green once and the smartphone screen brightens softly, while the old cabinets stay dim, then everything holds still.",
+   "phrases": [
+    "모두의 양자 AI 시대,",
+    "StatUpAI로",
+    "시작하세요"
+   ]
+  }
+ ],
+ "_source": "plans_ep30_en 그대로 + 팀원전달 자막 덩어리(phrases), '·' 는 읽을 때만 ', ' (12-21 v2)"
+}

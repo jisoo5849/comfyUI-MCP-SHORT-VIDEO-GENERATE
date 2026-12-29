@@ -1,0 +1,1169 @@
+{
+ "s09_k1": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "STATISTICAL TEST",
+   "DATA",
+   "TEST",
+   "RESULTS"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.5,
+    "bottom": 0.039,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.4,
+    "bottom": 0.0693,
+    "ok": false
+   },
+   "j2": {
+    "border": 252.9,
+    "bottom": 0.012,
+    "ok": false
+   }
+  }
+ },
+ "s09_k2": {
+  "layout": "an icon above a 2x2 table (second row green)",
+  "expected_text": [
+   "GROUP COMPARISON",
+   "GROUP A",
+   "GROUP B",
+   "P VALUE",
+   "< 0.001"
+  ],
+  "auto": {
+   "j0": {
+    "border": 27.7,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 22.9,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 29.0,
+    "bottom": 0.0075,
+    "ok": true
+   }
+  }
+ },
+ "s09_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.7,
+    "bottom": 0.0572,
+    "ok": false
+   },
+   "j1": {
+    "border": 252.6,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 252.8,
+    "bottom": 0.0,
+    "ok": false
+   }
+  }
+ },
+ "s09_k4": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM ALGORITHM",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {
+   "j0": {
+    "border": 21.5,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 253.3,
+    "bottom": 0.0478,
+    "ok": false
+   },
+   "j2": {
+    "border": 25.0,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s09_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "PAPER-READY",
+   "STATISTICS"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.8,
+    "bottom": 0.2139,
+    "ok": false
+   },
+   "j1": {
+    "border": 34.1,
+    "bottom": 0.0015,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.8,
+    "bottom": 0.1536,
+    "ok": false
+   }
+  }
+ },
+ "s10_k1": {
+  "layout": "2x2 dashboard tiles",
+  "expected_text": [
+   "INSTANT CHARTS",
+   "BAR",
+   "CURVE",
+   "MODEL",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.2,
+    "bottom": 0.0452,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.3,
+    "bottom": 0.0361,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.7,
+    "bottom": 0.1416,
+    "ok": false
+   }
+  }
+ },
+ "s10_k2": {
+  "layout": "software window: upload icon, big button with cursor, small bar chart",
+  "expected_text": [
+   "ONE CLICK",
+   "RUN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.1,
+    "bottom": 0.0422,
+    "ok": false
+   },
+   "j1": {
+    "border": 37.5,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.6,
+    "bottom": 0.0422,
+    "ok": false
+   }
+  }
+ },
+ "s10_k3": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM INSIGHT",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {
+   "j0": {
+    "border": 24.2,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 27.7,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 20.7,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s10_k4": {
+  "layout": "network of circles with three green circles and a label",
+  "expected_text": [
+   "PATTERN MAP",
+   "PATTERN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 252.8,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j1": {
+    "border": 26.2,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 27.8,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s10_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "PRESENTATION",
+   "READY"
+  ],
+  "auto": {
+   "j0": {
+    "border": 252.4,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.8,
+    "bottom": 0.0602,
+    "ok": false
+   },
+   "j2": {
+    "border": 31.3,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s11_k1": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "AUTOML",
+   "BUILD",
+   "TUNE",
+   "VALIDATE"
+  ],
+  "auto": {
+   "j0": {
+    "border": 26.8,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 28.1,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.2,
+    "bottom": 0.0392,
+    "ok": false
+   }
+  }
+ },
+ "s11_k2": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "HYBRID MODEL SEARCH",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "BEST MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 252.9,
+    "bottom": 0.012,
+    "ok": false
+   },
+   "j1": {
+    "border": 36.6,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.7,
+    "bottom": 0.0633,
+    "ok": false
+   }
+  }
+ },
+ "s11_k3": {
+  "layout": "two boxes in a loop + a falling curve chart",
+  "expected_text": [
+   "AUTO TUNING",
+   "CLASSICAL NN",
+   "QNN",
+   "ERROR",
+   "LOOP"
+  ],
+  "auto": {
+   "j0": {
+    "border": 35.1,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 252.8,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.3,
+    "bottom": 0.0392,
+    "ok": false
+   }
+  }
+ },
+ "s11_k4": {
+  "layout": "semicircle gauge with needle, label under it",
+  "expected_text": [
+   "AUC",
+   "PERFORMANCE"
+  ],
+  "auto": {
+   "j0": {
+    "border": 32.9,
+    "bottom": 0.0061,
+    "ok": true
+   },
+   "j1": {
+    "border": 27.9,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 24.5,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s11_k5": {
+  "layout": "software window: upload icon, big button with cursor, small bar chart",
+  "expected_text": [
+   "NO CODE",
+   "RUN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.4,
+    "bottom": 0.0315,
+    "ok": false
+   },
+   "j1": {
+    "border": 35.4,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 30.0,
+    "bottom": 0.0073,
+    "ok": true
+   }
+  }
+ },
+ "s12_k1": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "4-STEP PIPELINE",
+   "PREPROCESS",
+   "STATS",
+   "VISUALIZE",
+   "AI MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 28.2,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 28.7,
+    "bottom": 0.0057,
+    "ok": true
+   },
+   "j2": {
+    "border": 23.4,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s12_k2": {
+  "layout": "vertical checklist rows with green checks",
+  "expected_text": [
+   "STEP BY STEP",
+   "PREPROCESS",
+   "STATISTICS",
+   "CHARTS",
+   "MODELING"
+  ],
+  "auto": {
+   "j0": {
+    "border": 73.2,
+    "bottom": 0.0045,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.4,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 31.3,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s12_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 252.8,
+    "bottom": 0.0497,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.1,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.0,
+    "bottom": 0.0229,
+    "ok": false
+   }
+  }
+ },
+ "s12_k4": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUBIT COMPUTATION",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.5,
+    "bottom": 0.1386,
+    "ok": false
+   },
+   "j1": {
+    "border": 22.8,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 252.4,
+    "bottom": 0.006,
+    "ok": false
+   }
+  }
+ },
+ "s12_k5": {
+  "layout": "two stopwatches with labels, green check under the right one",
+  "expected_text": [
+   "ALL IN 3 MINUTES",
+   "MANUAL",
+   "3 MIN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 252.6,
+    "bottom": 0.0452,
+    "ok": false
+   },
+   "j1": {
+    "border": 31.6,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.7,
+    "bottom": 0.1762,
+    "ok": false
+   }
+  }
+ },
+ "s13_k1": {
+  "layout": "boxes stacked vertically with a line on the left",
+  "expected_text": [
+   "5 PIPELINES",
+   "BGD",
+   "AML",
+   "SEM",
+   "TSM",
+   "NLP"
+  ],
+  "auto": {
+   "j0": {
+    "border": 33.4,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 118.0,
+    "bottom": 0.006,
+    "ok": false
+   },
+   "j2": {
+    "border": 34.5,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s13_k2": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 28.6,
+    "bottom": 0.0058,
+    "ok": true
+   },
+   "j1": {
+    "border": 253.1,
+    "bottom": 0.0331,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.4,
+    "bottom": 0.0602,
+    "ok": false
+   }
+  }
+ },
+ "s13_k3": {
+  "layout": "4-wire circuit + 3x2 grid of empty cells",
+  "expected_text": [
+   "QUANTUM SEARCH",
+   "VARIABLES",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {
+   "j0": {
+    "border": 22.4,
+    "bottom": 0.9127,
+    "ok": false
+   },
+   "j1": {
+    "border": 25.7,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 22.9,
+    "bottom": 0.9187,
+    "ok": false
+   }
+  }
+ },
+ "s13_k4": {
+  "layout": "2x2 dashboard tiles",
+  "expected_text": [
+   "ONE PLATFORM",
+   "CHART",
+   "STATS",
+   "MODEL",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.3,
+    "bottom": 0.0482,
+    "ok": false
+   },
+   "j1": {
+    "border": 30.5,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 34.8,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s13_k5": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "YOUR DATA",
+   "UPLOAD",
+   "PIPELINE",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.7,
+    "bottom": 0.2289,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.7,
+    "bottom": 0.0934,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.5,
+    "bottom": 0.0301,
+    "ok": false
+   }
+  }
+ },
+ "s14_k1": {
+  "layout": "software window: upload icon, big button with cursor, small bar chart",
+  "expected_text": [
+   "ANYONE CAN ANALYZE",
+   "RUN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 31.7,
+    "bottom": 0.006,
+    "ok": true
+   },
+   "j1": {
+    "border": 30.8,
+    "bottom": 0.0059,
+    "ok": true
+   },
+   "j2": {
+    "border": 31.0,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s14_k2": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "AUTO ANALYSIS",
+   "UPLOAD",
+   "AI AGENT",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.6,
+    "bottom": 0.0934,
+    "ok": false
+   },
+   "j1": {
+    "border": 32.2,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.8,
+    "bottom": 0.0873,
+    "ok": false
+   }
+  }
+ },
+ "s14_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 31.6,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 252.6,
+    "bottom": 0.006,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.5,
+    "bottom": 0.0633,
+    "ok": false
+   }
+  }
+ },
+ "s14_k4": {
+  "layout": "semicircle gauge with needle, label under it",
+  "expected_text": [
+   "QUALITY",
+   "SCI LEVEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.5,
+    "bottom": 0.0934,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.2,
+    "bottom": 0.0467,
+    "ok": false
+   },
+   "j2": {
+    "border": 252.6,
+    "bottom": 0.03,
+    "ok": false
+   }
+  }
+ },
+ "s14_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "PAPER",
+   "SCI READY"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.9,
+    "bottom": 0.1367,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.0,
+    "bottom": 0.0384,
+    "ok": false
+   },
+   "j2": {
+    "border": 26.4,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s15_k1": {
+  "layout": "software window: upload icon, big button with cursor, small bar chart",
+  "expected_text": [
+   "CLICK",
+   "RUN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.3,
+    "bottom": 0.0392,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.1,
+    "bottom": 0.0151,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.6,
+    "bottom": 0.0889,
+    "ok": false
+   }
+  }
+ },
+ "s15_k2": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "AUTOMATIC",
+   "CLEAN DATA",
+   "STATS",
+   "CHARTS",
+   "AI MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 28.9,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 252.7,
+    "bottom": 0.0105,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.8,
+    "bottom": 0.1416,
+    "ok": false
+   }
+  }
+ },
+ "s15_k3": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "QUANTUM ENGINE",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.6,
+    "bottom": 0.0934,
+    "ok": false
+   },
+   "j1": {
+    "border": 252.5,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 252.9,
+    "bottom": 0.0,
+    "ok": false
+   }
+  }
+ },
+ "s15_k4": {
+  "layout": "two stopwatches with labels, green check under the right one",
+  "expected_text": [
+   "FAST",
+   "BEFORE",
+   "3 MIN"
+  ],
+  "auto": {
+   "j0": {
+    "border": 26.6,
+    "bottom": 0.0031,
+    "ok": true
+   },
+   "j1": {
+    "border": 253.3,
+    "bottom": 0.0399,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.8,
+    "bottom": 0.1386,
+    "ok": false
+   }
+  }
+ },
+ "s15_k5": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "DONE",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.5,
+    "bottom": 0.0904,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.5,
+    "bottom": 0.0542,
+    "ok": false
+   },
+   "j2": {
+    "border": 27.9,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s16_k1": {
+  "layout": "document page with chart, pen icon, label under it",
+  "expected_text": [
+   "AUTO INTERPRETATION",
+   "AUTO REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.3,
+    "bottom": 0.0422,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.0,
+    "bottom": 0.0392,
+    "ok": false
+   },
+   "j2": {
+    "border": 35.3,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s16_k2": {
+  "layout": "vertical flowchart of boxes with arrows",
+  "expected_text": [
+   "WHILE YOU WORK",
+   "ANALYZE",
+   "INTERPRET",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.6,
+    "bottom": 0.0934,
+    "ok": false
+   },
+   "j1": {
+    "border": 252.5,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 28.1,
+    "bottom": 0.0033,
+    "ok": true
+   }
+  }
+ },
+ "s16_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 33.0,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 29.9,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.5,
+    "bottom": 0.0602,
+    "ok": false
+   }
+  }
+ },
+ "s16_k4": {
+  "layout": "network of circles with three green circles and a label",
+  "expected_text": [
+   "KEY FINDINGS",
+   "INSIGHT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 27.1,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j1": {
+    "border": 252.8,
+    "bottom": 0.0392,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.4,
+    "bottom": 0.041,
+    "ok": false
+   }
+  }
+ },
+ "s16_k5": {
+  "layout": "2x2 dashboard tiles",
+  "expected_text": [
+   "EASY TO READ",
+   "CHART",
+   "STATS",
+   "MODEL",
+   "REPORT"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.9,
+    "bottom": 0.0556,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.6,
+    "bottom": 0.1024,
+    "ok": false
+   },
+   "j2": {
+    "border": 31.6,
+    "bottom": 0.006,
+    "ok": true
+   }
+  }
+ },
+ "s17_k1": {
+  "layout": "dashed rectangle boundary with server/database/padlock inside, crossed-out cloud outside",
+  "expected_text": [
+   "ON-PREMISE",
+   "SERVER",
+   "INTERNAL NETWORK"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.2,
+    "bottom": 0.0843,
+    "ok": false
+   },
+   "j1": {
+    "border": 32.1,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 32.1,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s17_k2": {
+  "layout": "server in center, six monitors around it",
+  "expected_text": [
+   "YOUR SERVER",
+   "SERVER"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.8,
+    "bottom": 0.1958,
+    "ok": false
+   },
+   "j1": {
+    "border": 252.6,
+    "bottom": 0.006,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.7,
+    "bottom": 0.1928,
+    "ok": false
+   }
+  }
+ },
+ "s17_k3": {
+  "layout": "two boxes in a loop, arrows down into a third box",
+  "expected_text": [
+   "QUANTUM-CLASSICAL HYBRID",
+   "CLASSICAL ML",
+   "QUANTUM",
+   "HYBRID MODEL"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.0,
+    "bottom": 0.0422,
+    "ok": false
+   },
+   "j1": {
+    "border": 26.7,
+    "bottom": 0.0,
+    "ok": true
+   },
+   "j2": {
+    "border": 253.7,
+    "bottom": 0.0803,
+    "ok": false
+   }
+  }
+ },
+ "s17_k4": {
+  "layout": "4-wire quantum circuit + bar chart of 8 equal bars",
+  "expected_text": [
+   "SECURE COMPUTING",
+   "ACCURACY",
+   "q0",
+   "q1",
+   "q2",
+   "q3",
+   "H"
+  ],
+  "auto": {
+   "j0": {
+    "border": 252.6,
+    "bottom": 0.012,
+    "ok": false
+   },
+   "j1": {
+    "border": 252.6,
+    "bottom": 0.0,
+    "ok": false
+   },
+   "j2": {
+    "border": 29.6,
+    "bottom": 0.0,
+    "ok": true
+   }
+  }
+ },
+ "s17_k5": {
+  "layout": "vertical checklist rows with green checks",
+  "expected_text": [
+   "SAFE ANALYSIS",
+   "NO CLOUD",
+   "LOCAL DATA",
+   "FULL ANALYSIS"
+  ],
+  "auto": {
+   "j0": {
+    "border": 253.5,
+    "bottom": 0.0873,
+    "ok": false
+   },
+   "j1": {
+    "border": 253.0,
+    "bottom": 0.0422,
+    "ok": false
+   },
+   "j2": {
+    "border": 253.5,
+    "bottom": 0.0542,
+    "ok": false
+   }
+  }
+ }
+}

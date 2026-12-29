@@ -1,0 +1,51 @@
+{
+  "title": "제논의 화살과 지켜보는 냄비",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "매 순간 멈춰 있는 화살이 / 어떻게 날아갈까요?",
+      "scene": "In the upper middle, a round clay archery target with soft cream and light gray rings and a small mint-green center stands on a small wooden stand. Lower left, a single clay arrow hangs frozen in midair pointing toward the target, with three translucent pale copies of it fading out behind it at equal spacing. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The arrow does not move forward; only the feathers at its tail tremble very slightly, then everything holds still."
+    },
+    {
+      "subtitle": "고대 그리스의 제논은 / 움직임은 없다고 따졌어요",
+      "scene": "A short white clay Greek column with a plain flat top stands in the middle, and a single clay arrow floats frozen in the air just above it. Beside the column sits a small potted olive tree with silvery green leaves. Plain pale sky-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the olive leaves sway gently while the arrow stays perfectly frozen, then everything holds still."
+    },
+    {
+      "subtitle": "화살은 매 순간 제자리에 있으니 / 멈춰 있다는 논리였죠",
+      "scene": "A long wooden grid tray runs across the middle, divided into four square cells in a row. The same clay arrow sits frozen in each cell: snug against the left wall in the first cell, clearly further right in each next cell, and snug against the right wall in the last cell, like still snapshots of one single flight. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow moves cell by cell from left to right and comes to rest on the last cell, then everything holds still."
+    },
+    {
+      "subtitle": "이천 년도 더 지나 / 그 이름이 양자 현상에 붙었죠",
+      "scene": "On the left, the short white clay Greek column with a clay arrow resting on top. On the right, a transparent glass qubit sphere with a small golden arrow inside sits on a small clay stand. A long, straight wooden rail connects the two across the middle. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The clay arrow slides along the rail and stops right beside the glass qubit sphere, pointing the same way as the golden arrow inside, then everything holds still."
+    },
+    {
+      "subtitle": "양자 상태를 아주 자주 재면 / 변화가 늦춰지는 현상이죠",
+      "scene": "In the upper middle, a large transparent glass qubit sphere with a small golden arrow inside rests on a small round clay base, the arrow clearly tilted about forty-five degrees to the right. Just above the sphere hangs a tiny unlit amber clay lantern. Plain soft background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The amber lantern flashes three times in quick succession, and with each flash the golden arrow snaps back upright, then everything holds still."
+    },
+    {
+      "subtitle": "자주 잰 원자는 실험에서도 / 상태가 덜 바뀌었어요",
+      "scene": "On the left, a tiny clay atom with a nucleus and orbit rings floats under a small glass dome. On the right, a light clay grid board holds two raised clay lines that start from the same high point on the left and run all the way across to the right edge of the board: an amber line studded with tiny amber beads that slopes down very gently, and a deep navy line that drops steeply. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small glowing bead travels along each line from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "양자 계산은 끝에만 재야 / 맞는 변수 조합이 드러나요",
+      "scene": "A clay flow diagram: three transparent glass qubit spheres with small golden arrows inside sit in a row on a long straight rail. An unlit amber lantern stands midway, and another unlit amber lantern stands at the rail's end beside a small bar chart of short gray bars with one mint bar only slightly taller. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Only the end lantern lights up and the mint bar rises high above the others, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 그렇게 / 줄기 되는 변수만 추려요",
+      "scene": "On the left, small variable beads in many colors roll along a rail into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. To its right stands a clay tree diagram with one thick mint trunk and many thin coral side twigs. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The thin coral twigs drop away one by one, leaving only the thick mint trunk, then everything holds still."
+    },
+    {
+      "subtitle": "곁가지 변수를 덜어 더 정확하게 / SCI급 논문을 노려요",
+      "scene": "Two round clay targets. Left, by a plain gray clay computer with a blank dark screen and no keyboard, gray arrows scatter wide. Right, by a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, mint arrows cluster at the center under a green clay laurel wreath, and one mint arrow hangs frozen midair. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The frozen mint arrow flies forward and strikes the exact center of the right target, then everything holds still."
+    }
+  ]
+}

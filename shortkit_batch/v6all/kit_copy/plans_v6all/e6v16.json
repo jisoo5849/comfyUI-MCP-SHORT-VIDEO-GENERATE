@@ -1,0 +1,115 @@
+{
+ "title": "EP.16 비트 vs 큐비트",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "전등 스위치와 지구본 중 / 어느 쪽이 정보를 더 많이 담을까요?",
+   "phrases": [
+    "전등 스위치와 지구본 중",
+    "어느 쪽이 정보를",
+    "더 많이 담을까요?"
+   ],
+   "scene": "A minimal dark navy studio. On a dark polished table, on the left stands a plain white light switch mounted on a small wooden block, lit in flat grey light. On the right, in the upper middle, stands a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside, glowing soft blue and gold. The two stand side by side like rivals. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glass globe glows a little brighter in blue and gold while the white switch stays plain and still, then everything holds still.",
+   "visual_hint": "미니멀한 어두운 스튜디오 배경, 왼쪽에는 단순한 흰색 벽면 전등 스위치가, 오른쪽에는 세밀한 빛의 좌표가 반짝이는 투명 3D 유리 지구본이 나란히 놓인 대비 샷."
+  },
+  {
+   "subtitle": "스위치는 / '비트'를 닮았고 지구본은 '큐비트'를 닮았습니다",
+   "phrases": [
+    "스위치는",
+    "'비트'를 닮았고",
+    "지구본은",
+    "'큐비트'를 닮았습니다"
+   ],
+   "scene": "Close low view of the same dark polished table. On the left, a plain white light switch mounted on a small wooden block sits in flat grey light. On the right, a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside glows bright, its golden arrow catching the light. A thin line of soft gold light runs across the table between them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The thin line of gold light on the table glows brighter and the golden arrow inside the globe glints, then everything holds still.",
+   "visual_hint": "왼쪽 스위치가 단순한 0과 1 숫자 칩으로, 오른쪽 유리 지구본이 내부에 빛나는 중심 화살표를 품은 반투명 푸른 구체로 변환되는 매끄러운 매치 컷."
+  },
+  {
+   "subtitle": "비트는 꺼짐과 켜짐 / 두 가지만 표현하지만,",
+   "phrases": [
+    "비트는 꺼짐과 켜짐",
+    "두 가지만 표현하지만,"
+   ],
+   "scene": "Macro view on a dark brushed-metal workbench in plain grey light. Two plain white light switches on small wooden blocks stand side by side; the left one is down, the right one is up. Behind each stands a vintage glass light bulb on a small base: the left bulb is dark, the right bulb glows warm orange. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The right bulb dims and the left bulb lights up warm orange, then they swap back once, then everything holds still.",
+   "visual_hint": "어두운 격자판 위에서 단순한 흰 점 두 개만 위쪽과 아래쪽을 딱딱하게 번갈아 깜빡이는 단조로운 클로즈업 장면."
+  },
+  {
+   "subtitle": "큐비트는 지구본 표면의 / 모든 점을 표현합니다",
+   "phrases": [
+    "큐비트는 지구본 표면의",
+    "모든 점을 표현합니다"
+   ],
+   "scene": "Close view in a dark navy space of a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside. Smooth glowing golden trails loop across its glass surface in every direction, marking endless spots where the golden arrow could point, all shimmering blue and gold. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The golden arrow inside the globe turns slowly to point at a new spot on the surface and the golden trails shimmer, then everything holds still.",
+   "visual_hint": "어두운 공간에 떠 있는 반투명 푸른 구체 내부의 빛나는 바늘이 360도 모든 각도로 부드럽게 회전하며 구 표면에 수천 개의 금빛 좌표를 새기는 장면."
+  },
+  {
+   "subtitle": "그래서 적은 데이터로도 / AI가 더 정확해집니다",
+   "phrases": [
+    "그래서 적은 데이터로도",
+    "AI가 더 정확해집니다"
+   ],
+   "scene": "A clean modern lab desk. In the upper middle stands a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside. Just three small glowing blue dots float beside it, and from them a smooth mint-green arc of light curves precisely around the globe to one bright target point. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green arc brightens along its path toward the target point and the three blue dots pulse softly, then everything holds still.",
+   "visual_hint": "소수의 데이터 점들이 입체 유리 구체 공간에 투영되자 숨겨진 특징 선들이 풍성하게 펼쳐지며 분류 경계가 또렷해지는 데이터 시각화 화면."
+  },
+  {
+   "subtitle": "하지만 큐비트 기반 / 양자 코딩은 직접 짜기 어렵죠",
+   "phrases": [
+    "하지만 큐비트 기반",
+    "양자 코딩은",
+    "직접 짜기 어렵죠"
+   ],
+   "scene": "A dim office desk late at night under one desk lamp. An empty office chair is pushed back. In the upper middle a monitor glows with a dense knot of tangled grey lines tinted soft coral-red. Beside it stands a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside, its glow dimmed. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red tint on the monitor pulses slowly and the dimmed globe glints faintly, then everything holds still.",
+   "visual_hint": "야근 중인 IT 개발실 책상, 복잡한 각도 변환 수학 표와 낯선 코드 오류가 가득한 모니터 앞에서 고민하는 앱 개발자의 오버숄더 샷."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 큐비트 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "큐비트 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright tidy desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor displays neat colorful rounded blocks arranged in a ring, with no writing. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor settle into the ring one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 화이트 톤 소프트웨어 UI에서 일반 데이터 표를 선택하자, 자동 코딩 창이 데이터를 입체 구체 좌표로 배치하는 코드를 빠르게 작성하는 모습."
+  },
+  {
+   "subtitle": "양자 AI 모델링까지 / 알아서 해 주죠",
+   "phrases": [
+    "양자 AI 모델링까지",
+    "알아서 해 주죠"
+   ],
+   "scene": "A white and navy scene. Above a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it floats a glowing 3D network of six layered spheres linked by thin light threads, framed by one thin precise mint-green ring. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The layered spheres settle into tidy rows inside the mint-green ring, which brightens softly, then everything holds still.",
+   "visual_hint": "자동 생성된 코드가 실행되며 빛나는 구체 공간 안에서 AI 모델 학습이 매끄럽게 진행되고, 검증 정확도 수치가 안정적으로 치솟는 대시보드."
+  },
+  {
+   "subtitle": "덕분에 더 정확한 AI로 / 차세대 플랫폼을 고도화할 수 있습니다",
+   "phrases": [
+    "덕분에 더 정확한 AI로",
+    "차세대 플랫폼을",
+    "고도화할 수 있습니다"
+   ],
+   "scene": "A bright lab at noon. On a white desk stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside glows mint-green, and a smooth mint-green curve of light arcs up above them to a bright peak. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve glows brighter at its peak and the glass globe gleams softly, then everything holds still.",
+   "visual_hint": "밝은 현대식 오피스에서 개인화 추천과 정밀 예측이 매끄럽게 작동하는 최신 모바일 앱을 테스트하며 만족스러워하는 개발팀의 모습."
+  },
+  {
+   "subtitle": "지구본처럼 넓은 / 차세대 AI, StatUpAI로 시작하세요",
+   "phrases": [
+    "지구본처럼 넓은",
+    "차세대 AI,",
+    "StatUpAI로",
+    "시작하세요"
+   ],
+   "scene": "In the dark studio, a plain white light switch mounted on a small wooden block sits plain grey on the left, while a clear glass globe on a brass stand with faint golden continents and a small golden arrow inside glows bright gold behind a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The glass globe glows brighter gold and the analysis box brightens in mint-green while the switch stays plain, then everything holds still.",
+   "visual_hint": "단순한 벽면 스위치가 찬란한 빛의 유리 지구본으로 확장되면서 화면 중앙의 StatUpAI 로고로 완성되는 세련된 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP16.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e16.json"
+}

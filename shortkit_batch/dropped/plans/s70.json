@@ -1,0 +1,41 @@
+{
+  "title": "신약 후보 물질을 더 정확히 고르는 법",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "신약 후보는 셀 수 없이 많은데, / 무엇부터 골라야 할까요?",
+      "scene": "작은 유리 접시 위에 색색의 공과 막대로 이어진 분자 구조물들이 수북이 쌓여 있는 장면",
+      "motion": "분자 구조물 더미가 살짝 흔들린다, 카메라는 고정"
+    },
+    {
+      "subtitle": "분자의 여러 성질은 / 서로 뒤엉켜 읽기 어려워요.",
+      "scene": "여러 색 털실이 한데 뒤엉킨 작은 실뭉치가 둥근 유리 접시 위에 놓여 있는 장면",
+      "motion": "실뭉치 속 여러 색 실이 은은하게 번갈아 빛난다, 카메라는 고정"
+    },
+    {
+      "subtitle": "분자도 양자 규칙을 따라서 / 양자 계산이 눈여겨보는 분야예요.",
+      "scene": "작은 원자 조형물의 핵 둘레로 빛나는 궤도 고리들이 감싸고 도는 장면",
+      "motion": "빛나는 고리들이 핵 둘레를 천천히 돈다"
+    },
+    {
+      "subtitle": "큐비트의 중첩과 얽힘으로 / 분자 특징 사이의 관계를 담아요.",
+      "scene": "투명한 유리 구 안에서 색색의 작은 구슬들이 빛나는 실로 서로 이어져 떠 있는 장면",
+      "motion": "빛나는 실로 이어진 구슬들이 천천히 맴돈다, 카메라는 고정"
+    },
+    {
+      "subtitle": "고전 AI와 함께 배우면 / 유망한 후보를 더 정확히 골라요.",
+      "scene": "점토 자물쇠의 열쇠 구멍에 꼭 맞는 모양의 작은 분자 구조물 하나가 반쯤 끼워져 있는 장면",
+      "motion": "자물쇠 둘레로 따뜻한 빛이 천천히 번진다, 카메라는 고정"
+    },
+    {
+      "subtitle": "그래서 실험으로 넘길 후보가 / 더 믿을 만해져요.",
+      "scene": "나무 받침에 꽂힌 눈금 없는 유리 시험관 세 개 중 가운데 하나가 금빛으로 빛나는 장면",
+      "motion": "가운데 시험관이 천천히 금빛으로 밝아진다"
+    },
+    {
+      "subtitle": "후보를 고르는 AI 모델, / StatUpAi로 더 정확해져요.",
+      "scene": "작은 유리 접시 위에 금빛으로 빛나는 분자 구조물 하나만 따뜻한 빛을 받으며 놓여 있는 장면",
+      "motion": "금빛 분자 구조물이 천천히 돌며 반짝인다, 카메라는 고정"
+    }
+  ]
+}

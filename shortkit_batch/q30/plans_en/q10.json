@@ -1,0 +1,41 @@
+{
+  "title": "루크레티우스의 빗방울",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "원자는 빗방울처럼 언제나 / 곧게만 떨어질까요?",
+      "scene": "A plain cream background. In the upper middle, four neat vertical columns of small sky-blue clay beads shaped like raindrops are suspended in mid-air with faint motion streaks above each bead, evenly spaced, never touching each other. A wide, smooth, completely empty clay floor fills the lower third of the frame. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The raindrop-shaped beads slide straight down without touching each other and land softly in four neat rows on the floor, then everything holds still."
+    },
+    {
+      "subtitle": "로마 시인 루크레티우스는 / 원자가 아무 때나 비껴간대요",
+      "scene": "A plain cream background. In the upper middle, four parallel columns of sky-blue raindrop-shaped clay beads fall straight down, but one bead halfway down the second column from the left is tilted slightly to the right, out of line with the others. A wide, smooth, empty clay floor fills the lower third of the frame. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The single tilted bead swerves sideways to the right and lightly touches a bead in the third column, then everything holds still."
+    },
+    {
+      "subtitle": "양자 측정도 한 번은 몰라도 / 거듭 재면 비율이 보여요",
+      "scene": "In the upper middle, a transparent glass qubit sphere with a small golden arrow inside hovers, and a few sky-blue clay beads hang in a short line just beneath it. Below, a large upright light pastel clay grid board with two vertical slots fills the center: the left slot holds a tall column of sky-blue beads, the right slot a short column, like a two-bar chart. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beads beneath the qubit sphere drop one by one into the left slot onto the tall column, then everything holds still."
+    },
+    {
+      "subtitle": "데이터도 양자 측정처럼 / 값을 모아 분포로 봐야 해요",
+      "scene": "In the upper left, a data cylinder of stacked round clay discs. Below it to the right, a light grid board where sky-blue clay beads form a bell-shaped hill, with a few coral-red beads far off to the sides. On the right, an arrow-shaped clay rail runs to a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A few sky-blue beads drop from the data cylinder and settle onto the top of the bell-shaped hill, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 분포부터 점검해 / 튀는 값과 패턴을 나눠요",
+      "scene": "At the top, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A short forked clay chute runs down from its front with a few sky-blue and two coral-red beads. Below, a two-part wooden tray, half full: sky-blue beads and a green check piece on the left, coral-red beads and a small clay magnifying glass on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beads on the forked chute roll down, sky-blue ones into the left compartment and coral-red ones into the right, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 추세선이 튀는 값에 / 덜 끌리고 큰 흐름을 따라요",
+      "scene": "Two upright clay chart boards side by side, each with the same sky-blue dots and a few coral-red dots far off. Left: a straight gray line tilts toward the coral-red dots. Right: a straight mint-green line runs through the sky-blue dots, and beside it sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small glowing mint bead slides along the mint-green line on the right board from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "튀는 값에 덜 흔들리니 / 논문 결과가 더 정확해져요",
+      "scene": "In the upper middle, a thick bound stack of blank cream sheets in a navy blue clay binding lies open on a small pedestal, pages smooth with no lines or print. Above the left page floats a small chart board with a mint-green line through sky-blue dots. Beside it sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small chart board gently settles flat onto the left page of the open paper stack, then everything holds still."
+    }
+  ]
+}

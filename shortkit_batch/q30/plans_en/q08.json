@@ -1,0 +1,41 @@
+{
+  "title": "관상감이 지켜본 손님 별",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "조선 관상감은 낯선 손님 별의 / 밝기를 반년 동안 적었어요",
+      "scene": "A pastel navy night sky. In the upper left, one unusually bright yellow-red new star glows. Lower left, a small square stone platform holds a small stack of thin bound hanji paper booklets tied with string, plain blank covers. On the right, a cream clay grid board for a dot chart shows a full row of golden dots that rises steeply, peaks, then slowly falls. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the golden dots on the grid board from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "터지기 전 별은 전자 둘이 한 상태에 / 못 드는 양자 규칙으로 버텼어요",
+      "scene": "In the center, a glowing white star ball cut in half, with a faint yellow-red glow around its rim. Its interior is packed with a honeycomb of about a dozen large cells, one sky-blue bead per cell, every cell filled. One extra sky-blue bead rests just outside the star ball on the right. Plain pastel navy background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The extra bead on the right rolls toward a filled cell, bumps against it, and bounces back out, then everything holds still."
+    },
+    {
+      "subtitle": "손님 별은 버틸 한계 가까이에서 / 터진 초신성으로 여겨져요",
+      "scene": "In the center, the same white star ball cut in half with its honeycomb of sky-blue beads, a lump of white clay settled on top of it. On the right, a cream clay board holds one vertical bar topped by a tiny white star ball, its top rising to just below a horizontal pale gold dashed band. Pastel navy background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The white star ball swells and bursts into an expanding shell of soft pink and orange cotton clouds, then everything holds still."
+    },
+    {
+      "subtitle": "별을 밝힌 이런 기록을 / StatUpAi는 빈칸·튄 값부터 고쳐요",
+      "scene": "In the center sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front of it, a cream grid board lies flat, its golden dots forming a row that rises steeply and slowly falls, with one empty gap. A mint dot hovers above the gap; a coral dot sits pushed to the board's edge. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint dot drops down into the empty gap in the row of golden dots, then everything holds still."
+    },
+    {
+      "subtitle": "양자·고전을 함께 쓰는 AI가 / 기록 점에 맞는 곡선을 찾아요",
+      "scene": "On the left, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front sit a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it and a tiny clay neural network of beads. On the right, a cream grid board holds golden dots and a faint mint curve. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A glow flows from the chip and the clay network along the mint curve from left to right, brightening it over the golden dots, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 점검한 기록으로 / 밝기 흐름을 더 바르게 읽어요",
+      "scene": "On the right, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Before it, a wooden tray of eight cells holds golden tiles fading evenly from deep to pale gold. On the left, a gray clay computer with a blank dark screen sits behind a matching tray of uneven tiles, one cell empty, one deep coral. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden tiles on the right tray glow brighter one by one from left to right, then everything holds still."
+    },
+    {
+      "subtitle": "꼼꼼히 다듬은 옛 기록은 / 논문 자료로도 쓰일 수 있어요",
+      "scene": "Plain pastel navy background. On the left, a small closed stack of thin bound hanji paper booklets tied with string, plain blank covers. On the right, a small stand holds a completely blank sheet with only a mint curve that rises and gently falls, no lines of writing. A yellow-red star glows softly above, and a golden arch of light connects the booklets to the sheet. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Light particles travel from the booklets along the golden arch to the sheet, and the mint curve on the sheet brightens, then everything holds still."
+    }
+  ]
+}

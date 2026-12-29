@@ -1,0 +1,51 @@
+{
+  "title": "슈뢰딩거의 고양이",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "살아 있으면서 죽어 있는 / 고양이가 가능할까요?",
+      "scene": "A closed plain light-wood crate with a flat lid sits on a soft cream floor in the upper middle. Warm yellow light and soft lavender light leak out half and half from the gap under its lid. A single line of small cat paw prints leads across the floor into the crate and disappears inside. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The warm yellow and lavender light at the lid gap softly brightens together, then everything holds still."
+    },
+    {
+      "subtitle": "아인슈타인과 논의하던 / 슈뢰딩거의 사고실험이죠",
+      "scene": "On the left, a small clay violin rests on a plain round stand; on the right, a small closed plain light-wood crate sits on a matching stand. A glowing golden arch of light connects the two, with small golden light beads spaced along it. Plain simple background with nothing above them. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden light beads travel back and forth along the arch between the violin and the crate, then everything holds still."
+    },
+    {
+      "subtitle": "원자가 붕괴하면 독이 퍼지는 / 상자 속 고양이예요",
+      "scene": "A plain light-wood crate with its front side cut open shows one arrow-shaped clay rail inside, running from left to right through three stations: a small glowing clay atom on a plain round stand, a plain amber glass vial, and one grey striped clay cat sitting at the end. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft glow travels along the rail from the atom and stops at the vial, then everything holds still."
+    },
+    {
+      "subtitle": "한 시간 안에 붕괴할 확률은 / 반반으로 정했어요",
+      "scene": "A closed plain light-wood crate with a flat lid sits in the center. On the left stands an hourglass with its upper bulb full of sand; on the right, a small glowing clay atom on a plain round stand. In front of the crate lies a round clay pie chart split exactly in half, one half warm yellow and one half soft lavender. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Sand flows down from the upper bulb into the lower bulb of the hourglass, then everything holds still."
+    },
+    {
+      "subtitle": "양자역학대로라면 열기 전엔 / 삶과 죽음이 겹쳐요",
+      "scene": "The light-wood crate stands with its front side cut open. Inside sits one grey striped clay cat, lit warm yellow from the left and soft lavender from the right, so both colors overlap on its fur. The half warm yellow, half lavender pie chart lies in front. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The yellow and lavender light on the cat pulse softly together once, then everything holds still."
+    },
+    {
+      "subtitle": "그는 이 결론이 얼마나 이상한지 / 꼬집으려 했어요",
+      "scene": "On the left, a tiny glowing clay atom on a round stand; on the right, the light-wood crate with its front open and one grey striped clay cat inside, lit half warm yellow and half lavender as before. A thick arrow-shaped clay rail runs from the atom to the cat, and a chunky coral cross made of two crossed clay bars stands on the middle of the rail. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral cross on the rail glows clearly brighter once, then everything holds still."
+    },
+    {
+      "subtitle": "한 번 열면 하나만 보이니 / 확률은 데이터를 모아야 보여요",
+      "scene": "On the left, the light-wood crate with its lid tipped back holds one clearly visible grey striped clay cat glowing softly warm yellow. On the right, two solid clay bars stand side by side like a simple bar chart, one warm yellow and one lavender, both still short. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two clay bars grow upward together to almost the same height, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 잰 값을 모아 / 양자 회로 예측을 고쳐요",
+      "scene": "In the center sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On the left, the equal warm yellow and lavender bars send a short rail of beads into the box. On the right stand two short mint clay bars. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two mint bars grow upward to the same height as the bars on the left, then everything holds still."
+    },
+    {
+      "subtitle": "여러 날 판매를 모아 배운 / 빵집 수요 AI가 더 정확해요",
+      "scene": "In front of a small clay bread oven stands a plain wooden clay table holding three baking trays in a row: the first gray tray is piled with overlapping loaves spilling over its edge, the second gray tray is empty, and the third, mint-rimmed tray holds one plain clay loaf in each slot, exactly filling it up to a thin golden rim. A grey striped clay cat lies curled at the end of the table. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The loaves in the mint-rimmed tray glow softly one after another from left to right, then everything holds still."
+    }
+  ]
+}

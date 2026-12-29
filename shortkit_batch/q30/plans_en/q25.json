@@ -1,0 +1,41 @@
+{
+  "title": "두 봉우리 분포를 닮아 가는 양자 학습",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "똑같이 준비한 큐비트를 재도 / 왜 결과가 그때그때 다를까요?",
+      "scene": "A clay tabletop scene: in the upper middle floats a transparent glass qubit sphere with a small golden arrow inside, with two small golden beads hanging just beneath it. Below sits a wooden tray with two compartments; the left compartment holds many golden clay beads, the right one holds only a few. Pale sky-blue background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The two golden beads drop one after another, one into the left compartment and one into the right compartment, then everything holds still."
+    },
+    {
+      "subtitle": "결과의 확률은 물결 세기인 / 진폭의 제곱을 따라요",
+      "scene": "In the upper middle, a transparent glass qubit sphere with a small golden arrow inside. Two sky-blue clay wave ribbons flow down from it: the left ribbon has large, tall waves, the right one has small, low waves. Under each ribbon stands one short rounded clay bar stub on a light board, both stubs the same low height. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Both bar stubs grow upward, the left one rising far higher than the right, then everything holds still."
+    },
+    {
+      "subtitle": "양자 회로를 재고 고쳐 가면 / 결과가 두 봉우리를 닮아 가요",
+      "scene": "On the left, a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it. On the right, two light grid boards stacked one above the other: the upper board shows brown bean columns forming two clear peaks; the lower board shows golden bead columns forming one peak on the left and a row of very short golden bead columns, one bead high, on the right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The short golden bead columns on the right of the lower board grow upward into a second peak matching the upper bean shape, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 이처럼 양자 회로와 / 일반 계산을 번갈아 돌려요",
+      "scene": "On the left, an open glass jar of brown beans lies tipped at the start of an arrow-shaped rail that runs into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Its large round front window shows a glowing square quantum chip with a small atom ornament (a nucleus with orbit rings) floating above it, beside a small white gear. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Brown beans roll from the jar along the rail into the box, then everything holds still."
+    },
+    {
+      "subtitle": "돌리고 고치기를 거듭하며 / 데이터와의 차이를 줄여요",
+      "scene": "At the bottom, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, with a white clay gear on its side. Above it, a light grid board holds five pairs of columns in two peaks, each a brown bean column beside a shorter golden bead column, a coral clay piece filling each gap. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The golden bead columns grow upward to match the brown bean columns as the coral pieces shrink away, then everything holds still."
+    },
+    {
+      "subtitle": "평균 하나로 줄이지 않고 / 두 봉우리 모양을 살펴 담아요",
+      "scene": "Two grid boards side by side, each with identical brown bean columns in two peaks. Left: one gray middle bar under a gray bell curve missing both peaks. Right: a mint-green two-humped curve hugs both peaks, a green clay check mark lying flat in front. Beside it, a small rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The small green clay check mark stands upright in front of the right board, then everything holds still."
+    },
+    {
+      "subtitle": "실제 모양을 담은 결과라 / SCI급 논문 준비에 도움돼요",
+      "scene": "In the upper middle, a white clay plate on a wooden easel shows brown bean columns in two peaks hugged by a mint-green curve. Below it, a short stack of smooth plain cardstock with no lines; the top card shows the same two-peaked picture. On the left, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint-green curves on the plate and on the top card glow softly together, then everything holds still."
+    }
+  ]
+}

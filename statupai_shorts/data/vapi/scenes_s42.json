@@ -1,0 +1,48 @@
+{
+ "prefix": "sf67v/s42",
+ "music": "minimal techno ambient, ticking hi-hats, deep pulsing bass, glassy bell melody, focused and precise, data science explainer, instrumental, short-form background music",
+ "scenes": [
+  {
+   "frames": 113,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only small lights move: small bright cyan dots of light travel down the short arrows between the boxes from the top box to the bottom box, one after another in a steady flow, and stop at the last box. The small icons inside the boxes shimmer softly. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"ONE STOP\". Below it a vertical flowchart of 4 rounded boxes connected by short downward arrows, each box with an icon and a short label: \"UPLOAD\" with an upward arrow cloud-free tray icon, \"CLEAN DATA\" with a funnel icon, \"ANALYZE\" with a simple matching line icon, \"REPORT\" with a document icon with lines. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s42_k1.png",
+   "seed_offset": 421
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: a soft ripple circle of light expands from the tip of the mouse cursor, small dots of light flow from the data file to the chart panel, and the bars in the small chart smoothly grow taller. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"UPLOAD\". Below it a simple software window wireframe: on the left an upload tray icon with a small data file icon, in the middle a large rounded button labeled \"START\" with a mouse cursor arrow resting on it, and on the right a small panel with a bar chart of four short bars. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s42_k2.png",
+   "seed_offset": 422
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: small glowing cyan dots of light travel along the arrows from the CLASSICAL ML box to the QUANTUM box and back again, then flow down the arrows into the HYBRID MODEL box. Sound: soft electronic hum and gentle digital ticks, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"QUANTUM-CLASSICAL HYBRID\". Below it, on the left a rounded box labeled \"CLASSICAL ML\" containing a small neural network icon of circles and lines, on the right a rounded box labeled \"QUANTUM\" containing a small quantum circuit icon of horizontal wires with gate squares. Two curved arrows connect the boxes in a loop, one going right and one coming back left. From both boxes arrows go down into one box in the center labeled \"HYBRID MODEL\". All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s42_k3.png",
+   "seed_offset": 423
+  },
+  {
+   "frames": 97,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: small bright cyan dots of light flow from the table along the thick arrow into the spheres, and the arrows inside the three spheres glow softly one after another. Sound: soft electronic hum and gentle digital ticks, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"QUANTUM STEP\". Below it on the left a small table of empty rows with no text labeled \"DATA\" above it, a thick arrow pointing right, and on the right three small spheres stacked vertically, each with an arrow inside, labeled \"QUBITS\" above them. All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s42_k4.png",
+   "seed_offset": 424
+  },
+  {
+   "frames": 121,
+   "video": "Use the provided start image as the first frame. The camera is completely still and locked, there is no zoom, no pan and no scrolling. The whole blueprint layout, every box, every icon and every label stays exactly where it is, sharp and unchanged, the boxes and labels never light up or change color, no new text, no new lines, no new arrows and no new shapes appear. Only light moves: a thin line of light slowly sweeps down the document page from top to bottom, and the small bar chart on the page shimmers softly. Sound: soft steady digital clicks and a bright confirming chime at the end, no voice, no speech.",
+   "image": "Vertical 9:16 technical blueprint infographic drawn directly on dark navy blue grid paper that fills the entire picture from edge to edge, crisp thin white and cyan line drawings, clean bold sans-serif uppercase English labels, flat vector style, perfectly legible text. At the top a title \"FINAL REPORT\". Below it a large document page icon drawn in thin lines with a small bar chart and several plain horizontal text lines without any letters, and next to the page a small pen icon. Under the page the label \"AUTO REPORT\". All drawings stay in the upper three quarters of the picture; the bottom quarter is plain empty dark grid paper. No other text.",
+   "image_file": "sf67_s42_k5.png",
+   "seed_offset": 425
+  },
+  {
+   "frames": 73,
+   "video": "Use the provided start image as the first frame. The scene stays calm and empty, no text appears. The small glowing drawing at the bottom keeps its shape and pulses softly with cyan light, faint particles of light drift slowly upward, and the camera pulls back very slowly. Sound: a calm deep resonant tone, no voice, no speech.",
+   "image": "",
+   "image_file": "sf67_end0.png",
+   "seed_offset": 426
+  }
+ ]
+}

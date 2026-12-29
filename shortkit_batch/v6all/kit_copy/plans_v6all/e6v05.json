@@ -1,0 +1,119 @@
+{
+ "title": "EP.05 영화 속 멀티버스",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "영화 속 멀티버스처럼 / 수많은 미래를 미리 본다면요?",
+   "phrases": [
+    "영화 속 멀티버스처럼",
+    "수많은 미래를",
+    "미리 본다면요?"
+   ],
+   "scene": "Wide view of an empty dark cinema at night, rows of plush navy seats in the lower part. On the stage in the upper middle stand five tall arched doorways of soft light in a row, glowing blue, violet, gold, mint-green and coral. Through each doorway a different misty landscape shows: a city at dawn, a forest, a desert, a sea, snowy peaks. The screen behind glows blank pale blue. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five glowing doorways pulse softly one after another and the misty landscapes inside them drift gently, then everything holds still.",
+   "visual_hint": "도시 전망대 유리창 앞에 선 인물의 시선 앞으로 거울 조각처럼 갈라진 수십 개의 평행한 미래 도시 장면이 공중에 겹쳐 빛나며 펼쳐지는 시네마틱 컷."
+  },
+  {
+   "subtitle": "양자컴퓨팅은 이 상상을 / 계산으로 옮깁니다",
+   "phrases": [
+    "양자컴퓨팅은 이 상상을",
+    "계산으로 옮깁니다"
+   ],
+   "scene": "A dark quantum lab desk with blurred blue server racks behind. In the upper middle rests a transparent glass sphere with a small golden arrow inside, glowing softly. Around it, five tiny arched doorways of soft light float in a slow ring, each glowing a different color: blue, violet, gold, mint-green and coral, like small worlds orbiting the sphere. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The five tiny glowing doorways drift slowly around the glass sphere while the golden arrow inside glints softly, then everything holds still.",
+   "visual_hint": "공중에 떠 있던 영화 속 다중 미래 유리 패널들이 현대적인 데이터 스튜디오 배경 속 반짝이는 디지털 시뮬레이션 화면들로 매끄럽게 전환되는 장면."
+  },
+  {
+   "subtitle": "기존 컴퓨터는 / 시나리오를 하나씩 검증하지만,",
+   "phrases": [
+    "기존 컴퓨터는",
+    "시나리오를 하나씩",
+    "검증하지만,"
+   ],
+   "scene": "A dim plain office desk. On the left sits a small desktop computer with a blank softly glowing screen in plain grey light. From it a narrow path of grey stepping stones leads to five tall arched doorways in a row. Only the first doorway on the left glows; the other four are dark grey and unlit. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The light of the first doorway fades and the second doorway lights up, one at a time, while the others stay dark, then everything holds still.",
+   "visual_hint": "어두운 작업 공간에서 긴 줄을 선 투명 시나리오 카드들이 컨베이어 벨트 위를 따라 한 장씩 느리게 스캐너를 통과하는 대비 장면."
+  },
+  {
+   "subtitle": "양자컴퓨터는 / 수만 가지를 한꺼번에 검증하죠",
+   "phrases": [
+    "양자컴퓨터는",
+    "수만 가지를",
+    "한꺼번에 검증하죠"
+   ],
+   "scene": "Close view on the dark lab desk. In the upper middle a transparent glass sphere with a small golden arrow inside glows bright gold. From it a wide fan of fine branching paths of light spreads outward like the limbs of a tree, splitting again and again into many directions, every branch lit at the same moment against a deep navy background. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. All the branching paths of light brighten together at once and shimmer softly, then everything holds still.",
+   "visual_hint": "넓은 원형 홀로그램 공간에 수만 장의 시나리오 카드가 360도 파노라마처럼 단숨에 펼쳐지며 동시에 빛을 내고 분석되는 압도적 와이드 샷."
+  },
+  {
+   "subtitle": "그래서 / 미래를 따져야 하는 비즈니스 기획에 꼭 맞습니다",
+   "phrases": [
+    "그래서",
+    "미래를 따져야 하는",
+    "비즈니스 기획에",
+    "꼭 맞습니다"
+   ],
+   "scene": "An empty modern startup meeting room at night with a city skyline beyond the glass wall. On the long wooden table in the upper middle rests a miniature city model. From one small glowing starting point, three paths of light branch across the model toward a tiny shop, a tiny factory and a tiny tower, each path a different soft color. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The three light paths on the city model glow brighter one after another, then everything holds still.",
+   "visual_hint": "현대적인 회의실 유리 보드 위로 가격 정책, 프로모션, 고객 유입, 재고 변수가 나뭇가지처럼 끝없이 갈라지며 전략을 고민하는 기획팀의 모습."
+  },
+  {
+   "subtitle": "하지만 개발팀이 / 양자 예측 코드를 짜긴 어렵죠",
+   "phrases": [
+    "하지만 개발팀이",
+    "양자 예측 코드를",
+    "짜긴 어렵죠"
+   ],
+   "scene": "A cluttered office desk late at night. In the middle, a small desktop computer with a blank softly glowing screen now shows a jumble of scattered wordless colored blocks tinted with a soft coral-red glow. Beside it a transparent glass sphere with a small golden arrow inside sits dim and unlit, and a loose tangle of black cables lies across the desk under a single desk lamp. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The coral-red glow on the screen flickers softly and the desk lamp light stays steady, then everything holds still.",
+   "visual_hint": "개발 오피스 책상에서 복잡한 다중 시나리오 설계 문서와 막힌 코드 화면을 두고 머리를 맞댄 채 고민하는 개발자들의 모습."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 예측 코드를 자동으로 짜 줍니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "예측 코드를",
+    "자동으로 짜 줍니다"
+   ],
+   "scene": "A bright tidy desk in soft daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Beside it a slim monitor shows neat colorful rounded blocks stacking themselves into tidy columns of a clean flowchart, with no readable writing. A small potted plant stands to the right. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor snap into place one by one and the analysis box glows softly mint-green, then everything holds still.",
+   "visual_hint": "깔끔한 StatUpAI 대시보드 화면에서 비즈니스 변수 조건을 입력하자, 자동 코딩 창이 정교한 예측 코드를 막힘없이 생성하는 클로즈업."
+  },
+  {
+   "subtitle": "수만 시나리오를 다루는 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "수만 시나리오를 다루는",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "The same bright tidy desk. On the left stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Behind it, a wide fan of fine branching paths of light spreads outward like tree limbs, every branch soft mint-green. Beside it rests a small desktop computer with a blank softly glowing screen. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green branches of light brighten outward from the analysis box and shimmer gently, then everything holds still.",
+   "visual_hint": "수많은 시나리오 분기 그래프가 자동으로 학습·비교되며, 리스크가 낮고 성과가 가장 높은 황금빛 최적 경로가 선명하게 하이라이트되는 UI 장면."
+  },
+  {
+   "subtitle": "그 결과 / 정확한 미래 예측으로 AI 플랫폼을 고도화합니다",
+   "phrases": [
+    "그 결과",
+    "정확한 미래 예측으로",
+    "AI 플랫폼을",
+    "고도화합니다"
+   ],
+   "scene": "A calm office at dusk. In the middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a slim monitor with one smooth rising mint-green curve. In the soft background, five tall arched doorways of light; the mint-green one glows brightest. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve on the monitor glows brighter and the mint-green doorway behind pulses softly, then everything holds still.",
+   "visual_hint": "대형 모니터의 서비스 매출·전환율 지표가 눈에 띄게 상승하고, 실제 모바일 서비스가 실시간으로 최적 전략을 반영해 매끄럽게 구동되는 모습."
+  },
+  {
+   "subtitle": "수많은 미래 중 / 최선의 선택, StatUpAI로 찾아보세요",
+   "phrases": [
+    "수많은 미래 중",
+    "최선의 선택,",
+    "StatUpAI로",
+    "찾아보세요"
+   ],
+   "scene": "The same empty dark cinema at night. On the stage stand five tall arched doorways of light; the middle one glows bright mint-green, the others dimmed. On a small dark pedestal at the stage edge stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green doorway brightens slowly and the analysis box glows in the same mint-green light, then everything holds still.",
+   "visual_hint": "수많은 평행한 유리 패널 중 가장 밝게 빛나는 성공 시나리오 창이 정면으로 확대되며 StatUpAI 로고로 완성되는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP05.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e05.json"
+}

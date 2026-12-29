@@ -1,0 +1,79 @@
+{"name": "s01", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_174301_api.json", "remote": "shortkit/queue/s01_api.json", "remote_size": 452715, "total_line": "영상 합계 약 34.5초(목표 30~40초)", "warnings": []}
+s01 화면에서 보냄 prompt_id da5199f3-2ac4-4d87-b7b8-391a257e40c6 (대기열 번호 7081)
+s01 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\01_원시_데이터에서_믿을_만한_인사이트까지.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\01_원시_데이터에서_믿을_만한_인사이트까지.mp4', 'card': 'sf67_end1.png', 'audio': 'bgm', 'gain': 0.944, 'bgm_used_sec': 1.062, 'in_sec': 34.938, 'out_sec': 36.938, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s03", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_175746_api.json", "remote": "shortkit/queue/s03_api.json", "remote_size": 452450, "total_line": "영상 합계 약 32.2초(목표 30~40초)", "warnings": []}
+s03 화면에서 보냄 prompt_id 1dd5880f-73d4-4b6b-a0ff-d837eb3d074b (대기열 번호 7090)
+s03 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\03_양자_커널로_찾는_숨은_패턴.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\03_양자_커널로_찾는_숨은_패턴.mp4', 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.965, 'bgm_used_sec': 1.312, 'in_sec': 32.688, 'out_sec': 34.688, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s04", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_181149_api.json", "remote": "shortkit/queue/s04_api.json", "remote_size": 452489, "total_line": "영상 합계 약 35.2초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s04 화면에서 보냄 prompt_id f39858b9-a6f7-473e-a3c3-bd03ae9fc780 (대기열 번호 7108)
+s04 마무리 종료 코드 1: 기다리는 중 10분째 (prompt_id f39858b9-a6f7-473e-a3c3-bd03ae9fc780) / 끝: error, 기다림 포함 710초, 실행 697초 / 실행 실패: []
+{"name": "s05", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_183205_api.json", "remote": "shortkit/queue/s05_api.json", "remote_size": 452476, "total_line": "영상 합계 약 34.5초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s05 화면에서 보냄 prompt_id 8293be12-d784-4d89-a124-7fc9a0d6b3ed (대기열 번호 7134)
+s05 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\05_양자_알고리즘으로_찾는_핵심_변수.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\05_양자_알고리즘으로_찾는_핵심_변수.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 0.943, 'bgm_used_sec': 1.062, 'in_sec': 34.938, 'out_sec': 36.938, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s06", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_190410_api.json", "remote": "shortkit/queue/s06_api.json", "remote_size": 452266, "total_line": "영상 합계 약 33.0초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s06 화면에서 보냄 prompt_id 86716c22-24a2-47c9-8e2c-0b6497cb5f05 (대기열 번호 7193)
+s06 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\06_빈칸_많은_데이터를_믿을_수_있는_데이터로.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\06_빈칸_많은_데이터를_믿을_수_있는_데이터로.mp4', 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.999, 'bgm_used_sec': 1.562, 'in_sec': 33.438, 'out_sec': 35.438, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s07", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_193727_api.json", "remote": "shortkit/queue/s07_api.json", "remote_size": 452544, "total_line": "영상 합계 약 32.8초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s07 화면에서 보냄 prompt_id d960b2b4-5145-45cf-b172-e8209f461527 (대기열 번호 7215)
+s07 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\07_잡음과_이상치를_걸러_예측_정확도를_높여요.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\07_잡음과_이상치를_걸러_예측_정확도를_높여요.mp4', 'card': 'sf67_end1.png', 'audio': 'bgm', 'gain': 0.998, 'bgm_used_sec': 1.812, 'in_sec': 33.188, 'out_sec': 35.188, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s08", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_195829_api.json", "remote": "shortkit/queue/s08_api.json", "remote_size": 452491, "total_line": "영상 합계 약 33.5초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s08 화면에서 보냄 prompt_id 7431ca0c-23f6-4f43-8b29-fd58d55b7e39 (대기열 번호 7222)
+s08 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\08_데이터_건강검진,_더_정확한_AI_모델의_시작.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\08_데이터_건강검진,_더_정확한_AI_모델의_시작.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 0.984, 'bgm_used_sec': 1.062, 'in_sec': 33.938, 'out_sec': 35.938, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s09", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_201456_api.json", "remote": "shortkit/queue/s09_api.json", "remote_size": 452375, "total_line": "영상 합계 약 34.5초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s09 화면에서 보냄 prompt_id 9d2c7c46-ed3d-4050-ae5f-a9bd11d7d1d5 (대기열 번호 7235)
+s09 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\09_데이터에_맞는_통계_검정이_결과를_바꾼다.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\09_데이터에_맞는_통계_검정이_결과를_바꾼다.mp4', 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.943, 'bgm_used_sec': 1.062, 'in_sec': 34.938, 'out_sec': 36.938, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s10", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_203424_api.json", "remote": "shortkit/queue/s10_api.json", "remote_size": 452220, "total_line": "영상 합계 약 32.2초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s10 화면에서 보냄 prompt_id ece346c1-b5bc-4274-ba98-39a2530395e7 (대기열 번호 7266)
+s10 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\10_부풀리지_않고_또렷하게,_논문에_쓰는_그림.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\10_부풀리지_않고_또렷하게,_논문에_쓰는_그림.mp4', 'card': 'sf67_end1.png', 'audio': 'bgm', 'gain': 0.968, 'bgm_used_sec': 1.312, 'in_sec': 32.688, 'out_sec': 34.688, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s11", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_210303_api.json", "remote": "shortkit/queue/s11_api.json", "remote_size": 452485, "total_line": "영상 합계 약 33.0초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s11 화면에서 보냄 prompt_id 1b3fe26b-0abc-426d-826e-78a214f210f1 (대기열 번호 7321)
+s11 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\11_코드_없이_만드는,_믿을_수_있는_진단_AI_모델.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\11_코드_없이_만드는,_믿을_수_있는_진단_AI_모델.mp4', 'card': 'sf67_end2.png', 'audio': 'bgm', 'gain': 0.998, 'bgm_used_sec': 1.562, 'in_sec': 33.438, 'out_sec': 35.438, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+{"name": "s12", "api_local": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\runs\\20261208_214327_api.json", "remote": "shortkit/queue/s12_api.json", "remote_size": 452380, "total_line": "영상 합계 약 35.5초(목표 30~40초)", "warnings": [], "workflow": "shorts_kit_api_hub.json"}
+s12 화면에서 보냄 prompt_id 53e5f005-458c-4691-bdfc-98092f06879d (대기열 번호 7356)
+s12 마무리 종료 코드 0: 완성본: C:\Users\shj04\Downloads\숏폼\키트_67편\12_네_단계가_한_흐름으로_이어지는_분석.mp4  ({'out': 'C:\\Users\\shj04\\Downloads\\숏폼\\키트_67편\\12_네_단계가_한_흐름으로_이어지는_분석.mp4', 'card': 'sf67_end0.png', 'audio': 'bgm', 'gain': 0.995, 'bgm_used_sec': 1.062, 'in_sec': 35.938, 'out_sec': 37.938, 'card_sec': 2.0, 'size': '720x1280', 'fps': '16/1'}) / 사이클 기록: 종료 코드 0 / 마무리 끝
+
+s13 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s14 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s15 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s16 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s17 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s18 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s19 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s20 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s21 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s22 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s23 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s24 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s25 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s26 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+
+s27 준비 실패: 마감 2026-12-08 22:20(생성 약 15분 여유) 지남 → 새 편을 올리지 않음
+
+끝. 실패: ['s04', 's13', 's14', 's15', 's16', 's17', 's18', 's19', 's20', 's21', 's22', 's23', 's24', 's25', 's26', 's27']

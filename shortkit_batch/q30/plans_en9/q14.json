@@ -1,0 +1,51 @@
+{
+  "title": "오리일까 토끼일까",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "오리도 토끼도 되는 그림, / 함께 볼 수 있을까요?",
+      "scene": "A plain white clay wall in the upper middle holds one flat cream clay relief of a simple animal head in profile facing left, with one round eye and two long flat lobes stretching left, like either a bill or long ears. On a low shelf below sit a small blue clay puddle on the left and an orange clay carrot on the right, with a small unlit lamp at each end. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Both lamps glow on together at once, softly lighting the puddle and the carrot at the same time, then everything holds still."
+    },
+    {
+      "subtitle": "백 년도 더 전 독일 잡지에 / 이 그림이 실렸죠",
+      "scene": "In the upper middle, a small wooden stamp block with the raised cream animal-head outline, one round eye and two long flat lobes stretching left, the same shape as the wall relief, presses onto one plain yellowed sheet that already shows the same cream outline. The tabletop around it is bare and soft. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The wooden stamp block lifts once and presses down onto the sheet again, then everything holds still."
+    },
+    {
+      "subtitle": "미국 심리학자 재스트로는 / 마음으로도 본다고 했죠",
+      "scene": "On a small wooden stand in the upper middle lies a pair of round gold-rimmed spectacles, folded flat. Beside the folded spectacles stands a small glowing clay light bulb. Behind them, on a plain white wall, hangs the same flat cream animal-head relief in profile, with one round eye and two long flat lobes stretching left. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A soft beam flows from the glowing bulb onto the cream relief behind, and the relief brightens warmly, then everything holds still."
+    },
+    {
+      "subtitle": "한 조사에선 부활절엔 토끼, / 가을엔 오리로 더 많이 봤대요",
+      "scene": "An upright light clay grid board in the upper middle, split by a center divider, shows a bar chart. A large striped pastel egg sits before the left half, a large orange maple leaf before the right half. In the egg half the carrot-topped orange bar stands about twice as tall as the blue bar; in the leaf half the drop-topped blue bar stands about twice as tall as the orange bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The taller bar in each half glows warmly, then everything holds still."
+    },
+    {
+      "subtitle": "선은 그대로인데 / 한 번에 하나로만 보이죠",
+      "scene": "The same white clay wall with the same flat cream animal-head relief in profile: one round eye and two long flat lobes stretching left. On the shelf below, the small blue clay puddle on the left and the orange clay carrot on the right. Of the two small lamps at the shelf ends, only the left one is lit, shining on the puddle. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The left lamp turns off as the right lamp turns on and lights the carrot, while the relief outline stays exactly the same, then everything holds still."
+    },
+    {
+      "subtitle": "양자 실험에선 장치에 따라 / 드러나는 성질이 달라요",
+      "scene": "A wooden base in the upper middle is split by a center divider into two halves. Each half holds an identical transparent glass qubit sphere with a small golden arrow inside. In the left half one small lamp hangs above the sphere; in the right half a pair of small lamps stands to its left and right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The lamps in both halves light up, and the left arrow stands straight up while the right arrow lies flat pointing right, then everything holds still."
+    },
+    {
+      "subtitle": "데이터도 묶느냐 나누느냐로 / 결론이 뒤집히기도 해요",
+      "scene": "An upright light clay grid board in the upper middle, split by a center divider, shows a bar chart. Left half: one mixed pile of tiny and big marbles before a blue bar clearly taller than an orange bar. Right half: the same marbles sorted into two small piles, tiny and big, before an orange bar clearly taller than a blue bar. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The taller bar in each half glows brightly, blue on the left and orange on the right, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 양자 계산으로 / 결론 가를 변수를 짚어요",
+      "scene": "On the left, marble piles feed an arrow rail into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front lies a wooden grid tray of three rows: pale beige tiles in the top and bottom rows, tiny and big marbles in the middle row. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A beam shines down from the glass sphere on the lid, and only the marble row in the tray glows mint, then everything holds still."
+    },
+    {
+      "subtitle": "섞여 뒤집힌 해석을 걸러 / SCI급 논문을 더 정확히 써요",
+      "scene": "Two upright grid trays stand side by side in the upper middle: the gray tray holds mint and coral tiles jumbled together, while the mint tray holds only mint tiles in neat rows. Behind them, the small cream animal-head relief hangs on a plain wall. A quill pen rests in a plain inkwell beside the mint tray. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The neat mint tiles in the mint tray glow brightly together, then everything holds still."
+    }
+  ]
+}

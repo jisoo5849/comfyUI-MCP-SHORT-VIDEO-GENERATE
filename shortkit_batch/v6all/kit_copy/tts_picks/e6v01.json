@@ -1,0 +1,339 @@
+{
+ "sid": "e6v01",
+ "made": "2026-12-21 14:48:52",
+ "workflow": "shorts_kit_api_hub_lite_nosub.json",
+ "tts": {
+  "speaker": "Sohee",
+  "model_choice": "1.7B",
+  "device": "auto",
+  "precision": "bf16",
+  "language": "Korean",
+  "seed": 7001,
+  "max_new_tokens": 2048,
+  "top_p": 1,
+  "top_k": 50,
+  "temperature": 0.9,
+  "repetition_penalty": 1.05,
+  "attention": "auto",
+  "unload_model_after_generate": true,
+  "custom_model_path": "",
+  "custom_speaker_name": "",
+  "instruct": "Warm, calm and friendly female narrator for a short educational video for children and parents. Clear pronunciation, moderate pace."
+ },
+ "cuts": [
+  {
+   "no": 1,
+   "seed": 7101,
+   "sec": 3.66,
+   "score": 0.0,
+   "heard": "상자 속 고양이가 살아 있으면서 죽어 있다면 믿기시나요?",
+   "pauses": [],
+   "asr": "상자 속 고양이가 살아있으면서 죽어 있다면 믿기시나요?",
+   "base": {
+    "score": 7.6,
+    "heard": "상자 속 고양이가 살아 있으면서 ⏸0.47 죽어 ⏸0.10! 있다면 ⏸0.10 믿기시나요?",
+    "sec": 4.86
+   },
+   "cands": {
+    "7001": {
+     "score": 7.6,
+     "sec": 4.86,
+     "bad": 1
+    },
+    "7101": {
+     "score": 0.0,
+     "sec": 3.66,
+     "bad": 0
+    },
+    "7201": {
+     "score": 0.04,
+     "sec": 3.74,
+     "bad": 0
+    },
+    "7301": {
+     "score": 7.12,
+     "sec": 3.9,
+     "bad": 1
+    }
+   }
+  },
+  {
+   "no": 2,
+   "seed": 7202,
+   "sec": 3.5,
+   "score": 0.0,
+   "heard": "양자컴퓨팅의 '중첩'을 설명하는 유명한 비유입니다",
+   "pauses": [],
+   "asr": "양자 컴퓨팅의 중첩을 설명하는 유명한 비유입니다.",
+   "base": {
+    "score": 8.28,
+    "heard": "양자컴퓨팅의 '중첩'을 설명하는 ⏸0.16! 유명한 비유입니다",
+    "sec": 3.66
+   },
+   "cands": {
+    "7002": {
+     "score": 8.28,
+     "sec": 3.66,
+     "bad": 1
+    },
+    "7102": {
+     "score": 9.64,
+     "sec": 3.58,
+     "bad": 1
+    },
+    "7202": {
+     "score": 0.0,
+     "sec": 3.5,
+     "bad": 0
+    },
+    "7302": {
+     "score": 0.24,
+     "sec": 3.98,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 3,
+   "seed": 7003,
+   "sec": 3.26,
+   "score": 2.78,
+   "heard": "기존 컴퓨터는 영과 일 중 하나만 계산하지만,",
+   "pauses": [],
+   "asr": "기존 컴퓨터는 0과 1 중 하나만 계산하지만",
+   "base": {
+    "score": 2.78,
+    "heard": "기존 컴퓨터는 영과 일 중 하나만 계산하지만,",
+    "sec": 3.26
+   },
+   "cands": {
+    "7003": {
+     "score": 2.78,
+     "sec": 3.26,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 4,
+   "seed": 7004,
+   "sec": 4.86,
+   "score": 1.04,
+   "heard": "양자컴퓨터는 중첩으로 여러 가능성을 동시에 계산합니다",
+   "pauses": [],
+   "asr": "양작 컴퓨터는 중첩으로 여러 가능성을 동시에 계산합니다.",
+   "base": {
+    "score": 1.04,
+    "heard": "양자컴퓨터는 중첩으로 여러 가능성을 동시에 계산합니다",
+    "sec": 4.86
+   },
+   "cands": {
+    "7004": {
+     "score": 1.04,
+     "sec": 4.86,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 5,
+   "seed": 7005,
+   "sec": 3.66,
+   "score": 1.5,
+   "heard": "그래서 변수가 많은 AI 서비스에 꼭 ⏸0.10? 맞죠",
+   "pauses": [
+    {
+     "at": 6,
+     "pos": 0,
+     "sec": 0.14,
+     "eff": 0.1,
+     "cls": "M",
+     "why": "꾸미는 부사 뒤(더 ⏸ 정확한)",
+     "where": "꼭 ⏸ 맞죠"
+    }
+   ],
+   "asr": "그래서 변수가 많은 AI 서비스에 꼭 맞죠",
+   "base": {
+    "score": 1.5,
+    "heard": "그래서 변수가 많은 AI 서비스에 꼭 ⏸0.10? 맞죠",
+    "sec": 3.66
+   },
+   "cands": {
+    "7005": {
+     "score": 1.5,
+     "sec": 3.66,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 6,
+   "seed": 7006,
+   "sec": 3.5,
+   "score": 0.0,
+   "heard": "하지만 ⏸0.27 양자 알고리즘을 직접 짜긴 어렵습니다",
+   "pauses": [
+    {
+     "at": 1,
+     "pos": 0,
+     "sec": 0.27,
+     "eff": 0.27,
+     "cls": "N",
+     "why": "첫머리 이음말 뒤",
+     "where": "하지만 ⏸ 양자"
+    }
+   ],
+   "asr": "하지만 양자 알고리즘을 직접 짜긴 어렵습니다.",
+   "base": {
+    "score": 0.0,
+    "heard": "하지만 ⏸0.27 양자 알고리즘을 직접 짜긴 어렵습니다",
+    "sec": 3.5
+   },
+   "cands": {
+    "7006": {
+     "score": 0.0,
+     "sec": 3.5,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 7,
+   "seed": 7007,
+   "sec": 3.74,
+   "score": 0.0,
+   "heard": "이럴 때 StatUpAI가 ⏸0.14 자동으로 코딩해 줍니다",
+   "pauses": [
+    {
+     "at": 3,
+     "pos": 0,
+     "sec": 0.21,
+     "eff": 0.14,
+     "cls": "N",
+     "why": "주어·주제 뒤",
+     "where": "StatUpAI가 ⏸ 자동으로"
+    }
+   ],
+   "asr": "이럴 때 스탯업 AI가 자동으로 코딩 해줍니다",
+   "base": {
+    "score": 0.0,
+    "heard": "이럴 때 StatUpAI가 ⏸0.14 자동으로 코딩해 줍니다",
+    "sec": 3.74
+   },
+   "cands": {
+    "7007": {
+     "score": 0.0,
+     "sec": 3.74,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 8,
+   "seed": 7008,
+   "sec": 2.62,
+   "score": 0.0,
+   "heard": "양자 AI 모델링까지 알아서 해 주죠",
+   "pauses": [],
+   "asr": "양자 AI 모델링까지 알아서 해주죠.",
+   "base": {
+    "score": 0.0,
+    "heard": "양자 AI 모델링까지 알아서 해 주죠",
+    "sec": 2.62
+   },
+   "cands": {
+    "7008": {
+     "score": 0.0,
+     "sec": 2.62,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 9,
+   "seed": 7009,
+   "sec": 5.34,
+   "score": 0.0,
+   "heard": "덕분에 ⏸0.26 더 정확한 AI로 ⏸0.35 플랫폼 서비스를 고도화할 수 있습니다",
+   "pauses": [
+    {
+     "at": 1,
+     "pos": 0,
+     "sec": 0.33,
+     "eff": 0.26,
+     "cls": "N",
+     "why": "첫머리 이음말 뒤",
+     "where": "덕분에 ⏸ 더"
+    },
+    {
+     "at": 4,
+     "pos": 0,
+     "sec": 0.46,
+     "eff": 0.35,
+     "cls": "N",
+     "why": "부사어 뒤",
+     "where": "AI로 ⏸ 플랫폼"
+    }
+   ],
+   "asr": "덕분에 더 정확한 AI로 플랫폼 서비스를 고도화 할 수 있습니다",
+   "base": {
+    "score": 0.0,
+    "heard": "덕분에 ⏸0.26 더 정확한 AI로 ⏸0.35 플랫폼 서비스를 고도화할 수 있습니다",
+    "sec": 5.34
+   },
+   "cands": {
+    "7009": {
+     "score": 0.0,
+     "sec": 5.34,
+     "bad": 0
+    }
+   }
+  },
+  {
+   "no": 10,
+   "seed": 7310,
+   "sec": 5.1,
+   "score": 0.48,
+   "heard": "상자를 여는 AI 플랫폼, ⏸0.32 StatUpAI로 완성하세요",
+   "pauses": [
+    {
+     "at": 4,
+     "pos": 0,
+     "sec": 0.32,
+     "eff": 0.32,
+     "cls": "N",
+     "why": "문장부호 뒤",
+     "where": "플랫폼, ⏸ StatUpAI로"
+    }
+   ],
+   "asr": "상자를 여는 AI 플랫폼 스탯업 AI로 완성하세요",
+   "base": {
+    "score": 7.35,
+    "heard": "상자를 여는 ⏸0.11! AI 플랫폼, ⏸0.58 StatUpAI로 완성하세요",
+    "sec": 4.14
+   },
+   "cands": {
+    "7010": {
+     "score": 7.35,
+     "sec": 4.14,
+     "bad": 1
+    },
+    "7110": {
+     "score": 7.08,
+     "sec": 4.3,
+     "bad": 1
+    },
+    "7210": {
+     "score": 7.4,
+     "sec": 4.54,
+     "bad": 1
+    },
+    "7310": {
+     "score": 0.48,
+     "sec": 5.1,
+     "bad": 0
+    }
+   }
+  }
+ ]
+}

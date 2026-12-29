@@ -1,0 +1,43 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Noto Sans KR Black,80,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,7,0,2,30,30,528,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.04,Sub,,0,0,0,,절대 못 푼다던
+Dialogue: 0,0:00:01.04,0:00:01.80,Sub,,0,0,0,,'에니그마 암호'를
+Dialogue: 0,0:00:01.80,0:00:03.06,Sub,,0,0,0,,아시나요?
+Dialogue: 0,0:00:03.06,0:00:05.00,Sub,,0,0,0,,수학자 튜링의 기계가
+Dialogue: 0,0:00:05.00,0:00:07.12,Sub,,0,0,0,,결국 그 암호를 깼죠
+Dialogue: 0,0:00:07.12,0:00:08.28,Sub,,0,0,0,,양자컴퓨팅의
+Dialogue: 0,0:00:08.28,0:00:09.46,Sub,,0,0,0,,해독 능력은
+Dialogue: 0,0:00:09.46,0:00:11.19,Sub,,0,0,0,,그보다 강합니다
+Dialogue: 0,0:00:11.19,0:00:12.36,Sub,,0,0,0,,금융과 보안의
+Dialogue: 0,0:00:12.36,0:00:13.56,Sub,,0,0,0,,이상 거래도
+Dialogue: 0,0:00:13.56,0:00:15.75,Sub,,0,0,0,,교묘한 암호와 같죠
+Dialogue: 0,0:00:15.75,0:00:17.22,Sub,,0,0,0,,그래서 기존 AI가
+Dialogue: 0,0:00:17.22,0:00:18.56,Sub,,0,0,0,,놓치는 이상 징후도
+Dialogue: 0,0:00:18.56,0:00:20.31,Sub,,0,0,0,,양자로 잡아냅니다
+Dialogue: 0,0:00:20.31,0:00:21.92,Sub,,0,0,0,,하지만 보안 연구자가
+Dialogue: 0,0:00:21.92,0:00:23.02,Sub,,0,0,0,,양자 탐지 코드를
+Dialogue: 0,0:00:23.02,0:00:24.62,Sub,,0,0,0,,짜긴 어렵죠
+Dialogue: 0,0:00:24.62,0:00:26.44,Sub,,0,0,0,,이럴 때 StatUpAI가
+Dialogue: 0,0:00:26.44,0:00:27.40,Sub,,0,0,0,,탐지 코딩을
+Dialogue: 0,0:00:27.40,0:00:28.69,Sub,,0,0,0,,자동화합니다
+Dialogue: 0,0:00:28.69,0:00:29.92,Sub,,0,0,0,,패턴을 분석하는
+Dialogue: 0,0:00:29.92,0:00:31.34,Sub,,0,0,0,,양자 AI 모델링까지
+Dialogue: 0,0:00:31.34,0:00:32.50,Sub,,0,0,0,,해내죠
+Dialogue: 0,0:00:32.50,0:00:33.48,Sub,,0,0,0,,그 결과
+Dialogue: 0,0:00:33.48,0:00:35.66,Sub,,0,0,0,,탐지 정확도를 높여
+Dialogue: 0,0:00:35.66,0:00:37.04,Sub,,0,0,0,,보안과 금융 연구를
+Dialogue: 0,0:00:37.04,0:00:38.31,Sub,,0,0,0,,앞당깁니다
+Dialogue: 0,0:00:38.31,0:00:40.40,Sub,,0,0,0,,복잡한 패턴 속 암호,
+Dialogue: 0,0:00:40.40,0:00:41.50,Sub,,0,0,0,,StatUpAI로
+Dialogue: 0,0:00:41.50,0:00:42.88,Sub,,0,0,0,,풀어 보세요

@@ -1,0 +1,54 @@
+{
+ "id": 8,
+ "pid": "c96070ed-8db8-40d3-a434-78480cc03756",
+ "status": "success",
+ "wait_sec": 1238,
+ "run_sec": 1232,
+ "files": {
+  "mp4": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_00061_.mp4",
+  "voice": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_voice_00061.flac",
+  "bgm": "C:\\Users\\shj04\\Downloads\\숏폼기초키트_v0.1\\output\\elx_js\\results\\shorts_kit_bgm_00061.flac"
+ },
+ "checks": {
+  "총 길이": {
+   "sec": 94.44,
+   "ok": false
+  },
+  "소리": {
+   "audio_streams": 1,
+   "ok": true
+  },
+  "컷 수": {
+   "cutlist": 23,
+   "plan": 23,
+   "ok": true
+  },
+  "금지 표현": {
+   "hits": [],
+   "ok": true
+  },
+  "StatUpAi 발음": {
+   "ok": null,
+   "note": "해당 없음"
+  }
+ },
+ "final": "C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_9편_20261220\\08_동전비유.mp4",
+ "card": {
+  "out": "C:\\Users\\shj04\\Downloads\\숏폼\\사용자원문_9편_20261220\\08_동전비유.mp4",
+  "card": "sf67_end2.png",
+  "audio": "bgm",
+  "gain": 4.0,
+  "bgm_used_sec": 1.562,
+  "in_sec": 94.438,
+  "out_sec": 96.438,
+  "card_sec": 2.0,
+  "size": "720x1280",
+  "fps": "16/1"
+ },
+ "record": {
+  "code": 0,
+  "out": "기록함: logs/cycles.jsonl (사이클 508), logs/cycle_508.md, logs/cycle_508/ (기획·컷 목록·공통 칸 사본)\n  변경 노드 0개\n  산출물 shorts_kit_00061_.mp4: 94.44초, 소리 있음\n  산출물 08_동전비유.mp4: 96.44초, 소리 있음\n다음: logs/cycle_NN.md 의 사람 칸(점검 결과·평가)을 채우고 8단계 회고로.\n",
+  "err": ""
+ },
+ "test": false
+}

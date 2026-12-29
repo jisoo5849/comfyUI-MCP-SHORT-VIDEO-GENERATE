@@ -1,0 +1,51 @@
+{
+  "title": "물고기의 즐거움을 아는 법",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "물고기가 즐거운지 / 어떻게 알 수 있을까요?",
+      "scene": "A clear pale-blue clay stream fills the upper middle, with soft green willow branches hanging over it. Just under the water surface, one small silver clay minnow swims at leisure, leaving round ripple rings and a few tiny clear bubbles behind it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The silver minnow glides slowly just under the surface and round ripple rings spread across the stream, then everything holds still."
+    },
+    {
+      "subtitle": "장자는 다리 위에서 / 물고기가 즐겁게 노닌다 했죠",
+      "scene": "A low, flat wooden beam bridge with a plain wooden railing crosses the same pale-blue stream. An empty woven straw hat lies flat on the deck with a bamboo staff lying beside it, and the rest of the bridge deck is bare. In the water just below the bridge, the single silver clay minnow swims at leisure. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The silver minnow swims one playful circle under the surface, leaving round ripple rings, then everything holds still."
+    },
+    {
+      "subtitle": "벗 혜자가 물었죠, 그대는 / 물고기도 아닌데 어찌 아느냐고",
+      "scene": "On the deck of the low wooden beam bridge, a woven straw hat rests flat on the left and a black lacquered clay cap rests flat on the right. In the stream below swims the silver clay minnow, and a small milky-white frosted dome, almost opaque, hovers just above the water over the minnow. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The milky dome lowers onto the water surface over the minnow, hiding it from view, then everything holds still."
+    },
+    {
+      "subtitle": "장자는 그대도 내가 아닌데 / 내 앎을 어찌 아느냐 했죠",
+      "scene": "The same low wooden beam bridge: on the water below, the milky-white dome sits over the minnow, hiding it completely. In the middle of the deck, the woven straw hat and the black lacquered cap rest flat close together, facing each other, and a second milky-white frosted dome hovers just above the straw hat. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The second milky dome slowly lowers and covers the straw hat, then everything holds still."
+    },
+    {
+      "subtitle": "노벨상 물리학자 유카와는 / 장자 편을 들었다고 해요",
+      "scene": "A clay balance scale stands level on the flat wooden deck of the low beam bridge. The left dish holds the woven straw hat and the right dish holds the black lacquered cap. A tiny silver atom ornament, a nucleus with orbit rings, floats just above the scale. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tiny silver atom ornament drifts down and settles onto the left dish, and the scale dips slightly to the left, then everything holds still."
+    },
+    {
+      "subtitle": "속을 못 봐도 알 수 있듯 / 양자 상태도 거듭 재어 가늠해요",
+      "scene": "At the top, a small closed milky frosted glass cube with a transparent glass qubit sphere holding a small golden arrow resting on it. Below the cube, a short chute holds a line of waiting beads, some pale sky-blue and some pale gold, and directly under the chute stands a two-slot bar chart with two low bead columns of equal height, one pale sky-blue and one pale gold. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The waiting beads drop one by one into the slot of their own color and the sky-blue column grows taller than the gold one, then everything holds still."
+    },
+    {
+      "subtitle": "데이터의 참값도 양자 상태처럼 / 쌓인 값으로 짐작해요",
+      "scene": "A bright clay grid board lies in front, where sky-blue clay beads stack into a low bell-shaped distribution hill. At its center, a golden pin stands behind a milky frosted panel, seen only as a soft gold glow. A short column of sky-blue beads hovers just above the top of the hill, and a few coral-red beads sit far out at the edges against a plain cream background. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The hovering beads drop onto the hill one by one and its peak rises toward the soft gold glow, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi는 모인 값 중 / 잘못 잰 값을 먼저 걸러요",
+      "scene": "At the top left sits a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. In front stands a fine clay mesh sieve holding the sky-blue bell-shaped bead hill, with a few coral-red beads resting at its edges, and a shallow cream clay tray directly beneath it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The coral-red beads at the edges fall through the sieve mesh one by one into the tray below while the sky-blue hill stays on the sieve, then everything holds still."
+    },
+    {
+      "subtitle": "추정 범위가 좁혀져 / 논문에 쓸 결론이 또렷해져요",
+      "scene": "A low wooden study desk sits before a round window with blurred bamboo outside, with a small brush resting on a plain ink stone at one corner. On the desk, two tilted chart boards each hold a golden center pin: the left one under a wide translucent gray band, the right one under a mint band already clearly narrower than the gray band. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint band on the right board narrows in further from both sides while still covering the golden pin, then everything holds still."
+    }
+  ]
+}

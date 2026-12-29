@@ -1,0 +1,32 @@
+{"id": "q07", "title": "짝 돌이 하나만 남는 바둑", "value": "industry",
+ "cuts": [
+  {"beat": 1, "role": "던지는 주제", "subtitle": "돌 두 개 중 하나만 남는 / 이상한 바둑을 아시나요?"},
+  {"beat": 2, "role": "스토리", "subtitle": "오래된 놀이 바둑에서 / 결국 AI가 사람을 이겼죠"},
+  {"beat": 3, "role": "스토리", "subtitle": "그 무렵 한 연구자는 바둑에 / 양자 규칙을 제안했죠"},
+  {"beat": 4, "role": "스토리", "subtitle": "얽힌 돌 한 쌍은 / 옆 돌이 닿으면 하나만 남아요"},
+  {"beat": 5, "role": "스토리", "subtitle": "몇 해 뒤 중국 연구팀이 / 얽힌 빛 쌍으로 기계를 만들었죠"},
+  {"beat": 6, "role": "스토리", "subtitle": "빛 쌍을 재어 남을 돌을 정해 / 바둑 AI에 도전장을 냈죠"},
+  {"beat": 7, "role": "스토리", "subtitle": "짝 돌의 운명이 엮여 있듯 / 데이터 변수도 엮여 있어요"},
+  {"beat": 8, "role": "장점", "subtitle": "StatUpAi 양자 회로가 / 엮인 변수의 패턴을 배워요"},
+  {"beat": 9, "role": "장점", "subtitle": "자전거 대여소끼리 엮인 수요도 / AI가 더 정확히 읽어요"}
+ ],
+ "story": "알파고가 사람을 이긴 무렵 한 연구자가 바둑에 양자 규칙(얽힌 돌 한 쌍은 이웃 점에 다른 돌이 닿으면 하나만 남음)을 제안했고, 몇 해 뒤 상하이교통대 진셴민 연구팀이 얽힌 광자 쌍을 재어 남을 돌을 정하는 양자 바둑 기계를 만들어 바둑 AI에 도전하는 시험대로 내놓았다. 짝 돌의 운명이 엮여 있듯 데이터의 변수도 서로 엮여 있다.",
+ "feature": [2, 3],
+ "verified": [
+  {"cut": 1, "sentence": "양자 바둑에서는 얽힌 돌 한 쌍을 두고, 닿으면 두 돌 가운데 하나만 판에 남는다", "source": "https://arxiv.org/abs/1603.04751 ; https://phys.org/news/2020-08-entangled-photons-quantum.html"},
+  {"cut": 2, "sentence": "알파고가 2016년 이세돌 9단을 이겼다(양자 바둑 기계 보도에서 배경으로 언급)", "source": "https://physicsworld.com/a/quantum-go-machine-plays-ancient-board-game-using-entangled-photons/"},
+  {"cut": 3, "sentence": "양자 바둑 규칙은 André Ranchin 이 2016년 3월 arXiv(1603.04751)에 처음 제안했다 — 알파고·이세돌 대국(2016년 3월)과 같은 무렵. 보도에 따르면 Ranchin 판은 교육이 목적. 자막은 '그 무렵'으로 시기만 말하고 대국 때문에 제안했다는 인과는 말하지 않음", "source": "https://arxiv.org/abs/1603.04751 ; https://physicsworld.com/a/quantum-go-machine-plays-ancient-board-game-using-entangled-photons/"},
+  {"cut": 4, "sentence": "얽힌 짝은 이웃(상하좌우) 점에 다른 돌이 닿을 때까지 둘 다 판에 남고, 닿으면 측정으로 하나만 남는다('Both pieces remain on the board until they contact a stone at an adjacent vertex')", "source": "https://physicsworld.com/a/quantum-go-machine-plays-ancient-board-game-using-entangled-photons/ ; https://phys.org/news/2020-08-entangled-photons-quantum.html"},
+  {"cut": 5, "sentence": "상하이교통대 진셴민 연구팀(Qiao 외, 2020, 'Quantum Go Machine')이 편광이 얽힌 광자 쌍으로 양자 바둑 기계를 만들었다. 돌은 인터넷 봇이 가상 판에 두었고, 광자 측정값이 붕괴 확률을 정함(그래서 '직접 해 봤죠' 대신 '기계를 만들었죠'). 2016 제안 뒤 몇 해", "source": "https://arxiv.org/abs/2007.12186 ; https://physicsworld.com/a/quantum-go-machine-plays-ancient-board-game-using-entangled-photons/"},
+  {"cut": 6, "sentence": "얽힌 광자 쌍을 빔 분할기·단일 광자 검출기로 재어 어느 돌이 남을지 정한다. 연구팀은 이 기계를 게임 AI 프로그램에 도전하려고('to challenge game-playing AI programs') 만들었고, 새 AI 알고리즘을 시험할 플랫폼('a versatile and promising platform for testing new algorithms for artificial intelligence')이라고 함 — 12-14 웹으로 다시 확인", "source": "https://physicsworld.com/a/quantum-go-machine-plays-ancient-board-game-using-entangled-photons/"},
+  {"cut": 7, "sentence": "얽힌 짝은 떨어져 있어도 측정 결과가 서로 상관된다(이 상관으로 신호를 보낼 수는 없음, 무신호 정리). 자막은 '엮여 있듯'으로 비유만 하고 한쪽이 다른 쪽을 움직인다거나 신호를 보낸다고 말하지 않음", "source": "https://en.wikipedia.org/wiki/No-communication_theorem"},
+  {"cut": 8, "sentence": "(일반 원리만) 양자 신경망은 적절한 회로 구조(얽힘 게이트 포함)에서 입력 특성 사이 상관을 모형화할 수 있다. 제품 주장 확인은 아님", "source": "https://arxiv.org/pdf/2503.09517"},
+  {"cut": 9, "sentence": "공유 자전거 대여소들의 수요는 서로 상관되어 있고, 대여소 사이 상관을 함께 반영하는 대여소별 수요 예측 연구가 있다(그래프 합성곱 신경망, 양자 방식 근거는 아님)", "source": "https://arxiv.org/abs/1712.04997"}
+ ],
+ "to_confirm": [
+  {"cut": 3, "reason": "사실 검수 — '한 연구자'는 André Ranchin(2016 arXiv). 직업·소속은 확인하지 않아 '연구자'로만 씀. 알파고 대국과의 인과는 말하지 않음(시기만 같은 무렵)"},
+  {"cut": 6, "reason": "사실 검수 — '바둑 AI에 도전장을 냈죠'는 physicsworld 보도의 'devised their system to challenge game-playing AI programs'에 기댐(실제로 특정 AI 와 대국했다는 뜻은 아님, 시험대로 내놓았다는 뜻)"},
+  {"cut": 8, "reason": "회사 확인 필요 — StatUpAi 의 양자 회로(기능 2: 양자 신경망과 고전 모델이 함께 학습, 기능 3: 숨은 패턴 찾기)가 서로 엮인(상관된) 변수 데이터에서 패턴을 학습한다는 주장. 고전 모델보다 더 잘 배운다는 뜻이 아니며('까지'는 뺌), 얽힘 게이트가 실제 회로에 있는지는 확인 못 해 자막에 '얽힘'을 쓰지 않음"},
+  {"cut": 9, "reason": "회사 확인 필요 — 자전거 대여소끼리 서로 엮인(상관된) 수요를 읽는 AI 가 더 정확해진다는 산업 적용 예를 써도 되는지(12-14 교차 검수로 문장 바꿈, 예시이며 실제 고객 사례라는 뜻 아님, 수치·보장 없음, 양자 회로가 고전 공간 모델보다 낫다는 근거는 확인 못 함)"}
+ ],
+ "change_note": "7컷 → 9컷. 얽힘 원리 설명 3컷을 이야기 6컷으로 늘림: 알파고가 이김 → 그 무렵 양자 규칙 제안 → 얽힌 짝 규칙 → 중국 연구팀의 광자 기계 → 그 기계로 바둑 AI에 도전 → 짝 돌처럼 데이터 변수도 엮임. 12-14 검수 반영: 컷 2 의 AI 이야기를 컷 6(바둑 AI에 도전장)이 받음, 컷 4 '옆 돌이 닿으면'으로 규칙을 바로잡음, 컷 5 '기계를 만들었죠', 컷 7 '운명이 엮여 있듯'(신호 오해 피함), 컷 8 '관계까지' 과장 뺌, 컷 9 '자전거' 를 밝힘. 12-14 교차 검수 반영: 컷 9 '엮인 자전거 대여소 수요도'(자전거가 엮인 것처럼 읽힘) → '자전거 대여소끼리 엮인 수요도 / AI가 더 정확히 읽어요'(길이 맞추려 'AI 모델이' → 'AI가'). 컷 8 은 C 지적에서 q27 이 바꿀 편이라 그대로 둠."}

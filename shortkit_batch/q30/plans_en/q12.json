@@ -1,0 +1,41 @@
+{
+  "title": "물고기의 즐거움을 아는 법",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "장자는 물고기가 즐겁다 했고 / 혜자는 어찌 아느냐 물었죠",
+      "scene": "A low, flat wooden beam bridge with a plain wooden railing crosses a clear pale-blue stream in the upper middle, with soft green willow branches hanging over it. Just under the water surface, one small silver clay minnow swims at leisure, leaving round ripple rings and a few tiny clear bubbles. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The silver minnow glides slowly just under the surface and round ripple rings spread across the stream, then everything holds still."
+    },
+    {
+      "subtitle": "노벨상 유카와는 장자에 기운대요 / 드러난 모습으로 속을 안다고요",
+      "scene": "A clay balance scale stands on the flat wooden deck of the low beam bridge, and the scale hangs perfectly level. The left dish holds a small silver clay fish ornament beside a tiny puddle of water with a ripple ring; the right dish holds a small closed frosted glass box. A tiny clay atom model, a nucleus with orbit rings, floats just above the scale. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The tiny atom model drifts down and settles onto the left dish, and the scale tips slightly to the left, then everything holds still."
+    },
+    {
+      "subtitle": "양자 상태도 직접 못 봐서 / 여러 번 재고 퍼진 모양으로 가늠해요",
+      "scene": "On the left, the same small closed frosted glass box glows faintly from inside, with a short chute at its bottom and one small clay bead resting at the chute mouth. On the right stands a simple bar chart with two short columns of equal height, a few stacked beads each, one pale sky-blue and one pale gold. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. Beads drop from the chute one by one onto the columns, and the sky-blue column grows taller than the gold one, then everything holds still."
+    },
+    {
+      "subtitle": "StatUpAi도 이처럼 / 쌓인 데이터로 숨은 참값을 가늠해요",
+      "scene": "On the left, the same small sky-blue and gold bead bar chart rests apart on its own little stand. Beside it, a heap of mint beads with a few coral beads waits at the start of a curved rail that climbs into a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, in the upper right. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The beads from the heap roll along the rail into the analysis box, then everything holds still."
+    },
+    {
+      "subtitle": "양자 측정값이 퍼진 모양을 보듯 / 분포를 살펴 튀는 데이터를 걸러요",
+      "scene": "A bright grid board lies flat in the front. On it, mint clay beads stack into columns forming a smooth bell-shaped distribution hill, while a few coral beads sit far out at the edges, beside a small empty coral clay dish. Behind the board stands a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The stray coral beads at the edges hop into the coral dish one by one, then everything holds still."
+    },
+    {
+      "subtitle": "그래서 오류 값에 덜 흔들려 / 추정 범위가 좁혀져요",
+      "scene": "On the left, a blank-screened gray clay computer stands behind a tilted bright board whose golden center pin sits under a wide translucent gray band. On the right, a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it stands behind a twin board whose golden pin sits under a medium-width mint band. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. The mint band on the right board narrows in from both sides while still covering the golden pin, then everything holds still."
+    },
+    {
+      "subtitle": "더 또렷해진 추정으로 / 논문에 쓸 결과를 다듬어요",
+      "scene": "In front lies a large sheet of plain white paper, a gold ribbon across one corner, showing only a narrow mint bell curve on a faint grid. Beside it rests a rounded white clay analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. Far behind, softly blurred, are the low beam bridge and the clear stream. No numbers, letters, or labels anywhere.",
+      "motion": "The camera remains locked off. A small mint light dot travels up the bell curve to its peak, then everything holds still."
+    }
+  ]
+}

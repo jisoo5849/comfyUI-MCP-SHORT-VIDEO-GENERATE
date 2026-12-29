@@ -1,0 +1,41 @@
+{
+  "title": "미세한 불량까지 가려내는 검사 AI",
+  "image_style": "3D miniature diorama, soft matte clay-like material, macro tilt-shift photography, soft warm studio lighting, shallow depth of field, gentle pastel colors, clean simple background, vertical 9:16 composition, main subject in the upper middle of the frame, no text, no letters, no logos, no people.",
+  "cuts": [
+    {
+      "subtitle": "드물고 아주 작은 불량, / 검사 AI도 놓치기 쉬워요.",
+      "scene": "하얀 도자기 컵들이 줄지어 놓여 있고 그중 한 컵에 아주 가는 실금이 나 있는 장면",
+      "motion": "실금이 난 컵 둘레가 희미하게 반짝인다"
+    },
+    {
+      "subtitle": "정상품 데이터는 넘치는데 / 불량 예시는 몇 개 안 돼요.",
+      "scene": "작은 저울 한쪽엔 초록 점토 알이 수북하고 다른 쪽엔 주황 알 하나만 놓인 장면",
+      "motion": "저울이 천천히 초록 알 쪽으로 기운다"
+    },
+    {
+      "subtitle": "센서와 영상의 특징을 / 큐비트 상태로 옮겨 담아요.",
+      "scene": "작은 유리 구 여러 개가 나란히 놓이고 각 구 안에 서로 다른 색 빛이 하나씩 담긴 장면",
+      "motion": "유리 구 안의 빛이 하나씩 차례로 밝아진다"
+    },
+    {
+      "subtitle": "양자 상태로 펼쳐 보면 / 작은 차이도 더 또렷해질 수 있어요.",
+      "scene": "작은 점토 조개껍데기가 살짝 열리며 안에 숨어 있던 작은 붉은 진주 하나가 드러나는 장면",
+      "motion": "조개껍데기가 천천히 열린다, 카메라는 고정"
+    },
+    {
+      "subtitle": "양자 회로가 고전 AI 곁에서 / 미세한 흠의 특징을 배워요.",
+      "scene": "작은 나무 받침 위에 나무 퍼즐 조각과 투명한 유리 퍼즐 조각이 딱 맞물려 놓인 장면",
+      "motion": "두 조각의 이음매를 따라 빛이 천천히 번진다"
+    },
+    {
+      "subtitle": "그래서 정상품 사이에 숨은 / 작은 흠도 더 잘 가려내요.",
+      "scene": "은빛 나사 무리 옆 작은 붉은 점토 접시에 홈이 비뚤어진 나사 하나만 따로 골라 담겨 빛나는 장면",
+      "motion": "붉은 접시 위 나사가 천천히 밝게 빛난다, 카메라는 고정"
+    },
+    {
+      "subtitle": "불량을 가려내는 AI 모델이 / StatUpAi로 더 정확해져요.",
+      "scene": "가지런히 줄지은 하얀 도자기 컵들 위로 따뜻한 빛이 내려와 컵마다 맑은 초록빛 점이 하나씩 켜지는 장면",
+      "motion": "컵들 위의 초록빛이 하나씩 차례로 밝아진다"
+    }
+  ]
+}

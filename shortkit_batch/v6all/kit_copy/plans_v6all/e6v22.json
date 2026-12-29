@@ -1,0 +1,118 @@
+{
+ "title": "EP.22 하이브리드 양자-고전 컴퓨팅",
+ "image_style": "Cinematic photorealistic 3D render, realistic settings, deep navy and soft blue lighting with warm gold accents, crisp detail, shallow depth of field, vertical 9:16 composition, main subject placed in the upper third of the frame, calm uncluttered space in the middle and lower part, no text, no letters, no logos, no readable writing on any screen.",
+ "cuts": [
+  {
+   "subtitle": "양자컴퓨터 시대가 오면 / 기존 컴퓨터는 사라질까요?",
+   "phrases": [
+    "양자컴퓨터 시대가 오면",
+    "기존 컴퓨터는",
+    "사라질까요?"
+   ],
+   "scene": "A clean office at night. In the lower left sits a small desktop computer with a blank softly glowing screen, small and plain, its grey glow fading faintly. Behind it in the upper middle hangs a gleaming golden quantum computer core shaped like a tiered chandelier, glowing bright blue and gold, towering over the little computer. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The grey glow of the small desktop computer dims slowly while the golden quantum core glows brighter, then everything holds still.",
+   "visual_hint": "깔끔한 오피스 책상 위 익숙한 노트북과 서버 랙 위로 커다란 반투명 물음표 조명이 떠오르며 카메라가 천천히 다가가는 인트로 컷."
+  },
+  {
+   "subtitle": "아닙니다. / 둘이 힘을 합치는 시대가 열립니다",
+   "phrases": [
+    "아닙니다.",
+    "둘이 힘을 합치는",
+    "시대가 열립니다"
+   ],
+   "scene": "The same office in warmer light. On the left, a small desktop computer with a blank softly glowing screen glows warm gold again. On the right hangs a gleaming golden quantum computer core shaped like a tiered chandelier, glowing soft blue. A thin glowing thread of gold and blue light joins the two, shimmering between them. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The thin glowing thread between the computer and the quantum core brightens slowly from end to end, then everything holds still.",
+   "visual_hint": "어두운 회로 기판 배경에서 따뜻한 금빛의 기존 프로세서와 찬란한 푸른빛의 신형 가속 칩이 나란히 빛나며 빛의 다리로 매끄럽게 이어지는 장면."
+  },
+  {
+   "subtitle": "기존 컴퓨터에 / 양자라는 터보 엔진을 다는 셈입니다",
+   "phrases": [
+    "기존 컴퓨터에",
+    "양자라는 터보 엔진을",
+    "다는 셈입니다"
+   ],
+   "scene": "A clean garage workshop at night with dark tiled walls. On a steel workbench in the upper middle sits a polished silver car engine with a compact round turbocharger on its side glowing soft blue, its gold edges catching the light. The engine stands alone on the bench, ready and powerful. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. Soft blue light pulses slowly inside the round turbocharger and the polished engine gleams, then everything holds still.",
+   "visual_hint": "잘 달리던 세련된 스포츠카의 보닛이 열리고, 기존 엔진 옆에 푸른빛을 뿜는 최첨단 터보 부스터 장치가 정교하게 장착되는 역동적 비유 컷."
+  },
+  {
+   "subtitle": "쉬운 계산은 / 기존 서버가 맡고 어려운 계산은 양자가 맡죠",
+   "phrases": [
+    "쉬운 계산은",
+    "기존 서버가 맡고",
+    "어려운 계산은",
+    "양자가 맡죠"
+   ],
+   "scene": "A modern data center. On the left stand rows of dark server racks with small blue status lights. On the right hangs a gleaming golden quantum computer core shaped like a tiered chandelier. In the middle a stream of soft white light branches in two: a wide white stream flows left into the racks, and one bright blue and gold stream flows right into the quantum core. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The white stream flows steadily into the server racks and the blue and gold stream flows into the quantum core, then everything holds still.",
+   "visual_hint": "밝은 데이터 흐름 그래픽에서 단순 업무는 기존 서버로, 복잡한 핵심 패턴 분석은 푸른 고속 가속 라인으로 똑똑하게 갈라져 처리되는 화면."
+  },
+  {
+   "subtitle": "잘 쓰던 시스템을 / 갈아엎기 어려운 기업에 꼭 맞는 방식입니다",
+   "phrases": [
+    "잘 쓰던 시스템을",
+    "갈아엎기 어려운 기업에",
+    "꼭 맞는 방식입니다"
+   ],
+   "scene": "A tidy corporate server room. The rows of dark server racks with small blue status lights stand intact in neat lines, unchanged. Slotted neatly into one rack in the upper middle is a compact gold-plated quantum module glowing soft blue, fitting in as if it always belonged. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The small blue status lights blink calmly across the racks and the quantum module glows a little brighter, then everything holds still.",
+   "visual_hint": "수많은 사내 앱과 데이터베이스가 촘촘히 연결된 거대한 기업 IT 인프라 구조도를 대형 스크린에서 살피는 아키텍트의 뒷모습."
+  },
+  {
+   "subtitle": "다만 둘을 잇는 / 양자 코딩이 큰 장벽으로 남았죠",
+   "phrases": [
+    "다만 둘을 잇는",
+    "양자 코딩이",
+    "큰 장벽으로 남았죠"
+   ],
+   "scene": "A dark lab. On the left sits a small desktop computer with a blank softly glowing screen; on the right hangs a gleaming golden quantum computer core shaped like a tiered chandelier. Between them stands a tall frosted glass wall glowing soft coral-red. A thin glowing thread from the computer stops dim at the wall and never reaches the core. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The frosted glass wall glows coral-red in slow pulses and the stopped thread flickers dimly, then everything holds still.",
+   "visual_hint": "기존 서버 프로그래밍 창과 신형 연산 연동 창 사이에 붉은 호환 오류 경고가 깜빡여 고민하는 시스템 개발자의 클로즈업."
+  },
+  {
+   "subtitle": "이럴 때 StatUpAI가 / 이 연결 코딩을 자동화합니다",
+   "phrases": [
+    "이럴 때 StatUpAI가",
+    "이 연결 코딩을",
+    "자동화합니다"
+   ],
+   "scene": "A bright desk in daylight. In the upper middle stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. On its left sits a small desktop computer with a blank softly glowing screen, joined to the box by a thin glowing thread. Behind, a slim monitor displays colorful rounded blocks linked in a chain. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The colorful blocks on the monitor link into place one by one and the thin thread to the computer brightens, then everything holds still.",
+   "visual_hint": "StatUpAI 연동 화면에서 기존 데이터 시스템을 선택하자, 두 연산 환경을 매끄럽게 잇는 통합 코드가 자동으로 완성되는 UI 모션."
+  },
+  {
+   "subtitle": "기존 데이터에 맞춘 / 양자 AI 모델링까지 해 주죠",
+   "phrases": [
+    "기존 데이터에 맞춘",
+    "양자 AI 모델링까지",
+    "해 주죠"
+   ],
+   "scene": "A data center at night with rows of dark server racks with small blue status lights behind. On a white table stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it. A ribbon of blue light flows from the racks into it, and above it floats a glowing 3D network of six layered spheres. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The ribbon of light flows steadily from the racks into the box and the layered spheres settle into tidy rows, then everything holds still.",
+   "visual_hint": "기존 기업 데이터베이스를 그대로 둔 채 핵심 분석 단계에만 고속 모델링 엔진이 자연스럽게 결합되어 정밀 학습을 완료하는 화면."
+  },
+  {
+   "subtitle": "덕분에 교체 없이 / 플랫폼 정확도와 성능을 끌어올립니다",
+   "phrases": [
+    "덕분에 교체 없이",
+    "플랫폼 정확도와",
+    "성능을 끌어올립니다"
+   ],
+   "scene": "The tidy corporate server room in morning light, the rows of dark server racks with small blue status lights unchanged. On a white desk in front stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, beside a slim monitor that glows with one smooth mint-green curve rising to a bright peak. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The mint-green curve glows brighter at its peak and the status lights blink calmly, then everything holds still.",
+   "visual_hint": "익숙한 사내 플랫폼 화면 디자인은 그대로인데 예측 정확도와 처리 속도 지표만 눈에 띄게 치솟아 박수 치는 운영팀의 모습."
+  },
+  {
+   "subtitle": "내 플랫폼의 터보 엔진, / StatUpAI로 장착하세요",
+   "phrases": [
+    "내 플랫폼의 터보 엔진,",
+    "StatUpAI로",
+    "장착하세요"
+   ],
+   "scene": "The clean garage workshop at night. On the steel workbench sits a polished silver car engine with a compact round turbocharger on its side glowing soft blue. Beside it stands a rounded white analysis box glowing softly mint-green, with a small transparent glass sphere holding a tiny golden arrow on its lid, no logo or text on it, joined to the turbocharger by a thin glowing mint-green thread. No numbers, letters, or labels anywhere.",
+   "motion": "The camera remains locked off. Nothing enters the frame. The turbocharger glows brighter blue and the mint-green thread to the analysis box shimmers, then everything holds still.",
+   "visual_hint": "푸른빛 터보 부스터가 힘차게 점화되며 시원한 빛의 궤적과 함께 StatUpAI 로고가 선명하게 각인되는 엔딩."
+  }
+ ],
+ "_source": "팀원전달_대본v6 기획틀/CEO_EP22.json(대사·덩어리·읽기 표 그대로) + 장면·움직임 plans_ep30_en/e22.json"
+}
